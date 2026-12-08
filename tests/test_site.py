@@ -1,0 +1,194 @@
+import hashlib
+import json
+import re
+import unittest
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
+
+from scripts import build_site as site
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__(convert_charrefs=True)
+        self.tags = []
+        self.feed(path.read_text(encoding="utf-8"))
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, dict(attrs)))
+
+    def find(self, tag, **selectors):
+        return [
+            attrs for name, attrs in self.tags
+            if name == tag and all(key in attrs and attrs[key] == value for key, value in selectors.items())
+        ]
+
+
+class SiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls._posts = site.POSTS
+        site.POSTS = site.journal_md.load_posts(site.ROOT)
+
+    @classmethod
+    def tearDownClass(cls):
+        site.POSTS = cls._posts
+
+    def test_locked_web_kit(self):
+        lines = (site.ROOT / "vendor/ipe_web_kit.lock").read_text(encoding="utf-8").splitlines()
+        lock = dict(line.split("=", 1) for line in lines)
+        pkg = site.ROOT / "vendor/ipe_web_kit"
+        if not pkg.is_dir():
+            self.skipTest("vendor/ipe_web_kit not installed in this checkout (see vendor/ipe_web_kit.lock)")
+        self.assertEqual(
+            (pkg / "KIT_VERSION").read_text().split(),
+            [lock["tag"], lock["commit"]],
+        )
+        self.assertEqual(
+            hashlib.sha256((pkg / "MANIFEST.sha256").read_bytes()).hexdigest(),
+            lock["manifest_sha256"],
+        )
+
+    def test_languages_and_game_metadata(self):
+        self.assertEqual(set(site.COPY), set(site.languages.SUPPORTED))
+        self.assertEqual(site.MARKS, ("mirror", "petal", "ray"))
+        for lang, copy in site.COPY.items():
+            with self.subTest(lang=lang):
+                self.assertEqual(len(copy["marks"]), 3)
+                self.assertEqual(set(copy), set(site.COPY["en"]))
+                page_path = site.PUBLIC / site.route(lang).lstrip("/") / "index.html"
+                page = Page(page_path)
+                self.assertEqual(len(page.find("html", lang=lang)), 1)
+                self.assertCountEqual(
+                    [option["lang"] for option in page.find("option")],
+                    site.languages.SUPPORTED,
+                )
+                button, = page.find("button", **{"data-store-url": site.APP_STORE})
+                self.assertIn("disabled", button)
+                self.assertFalse(page.find("a", href=site.APP_STORE))
+                game_json = page_path.read_text(encoding="utf-8").split(
+                    '<script type="application/ld+json">', 1
+                )[1].split("</script>", 1)[0]
+                game = json.loads(game_json)["@graph"][1]
+                self.assertEqual(game["@type"], ["VideoGame", "MobileApplication"])
+                self.assertEqual(game["inLanguage"], lang)
+                self.assertEqual(game["name"], copy["name"])
+
+    def test_play_page_explains_rules_in_every_language(self):
+        self.assertEqual(site.BLOOM_POINTS, 100)
+        self.assertEqual(site.CHAIN_BONUS, 60)
+        self.assertEqual(site.CHAIN_SECONDS, 9)
+        self.assertEqual(site.COPY["ko"]["how"], "노는 법")
+        for lang in site.languages.SUPPORTED:
+            copy = site.COPY[lang]
+            with self.subTest(lang=lang):
+                page_path = site.PUBLIC / site.route(lang, "play/").lstrip("/") / "index.html"
+                self.assertTrue(page_path.is_file())
+                html = page_path.read_text(encoding="utf-8")
+                page = Page(page_path)
+                self.assertEqual(len(page.find("html", lang=lang)), 1)
+                self.assertIn(f"<h1>{site.esc(copy['how'])}</h1>", html)
+                self.assertEqual(len(copy["steps"]), 6)
+                for step in copy["steps"]:
+                    self.assertIn(f"<li>{site.esc(step)}</li>", html)
+                self.assertIn(f"<td>{site.esc(copy['perBloom'])}</td><td>+{site.BLOOM_POINTS}</td>", html)
+                self.assertIn(f'<tr class="bonus"><td>{site.esc(copy["chainBonus"])}</td><td>+{site.CHAIN_BONUS}</td></tr>', html)
+                self.assertFalse(page.find("a", href=site.APP_STORE))
+                self.assertNotIn("apps.apple.com", html)
+                self.assertNotIn("play.google.com", html)
+                home = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
+                self.assertGreaterEqual(len(home.find("a", href=site.route(lang, "play/"))), 1)
+
+    def test_local_legal_pages(self):
+        for lang in site.languages.SUPPORTED:
+            for section, heading in (("privacy/", "privacy"), ("terms/", "terms")):
+                with self.subTest(lang=lang, section=section):
+                    page = Page(site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html")
+                    self.assertEqual(len(page.find("html", lang=lang)), 1)
+                    self.assertTrue(page.find("h1"))
+                    self.assertEqual(len(page.find("a", href=site.COMPANY_PRIVACY)), 1)
+                    self.assertEqual(len(page.find("a", href=site.COMPANY_TERMS)), 1)
+
+    def test_site_links_alternates_and_cache_busting(self):
+        for lang in site.languages.SUPPORTED:
+            for section in site.SECTIONS:
+                route = site.route(lang, section)
+                with self.subTest(route=route):
+                    page = Page(site.PUBLIC / route.lstrip("/") / "index.html")
+                    self.assertEqual(len(page.find("link", rel="canonical", href=site.BASE + route)), 1)
+                    alternates = {tag["hreflang"]: tag["href"] for tag in page.find("link", rel="alternate")}
+                    self.assertEqual(
+                        alternates,
+                        {**site.alternate_urls(section), "x-default": site.BASE + site.route("en", section)},
+                    )
+                    for tag, attribute in (("a", "href"), ("option", "value"), ("link", "href"), ("script", "src"), ("img", "src")):
+                        for attrs in page.find(tag):
+                            target = urlsplit(attrs.get(attribute, ""))
+                            if not target.path.startswith("/") or target.netloc:
+                                continue
+                            path = site.PUBLIC / target.path.lstrip("/")
+                            self.assertTrue(
+                                (path / "index.html").is_file() if target.path.endswith("/") else path.is_file(),
+                                target.path,
+                            )
+                            if target.path.startswith("/assets/"):
+                                self.assertTrue(target.query.startswith("v="), target.path)
+
+    def test_layout_css(self):
+        css = (site.ROOT / "assets/raypetal.css").read_text(encoding="utf-8")
+        rules = {
+            selector.strip(): " ".join(body.split())
+            for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)
+        }
+        self.assertIn("display: flex;", rules["body"])
+        self.assertIn("flex-direction: column;", rules["body"])
+        self.assertIn("min-height: 100dvh;", rules["body"])
+        self.assertIn("flex: 1 0 auto;", rules["main"])
+        self.assertIn("word-break: keep-all;", rules[":lang(ko) body"])
+
+    def test_retired_languages_are_redirects_only(self):
+        mapping = {"ru": "en", "ar": "en", "hi": "en", "zh-Hans": "zh-Hant"}
+        for old, target in mapping.items():
+            for section in site.SECTIONS:
+                with self.subTest(lang=old, section=section):
+                    page = Page(site.PUBLIC / old / section / "index.html")
+                    dest = site.BASE + site.route(target, section)
+                    self.assertEqual(len(page.find("meta", name="robots", content="noindex,follow")), 1)
+                    self.assertEqual(len(page.find("meta", **{"http-equiv": "refresh", "content": "0; url=" + dest})), 1)
+                    self.assertEqual(len(page.find("link", rel="canonical", href=dest)), 1)
+                    self.assertFalse(page.find("link", rel="alternate"))
+
+    def test_search_discovery(self):
+        sitemap_file = site.PUBLIC / "sitemap.xml"
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        tree = ET.parse(sitemap_file)
+        expected = [site.BASE + site.route(lang, section) for section in site.SECTIONS for lang in site.languages.SUPPORTED]
+        for slug, editions in site.POSTS.items():
+            expected += [site.BASE + site.route(lang, "journal/" + slug + "/") for lang in editions]
+        self.assertCountEqual([loc.text for loc in tree.findall("s:url/s:loc", ns)], expected)
+        self.assertIn(f"Sitemap: {site.BASE}/sitemap.xml", (site.PUBLIC / "robots.txt").read_text())
+        self.assertEqual((site.PUBLIC / "CNAME").read_text().strip(), site.DOMAIN)
+        self.assertIn(f"{site.BASE}/play/", (site.PUBLIC / "llms.txt").read_text())
+        self.assertEqual(len(Page(site.PUBLIC / "404.html").find("meta", name="robots", content="noindex,follow")), 1)
+
+    def test_journal_posts_have_pages_and_alternates(self):
+        for slug, editions in site.POSTS.items():
+            alternates = {site.route(lang, "journal/" + slug + "/") for lang in editions}
+            for lang in editions:
+                with self.subTest(slug=slug, lang=lang):
+                    path = site.PUBLIC / site.route(lang, "journal/" + slug + "/").lstrip("/") / "index.html"
+                    self.assertTrue(path.is_file())
+                    page = Page(path)
+                    url = site.BASE + site.route(lang, "journal/" + slug + "/")
+                    self.assertEqual(len(page.find("link", rel="canonical", href=url)), 1)
+                    tag = {t["hreflang"]: t["href"] for t in page.find("link", rel="alternate")}
+                    self.assertEqual(set(tag), set(editions) | {"x-default"})
+                    for href in tag.values():
+                        self.assertIn(urlsplit(href).path, alternates)
+                    listing = Page(site.PUBLIC / site.route(lang, "journal/").lstrip("/") / "index.html")
+                    self.assertTrue(listing.find("a", href=site.route(lang, "journal/" + slug + "/")))
+
+
+if __name__ == "__main__":
+    unittest.main()

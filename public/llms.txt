@@ -1,0 +1,27 @@
+# Raypetal / 받을 잇는 꽃잎
+
+> A mirror puzzle by ipe studio. Tap mirrors to rotate them 90 degrees, lead the beam of light to each flower, and every bloom becomes the next light source.
+
+## Official pages
+
+- [Game overview](https://raypetal.ipe.rest/)
+- [How to play](https://raypetal.ipe.rest/play/)
+- [Journal](https://raypetal.ipe.rest/journal/)
+- [A garden that starts with one mirror](https://raypetal.ipe.rest/journal/2026-12-garden-notes/)
+- [Terms of use](https://raypetal.ipe.rest/terms/)
+- [Privacy policy](https://raypetal.ipe.rest/privacy/)
+
+## Languages
+
+- [English](https://raypetal.ipe.rest/)
+- [한국어](https://raypetal.ipe.rest/ko/)
+- [日本語](https://raypetal.ipe.rest/ja/)
+- [繁體中文](https://raypetal.ipe.rest/zh-Hant/)
+- [Español](https://raypetal.ipe.rest/es/)
+- [Português (Brasil)](https://raypetal.ipe.rest/pt-BR/)
+- [Français](https://raypetal.ipe.rest/fr/)
+- [Deutsch](https://raypetal.ipe.rest/de/)
+- [Bahasa Indonesia](https://raypetal.ipe.rest/id/)
+- [ไทย](https://raypetal.ipe.rest/th/)
+- [Tiếng Việt](https://raypetal.ipe.rest/vi/)
+- [Türkçe](https://raypetal.ipe.rest/tr/)

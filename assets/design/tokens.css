@@ -1,0 +1,37 @@
+:root {
+  --ipe-color-ink: #22302a;
+  --ipe-color-ink-muted: #4d6459;
+  --ipe-color-petal: #b14a6b;
+  --ipe-color-paper: #f4f8f3;
+  --ipe-color-paper-border: #cde0d3;
+  --ipe-color-screen-paper: #e9f2ea;
+  --ipe-color-mast: #2f5d4a;
+  --ipe-color-mast-ink: #eef7ee;
+  --ipe-color-icon-background: #2f5d4a;
+  --ipe-color-lantern-glow: #f4c862;
+  --ipe-color-lantern-core: #fff2c4;
+  --ipe-color-beam: #ffe08a;
+  --ipe-color-soil: #2b4237;
+  --ipe-color-leaf: #6fae86;
+  --ipe-color-mirror-glass: #dceaf7;
+  --ipe-color-mirror-edge: #3f618d;
+  --ipe-color-bud-fill: #8fc9a3;
+  --ipe-color-bud-line: #5f9a77;
+  --ipe-color-navy-outline: #24384f;
+  --ipe-color-tile: #dfeee4;
+  --ipe-color-tile-edge: #a9c9b6;
+  --ipe-color-action-background: #2f5d4a;
+  --ipe-color-action-ink: #eef7ee;
+  --ipe-color-store-badge-ink: #2f5d4a;
+  --ipe-color-error-ink: #8a2934;
+  --ipe-color-success-ink: #2f5d4a;
+  --ipe-color-mirror-ink: #2c4763;
+  --ipe-color-mirror-background: #dceaf7;
+  --ipe-color-mirror-edge: #7fa3c6;
+  --ipe-color-flower-ink: #8a2f52;
+  --ipe-color-flower-background: #f6d9e4;
+  --ipe-color-flower-edge: #cf8aa3;
+  --ipe-color-light-ink: #7a561a;
+  --ipe-color-light-background: #f9ecc4;
+  --ipe-color-light-edge: #d9b364;
+}
