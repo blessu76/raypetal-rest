@@ -110,6 +110,23 @@ class SiteTests(unittest.TestCase):
                     self.assertEqual(len(page.find("a", href=site.COMPANY_PRIVACY)), 1)
                     self.assertEqual(len(page.find("a", href=site.COMPANY_TERMS)), 1)
 
+    def test_privacy_body_matches_app_storage(self):
+        # The privacy body must describe the real app behavior: iCloud + Game Center on iOS,
+        # device-only storage on Android. The retired "shared cloud save" wording must be gone.
+        # Source wording: foundry/F-043_lightgarden/20261209-sync-leaderboard.md.
+        retired = ("cloud save", "본인 클라우드", "自分のクラウド", "雲端存檔", "guardado en la nube",
+                   "save na nuvem", "sauvegarde cloud", "Cloud-Speicher", "penyimpanan awanmu",
+                   "เซฟบนคลาวด์", "bản lưu đám mây", "bulut kayd")
+        for lang in site.languages.SUPPORTED:
+            with self.subTest(lang=lang):
+                html = (site.PUBLIC / site.route(lang, "privacy/").lstrip("/") / "index.html").read_text(encoding="utf-8")
+                self.assertIn(site.esc(site.COPY[lang]["privacyText"]), html)
+                self.assertIn("iCloud", html)
+                self.assertIn("Game Center", html)
+                self.assertIn("Android", html)
+                for phrase in retired:
+                    self.assertNotIn(phrase, html)
+
     def test_site_links_alternates_and_cache_busting(self):
         for lang in site.languages.SUPPORTED:
             for section in site.SECTIONS:
