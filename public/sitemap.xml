@@ -960,16 +960,4 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://raypetal.ipe.rest/tr/terms/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://raypetal.ipe.rest/terms/" />
   </url>
-  <url>
-    <loc>https://raypetal.ipe.rest/journal/2026-12-garden-notes/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://raypetal.ipe.rest/journal/2026-12-garden-notes/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://raypetal.ipe.rest/ko/journal/2026-12-garden-notes/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://raypetal.ipe.rest/journal/2026-12-garden-notes/" />
-  </url>
-  <url>
-    <loc>https://raypetal.ipe.rest/ko/journal/2026-12-garden-notes/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://raypetal.ipe.rest/journal/2026-12-garden-notes/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://raypetal.ipe.rest/ko/journal/2026-12-garden-notes/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://raypetal.ipe.rest/journal/2026-12-garden-notes/" />
-  </url>
 </urlset>

@@ -458,6 +458,13 @@ def main():
         output.parent.mkdir(parents=True, exist_ok=True)
         if not output.is_file() or output.read_bytes() != data:
             output.write_bytes(data)
+    for file in sorted(PUBLIC.rglob("*"), reverse=True):
+        if file.is_file():
+            rel = file.relative_to(PUBLIC).as_posix()
+            if rel not in files:
+                file.unlink()
+        elif not any(file.iterdir()):
+            file.rmdir()
     print(f"Built {len(files)} files in public/")
     return 0
 

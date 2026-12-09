@@ -82,7 +82,11 @@ def render(body):
 
 
 def read_editions(folder):
-    """The two originals, or a full 12-edition set once Iris copy review is done."""
+    """Every edition found in the folder, parsed.
+
+    A post may only be published once all 12 editions exist and each carries Iris copy review
+    (see ipe_web_kit.journal). The originals on their own are a draft, not a published post.
+    """
     editions = {}
     for path in sorted(Path(folder).glob("*.md")):
         lang = path.stem
@@ -92,16 +96,15 @@ def read_editions(folder):
         if not (meta.get("title") and meta.get("desc") and body.strip()):
             raise ValueError(f"journal title, description and body are required: {path}")
         editions[lang] = (meta, body)
-
-    if set(editions) != set(ORIGINALS):
-        journal.assert_publishable({
-            Path(folder).name: {lang: {**meta, "url": f"/{lang}/"} for lang, (meta, _) in editions.items()},
-        })
     return editions
 
 
 def load_posts(root):
-    """Published posts, keyed by slug -> {lang: (meta, body)}. A post must carry both originals."""
+    """Published posts, keyed by slug -> {lang: (meta, body)}.
+
+    A post is published only once all 12 editions exist and each carries Iris copy review.
+    Posts with just the originals (or missing review) are drafts and are skipped.
+    """
     base = os.path.join(root, "content", "journal")
     posts = {}
     if not os.path.isdir(base):
@@ -110,10 +113,13 @@ def load_posts(root):
         d = os.path.join(base, slug)
         if not os.path.isdir(d):
             continue
-        if not all(Path(d, f"{lang}.md").is_file() for lang in ORIGINALS):
-            print(f"journal draft missing an original, skipping: content/journal/{slug}", file=sys.stderr)
-            continue
         editions = read_editions(d)
+        reviews = {
+            lang: {**meta, "url": f"/{lang}/"} for lang, (meta, _) in editions.items()
+        }
+        if not all(Path(d, f"{lang}.md").is_file() for lang in ORIGINALS) or not journal.is_publishable(reviews):
+            print(f"journal draft not publishable yet, skipping: content/journal/{slug}", file=sys.stderr)
+            continue
         stamps = {(meta.get("date"), meta.get("time")) for meta, _ in editions.values()}
         if len(stamps) != 1:
             raise ValueError(f"journal editions disagree on publish time: {slug}")
