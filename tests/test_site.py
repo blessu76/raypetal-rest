@@ -74,6 +74,7 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(game["@type"], ["VideoGame", "MobileApplication"])
                 self.assertEqual(game["inLanguage"], lang)
                 self.assertEqual(game["name"], copy["name"])
+                self.assertEqual(game["alternateName"], ["Raypetal", site.COPY["ko"]["name"]])
 
     def test_play_page_explains_rules_in_every_language(self):
         self.assertEqual(site.BLOOM_POINTS, 100)
@@ -100,6 +101,38 @@ class SiteTests(unittest.TestCase):
                 home = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
                 self.assertGreaterEqual(len(home.find("a", href=site.route(lang, "play/"))), 1)
 
+    def test_language_select_keeps_current_section(self):
+        # The header language <select> must point each option at the same page in that language,
+        # not always the home page — otherwise assets/language.js bounces non-English visitors
+        # on /privacy/ (and friends) back to that language's home. See build_site.shell/select_href.
+        for lang in site.languages.SUPPORTED:
+            for section in site.SECTIONS:
+                with self.subTest(lang=lang, section=section):
+                    page = Page(site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html")
+                    values = {option["lang"]: option["value"] for option in page.find("option")}
+                    self.assertEqual(
+                        values,
+                        {code: site.route(code, section) for code in site.languages.SUPPORTED},
+                    )
+
+    def test_language_select_on_journal_posts(self):
+        # A post keeps its edition when it exists; every other language falls back to that
+        # language's journal listing (the post is not translated there yet).
+        for slug, editions in site.POSTS.items():
+            for lang in editions:
+                with self.subTest(slug=slug, lang=lang):
+                    page = Page(site.PUBLIC / site.route(lang, "journal/" + slug + "/").lstrip("/") / "index.html")
+                    values = {option["lang"]: option["value"] for option in page.find("option")}
+                    expected = {
+                        code: site.route(code, "journal/" + slug + "/") if code in editions else site.route(code, "journal/")
+                        for code in site.languages.SUPPORTED
+                    }
+                    self.assertEqual(values, expected)
+
+    def test_404_has_no_language_entry(self):
+        html = (site.PUBLIC / "404.html").read_text(encoding="utf-8")
+        self.assertNotIn("data-language-entry", html)
+
     def test_local_legal_pages(self):
         for lang in site.languages.SUPPORTED:
             for section, heading in (("privacy/", "privacy"), ("terms/", "terms")):
@@ -114,13 +147,29 @@ class SiteTests(unittest.TestCase):
         # The privacy body must describe the real app behavior: iCloud + Game Center on iOS,
         # device-only storage on Android. The retired "shared cloud save" wording must be gone.
         # Source wording: foundry/F-043_lightgarden/20261209-sync-leaderboard.md.
+        no_tracking = {
+            "en": "It has no ads, no analytics trackers, and does not collect your personal data.",
+            "ko": "광고와 분석 추적기가 없으며 개인정보를 수집하지 않습니다.",
+            "ja": "広告や解析トラッカーはなく、個人情報を収集しません。",
+            "zh-Hant": "沒有廣告，也沒有分析追蹤器，不會蒐集你的個人資料。",
+            "es": "No tiene anuncios, ni rastreadores de analítica, y no recopila tus datos personales.",
+            "pt-BR": "Não tem anúncios, nem rastreadores de análise, e não coleta seus dados pessoais.",
+            "fr": "Sans publicité ni traqueurs d’analyse, et ne collecte pas vos données personnelles.",
+            "de": "Keine Werbung, keine Analyse-Tracker und keine Erhebung deiner persönlichen Daten.",
+            "id": "Tanpa iklan, tanpa pelacak analitik, dan tidak mengumpulkan data pribadimu.",
+            "th": "ไม่มีโฆษณา ไม่มีตัวติดตามการวิเคราะห์ และไม่เก็บข้อมูลส่วนตัวของคุณ",
+            "vi": "Không có quảng cáo, không có trình theo dõi phân tích và không thu thập dữ liệu cá nhân của bạn.",
+            "tr": "Reklam yok, analiz izleyicisi yok ve kişisel verilerinizi toplamaz.",
+        }
         retired = ("cloud save", "본인 클라우드", "自分のクラウド", "雲端存檔", "guardado en la nube",
                    "save na nuvem", "sauvegarde cloud", "Cloud-Speicher", "penyimpanan awanmu",
                    "เซฟบนคลาวด์", "bản lưu đám mây", "bulut kayd")
         for lang in site.languages.SUPPORTED:
             with self.subTest(lang=lang):
                 html = (site.PUBLIC / site.route(lang, "privacy/").lstrip("/") / "index.html").read_text(encoding="utf-8")
-                self.assertIn(site.esc(site.COPY[lang]["privacyText"]), html)
+                privacy = site.COPY[lang]["privacyText"]
+                self.assertTrue(privacy.endswith(no_tracking[lang]), lang)
+                self.assertIn(site.esc(privacy), html)
                 self.assertIn("iCloud", html)
                 self.assertIn("Game Center", html)
                 self.assertIn("Android", html)
@@ -186,8 +235,25 @@ class SiteTests(unittest.TestCase):
         self.assertCountEqual([loc.text for loc in tree.findall("s:url/s:loc", ns)], expected)
         self.assertIn(f"Sitemap: {site.BASE}/sitemap.xml", (site.PUBLIC / "robots.txt").read_text())
         self.assertEqual((site.PUBLIC / "CNAME").read_text().strip(), site.DOMAIN)
-        self.assertIn(f"{site.BASE}/play/", (site.PUBLIC / "llms.txt").read_text())
+        llms = (site.PUBLIC / "llms.txt").read_text()
+        self.assertIn(f"{site.BASE}/play/", llms)
+        self.assertTrue(llms.startswith(f"# Raypetal / {site.COPY['ko']['name']}\n"), llms.splitlines()[0])
         self.assertEqual(len(Page(site.PUBLIC / "404.html").find("meta", name="robots", content="noindex,follow")), 1)
+
+    def test_og_image_is_png(self):
+        png = site.PUBLIC / site.OG_IMAGE
+        self.assertTrue(png.is_file())
+        self.assertEqual(png.read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
+        width = int.from_bytes(png.read_bytes()[16:20], "big")
+        height = int.from_bytes(png.read_bytes()[20:24], "big")
+        self.assertEqual((width, height), (site.OG_IMAGE_WIDTH, site.OG_IMAGE_HEIGHT))
+        for lang in site.languages.SUPPORTED:
+            with self.subTest(lang=lang):
+                page = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
+                self.assertEqual(page.find("meta", property="og:image")[0]["content"], f"{site.BASE}/{site.OG_IMAGE}")
+                self.assertEqual(page.find("meta", property="og:image:width")[0]["content"], str(site.OG_IMAGE_WIDTH))
+                self.assertEqual(page.find("meta", property="og:image:height")[0]["content"], str(site.OG_IMAGE_HEIGHT))
+                self.assertEqual(page.find("meta", property="og:locale")[0]["content"], site.OG_LOCALE[lang])
 
     def test_journal_posts_have_pages_and_alternates(self):
         for slug, editions in site.POSTS.items():

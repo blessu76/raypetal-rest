@@ -24,13 +24,20 @@ BASE = "https://" + DOMAIN
 COMPANY_PRIVACY = "https://ipe.rest/privacy/"
 COMPANY_TERMS = "https://ipe.rest/legal/"
 CONTACT = "ipe.haven@gmail.com"
-APP_STORE = "https://apps.apple.com/app/id6838716235"
+APP_STORE = ""
 APP_VERSION = AppVersion.parse("1.0.0+1")
 COPY = json.loads((ROOT / "content/copy.json").read_text(encoding="utf-8"))
 SECTIONS = ("", "play/", "journal/", "privacy/", "terms/")
 LEGACY = ("zh-Hans", "ru", "ar", "hi")
 REDIRECT_OVERRIDES = {"zh-Hans": "zh-Hant"}
 MARKS = ("mirror", "petal", "ray")
+OG_IMAGE = "assets/design/og-card.png"
+OG_IMAGE_WIDTH = 1200
+OG_IMAGE_HEIGHT = 630
+OG_LOCALE = {
+    "en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hant": "zh_TW", "es": "es_ES", "pt-BR": "pt_BR",
+    "fr": "fr_FR", "de": "de_DE", "id": "id_ID", "th": "th_TH", "vi": "vi_VN", "tr": "tr_TR",
+}
 BLOOM_POINTS = 100
 CHAIN_BONUS = 60
 CHAIN_SECONDS = 9
@@ -54,7 +61,7 @@ def game_data(lang, copy):
                 "@type": ["VideoGame", "MobileApplication"],
                 "@id": BASE + "/#game",
                 "name": copy["name"],
-                "alternateName": ["Raypetal", "\ubc1b\uc744 \uc787\ub294 \uaf43\uc78e"],
+                "alternateName": ["Raypetal", COPY["ko"]["name"]],
                 "description": copy["description"],
                 "url": BASE + route(lang),
                 "inLanguage": lang,
@@ -196,13 +203,18 @@ def render_detail(lang, section, copy):
     return f'<section class="page wrap"><h1>{esc(copy["missing"])}</h1>{back}</section>'
 
 
-def shell(lang, url, title, description, indexing, content, stylesheets, scripts, metadata="", og_type="website"):
-    """Shared <head>/header/footer around `content`. `description` must already be escaped."""
+def shell(lang, url, title, description, indexing, content, stylesheets, scripts, select_href, metadata="", og_type="website"):
+    """Shared <head>/header/footer around `content`. `description` must already be escaped.
+    `select_href(code)` maps each language to the same page in that language."""
     copy = COPY[lang]
     brand = copy["name"]
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in stylesheets)
     lang_entry = " data-language-entry" if lang == "en" else ""
-    select = langswitch.select_html(lang, lambda code: route(code, ""))
+    select = langswitch.select_html(lang, select_href)
+    og_locale_alt = "\n".join(
+        f'<meta property="og:locale:alternate" content="{OG_LOCALE[code]}">'
+        for code in languages.SUPPORTED if code != lang
+    )
     return f"""<!doctype html>
 <html lang="{lang}" dir="{langswitch.dir_for(lang)}"{lang_entry}>
 <head>
@@ -215,8 +227,13 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/assets/design/garden.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:locale" content="{OG_LOCALE[lang]}">
+{og_locale_alt}
+<meta property="og:image" content="{BASE}/{OG_IMAGE}">
+<meta property="og:image:width" content="{OG_IMAGE_WIDTH}">
+<meta property="og:image:height" content="{OG_IMAGE_HEIGHT}">
+<meta property="og:image:alt" content="{esc(brand)}">
+<meta name="twitter:card" content="summary_large_image">
 {indexing}
 {stylesheet_tags}
 {metadata}
@@ -277,15 +294,27 @@ def render_page(lang, section, stylesheets, scripts, artwork):
     content = render_home(lang, copy, artwork) if is_home else render_detail(lang, section, copy)
     if missing:
         # 404 keeps the shared chrome but no canonical/hreflang and no language entry.
-        shell_html = shell(lang, url, title, description, indexing, content, stylesheets, scripts)
+        shell_html = shell(lang, url, title, description, indexing, content, stylesheets, scripts,
+                           lambda code: route(code, ""))
         return shell_html.replace(" data-language-entry", "")
-    return shell(lang, url, title, description, indexing, content, stylesheets, scripts, metadata=metadata)
+    return shell(lang, url, title, description, indexing, content, stylesheets, scripts,
+                 lambda code: route(code, section), metadata=metadata)
 
 
 def post_urls(slug):
     """Alternate URLs for a post — only the editions that actually exist, x-default = en."""
     editions = POSTS[slug]
     return {lang: BASE + route(lang, "journal/" + slug + "/") for lang in languages.SUPPORTED if lang in editions}
+
+
+def post_select_href(slug):
+    """Language select for a post page: the same post when that edition exists, otherwise the journal listing."""
+    editions = POSTS[slug]
+
+    def href(code):
+        return route(code, "journal/" + slug + "/") if code in editions else route(code, "journal/")
+
+    return href
 
 
 def render_post_page(lang, slug, stylesheets, scripts):
@@ -308,7 +337,7 @@ def render_post_page(lang, slug, stylesheets, scripts):
         publisher=seo.org_ref(),
     ))
     return shell(lang, url, title, description, indexing, render_post(lang, slug, copy),
-                 stylesheets, scripts, metadata=metadata, og_type="article")
+                 stylesheets, scripts, post_select_href(slug), metadata=metadata, og_type="article")
 
 
 def sitemap():
@@ -340,7 +369,7 @@ def llms():
         f"\n- [{esc(POSTS[slug]['en'][0]['title'])}]({BASE + route('en', 'journal/' + slug + '/')})"
         for slug, editions in (POSTS or {}).items() if "en" in editions
     )
-    return f"""# Raypetal / \ubc1b\uc744 \uc787\ub294 \uaf43\uc78e
+    return f"""# Raypetal / {COPY["ko"]["name"]}
 
 > A mirror puzzle by ipe studio. Tap mirrors to rotate them 90 degrees, lead the beam of light to each flower, and every bloom becomes the next light source.
 
@@ -376,6 +405,7 @@ def expected_files():
         asset_url("raypetal.css", css),
     )
     scripts = {"js": f"/assets/ipe-lang.js?v={langswitch.asset_version()}", "local": asset_url("language.js", script)}
+    og_image = (ROOT / OG_IMAGE).read_bytes()
     files = {
         "CNAME": DOMAIN + "\n",
         ".nojekyll": b"",
@@ -385,6 +415,7 @@ def expected_files():
         "assets/ipe-lang.js": langswitch.JS.read_bytes(),
         "assets/design/tokens.css": tokens,
         **{f"assets/design/{name}.svg": data for name, data in illustrations.items()},
+        OG_IMAGE: og_image,
         "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n",
         "sitemap.xml": sitemap(),
         "llms.txt": llms(),

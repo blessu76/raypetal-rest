@@ -1,4 +1,4 @@
-# Raypetal / 받을 잇는 꽃잎
+# Raypetal / 빛을 잇는 꽃잎
 
 > A mirror puzzle by ipe studio. Tap mirrors to rotate them 90 degrees, lead the beam of light to each flower, and every bloom becomes the next light source.
 
