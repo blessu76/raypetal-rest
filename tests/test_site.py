@@ -176,8 +176,9 @@ class SiteTests(unittest.TestCase):
                     self.assertEqual(len(page.find("a", href=site.COMPANY_TERMS)), 1)
 
     def test_privacy_body_matches_app_storage(self):
-        # The privacy body must describe the real app behavior: iCloud + Game Center on iOS,
-        # device-only storage on Android. The retired "shared cloud save" wording must be gone.
+        # The privacy body must describe the real app behavior: device-only storage on iOS and
+        # Android, with Game Center leaderboard sends on iOS. iCloud sync is not implemented yet,
+        # so neither the iCloud wording nor the retired "shared cloud save" wording may appear.
         # Source wording: foundry/F-043_lightgarden/20261209-sync-leaderboard.md.
         no_tracking = {
             "en": "It has no ads, no analytics trackers, and does not collect your personal data.",
@@ -193,7 +194,7 @@ class SiteTests(unittest.TestCase):
             "vi": "Không quảng cáo, không trình theo dõi phân tích, và không thu thập dữ liệu cá nhân của bạn.",
             "tr": "Reklam yok, analiz izleyicisi yok ve kişisel verilerini toplamaz.",
         }
-        retired = ("cloud save", "본인 클라우드", "自分のクラウド", "雲端存檔", "guardado en la nube",
+        retired = ("iCloud", "cloud save", "본인 클라우드", "自分のクラウド", "雲端存檔", "guardado en la nube",
                    "save na nuvem", "sauvegarde cloud", "Cloud-Speicher", "penyimpanan awanmu",
                    "เซฟบนคลาวด์", "bản lưu đám mây", "bulut kayd")
         for lang in site.languages.SUPPORTED:
@@ -202,7 +203,6 @@ class SiteTests(unittest.TestCase):
                 privacy = site.COPY[lang]["privacyText"]
                 self.assertTrue(privacy.endswith(no_tracking[lang]), lang)
                 self.assertIn(site.esc(privacy), html)
-                self.assertIn("iCloud", html)
                 self.assertIn("Game Center", html)
                 self.assertIn("Android", html)
                 for phrase in retired:
