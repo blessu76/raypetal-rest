@@ -100,7 +100,7 @@
     "journal": "저널",
     "journalIntro": "정원에서 온 기록: 거울 퍼즐이 어떻게 돌아가는지, 무엇을 다듬고 있는지, 레이페탈이 어디로 가는지 적습니다.",
     "journalEmpty": "아직 저널 글이 없어요. 정원에서 온 새 소식이 여기에 올라옵니다.",
-    "privacyText": "iOS에서 iCloud를 사용하면 정원별 러시 최고점과 언어 설정이 같은 Apple 계정의 기기 간에 동기화됩니다. Game Center에 로그인하면 햇살 화단 러시 점수가 Apple로 전송되며, 순위표에 Game Center 닉네임과 점수가 표시될 수 있습니다. 현재 Android판은 기록을 기기에만 저장하며 Google Play 게임즈 저장과 순위표는 지원하지 않습니다. 광고와 분석 추적기가 없으며 개인정보를 수집하지 않습니다.",
+    "privacyText": "iOS에서 iCloud를 사용하면 정원별 러시 최고점과 언어 설정이 같은 Apple 계정의 기기 간에 동기화됩니다. Game Center에 로그인하면 햇살 화단 러시 점수가 Apple로 전송되며, 순위표에 Game Center 닉네임과 점수가 표시될 수 있습니다. 현재 Android판은 기록을 기기에만 저장하며 Google Play 게임즈 저장과 순위표는 지원하지 않습니다. 광고나 분석 추적이 없고 개인정보를 수집하지 않습니다.",
     "termsText": "레이페탈은 개인적인 플레이를 위해 있는 그대로 제공됩니다. 두 가지 모드를 즐기고 저장을 이어 가세요.",
     "legalLead": "이 페이지는 짧은 요약입니다. 법적 효력이 있는 전문은 아래 ipe studio 페이지에 있습니다.",
     "legalText": "전문"
@@ -153,7 +153,7 @@
     "journal": "ジャーナル",
     "journalIntro": "庭からの記録：鏡のパズルの仕組み、調整中の点、Raypetal のこれからを書いていきます。",
     "journalEmpty": "まだジャーナルの記事はありません。庭からの新しい記録がここに並びます。",
-    "privacyText": "iOS では、iCloud を使うと、庭ごとのラッシュ最高スコアと言語設定が同じ Apple Account の端末間で同期されます。Game Center にサインインすると、陽だまりラッシュのスコアが Apple に送信され、ランキングに Game Center のニックネームとスコアが表示される場合があります。現在の Android 版では記録を端末内に保存し、Google Play Games のセーブやランキングは利用しません。 広告や解析トラッカーはなく、個人情報を収集しません。",
+    "privacyText": "iOS では、iCloud を使うと、庭ごとのラッシュ最高スコアと言語設定が同じ Apple Account の端末間で同期されます。Game Center にサインインすると、陽だまりラッシュのスコアが Apple に送信され、ランキングに Game Center のニックネームとスコアが表示される場合があります。現在の Android 版では記録を端末内に保存し、Google Play Games のセーブやランキングは利用しません。広告や解析トラッカーはなく、個人情報を収集しません。",
     "termsText": "Raypetal は個人で遊ぶために現状のまま提供されます。2 つのモードを楽しみ、保存を続けてください。",
     "legalLead": "このページは短い要約です。法的に有効な全文は下の ipe studio のページにあります。",
     "legalText": "全文"
@@ -206,7 +206,7 @@
     "journal": "日誌",
     "journalIntro": "來自花園的紀錄：鏡子解謎怎麼運作、我們正在調整什麼、Raypetal 接下來往哪走。",
     "journalEmpty": "還沒有日誌文章。來自花園的新紀錄會出現在這裡。",
-    "privacyText": "在 iOS 上，使用 iCloud 時，各花園的競速最高分與語言設定會在使用相同 Apple 帳號的裝置間同步。登入 Game Center 後，晴光花園競速分數會傳送給 Apple，排行榜可能顯示你的 Game Center 暱稱和分數。目前 Android 版將紀錄儲存在裝置上，不使用 Google Play 遊戲的儲存或排行榜。 沒有廣告，也沒有分析追蹤器，不會蒐集你的個人資料。",
+    "privacyText": "在 iOS 上，使用 iCloud 時，各花園的競速最高分與語言設定會在使用相同 Apple 帳號的裝置間同步。登入 Game Center 後，晴光花園競速分數會傳送給 Apple，排行榜可能顯示你的 Game Center 暱稱和分數。目前 Android 版將紀錄儲存在裝置上，不使用 Google Play 遊戲的儲存或排行榜。沒有廣告、沒有分析追蹤，也不蒐集你的個人資料。",
     "termsText": "Raypetal 以現狀提供，供個人遊玩。享受兩種模式，保留你的存檔。",
     "legalLead": "本頁是簡短摘要。具法律效力的完整條文在下方 ipe studio 頁面。",
     "legalText": "完整條文"
@@ -259,7 +259,7 @@
     "journal": "Diario",
     "journalIntro": "Notas del jardín: cómo funciona el puzle de espejos, qué estamos puliendo y hacia dónde va Raypetal.",
     "journalEmpty": "Todavía no hay entradas. Aquí aparecerán las nuevas notas del jardín.",
-    "privacyText": "En iOS, iCloud sincroniza tus mejores puntuaciones de carrera por jardín y tu idioma entre dispositivos con la misma cuenta de Apple. Si inicias sesión en Game Center, tu puntuación de la carrera en el jardín soleado se envía a Apple y la clasificación puede mostrar tu alias de Game Center y tu puntuación. En Android, Raypetal guarda los récords en el dispositivo y actualmente no usa el guardado ni las clasificaciones de Google Play Juegos. No tiene anuncios, ni rastreadores de analítica, y no recopila tus datos personales.",
+    "privacyText": "En iOS, iCloud sincroniza tus mejores puntuaciones de carrera por jardín y tu idioma entre dispositivos con la misma cuenta de Apple. Si inicias sesión en Game Center, tu puntuación de la carrera en el jardín soleado se envía a Apple y la clasificación puede mostrar tu alias de Game Center y tu puntuación. En Android, Raypetal guarda los récords en el dispositivo y actualmente no usa el guardado ni las clasificaciones de Google Play Juegos. No tiene anuncios, ni rastreadores de analítica, ni recoge tus datos personales.",
     "termsText": "Raypetal se ofrece tal cual para jugar en privado. Disfruta de los dos modos y conserva tus partidas.",
     "legalLead": "Esta página es un resumen breve. El texto completo y vinculante está en la página de ipe studio enlazada abajo.",
     "legalText": "Texto completo"
@@ -312,7 +312,7 @@
     "journal": "Diário",
     "journalIntro": "Notas do jardim: como funciona o quebra-cabeça de espelhos, o que estamos ajustando e para onde o Raypetal vai.",
     "journalEmpty": "Ainda não há publicações. As novas notas do jardim vão aparecer aqui.",
-    "privacyText": "No iOS, o iCloud sincroniza suas melhores pontuações de corrida por jardim e o idioma entre aparelhos com a mesma Conta Apple. Ao entrar no Game Center, sua pontuação na Corrida no Jardim Ensolarado é enviada à Apple, e o ranking pode mostrar seu apelido do Game Center e sua pontuação. No Android, Raypetal guarda os recordes no aparelho e, atualmente, não usa os jogos salvos nem os rankings do Google Play Games. Não tem anúncios, nem rastreadores de análise, e não coleta seus dados pessoais.",
+    "privacyText": "No iOS, o iCloud sincroniza suas melhores pontuações de corrida por jardim e o idioma entre aparelhos com a mesma Conta Apple. Ao entrar no Game Center, sua pontuação na Corrida no Jardim Ensolarado é enviada à Apple, e o ranking pode mostrar seu apelido do Game Center e sua pontuação. No Android, Raypetal guarda os recordes no aparelho e, atualmente, não usa os jogos salvos nem os rankings do Google Play Games. Não tem anúncios, nem rastreadores de análise, nem coleta seus dados pessoais.",
     "termsText": "O Raypetal é fornecido como está para jogo pessoal. Aproveite os dois modos e mantenha seus saves.",
     "legalLead": "Esta página é um resumo curto. O texto completo e vinculante está na página da ipe studio indicada abaixo.",
     "legalText": "Texto completo"
@@ -365,7 +365,7 @@
     "journal": "Journal",
     "journalIntro": "Notes du jardin : le fonctionnement du puzzle de miroirs, ce que nous peaufinons et où va Raypetal.",
     "journalEmpty": "Pas encore d'article. Les nouvelles notes du jardin apparaîtront ici.",
-    "privacyText": "Sur iOS, iCloud synchronise vos meilleurs scores de course dans chaque jardin et votre langue entre les appareils utilisant le même compte Apple. Si vous êtes connecté à Game Center, votre score de la Course au jardin ensoleillé est envoyé à Apple. Le classement peut afficher votre pseudo Game Center et votre score. Sur Android, Raypetal enregistre actuellement les records sur l’appareil et n’utilise ni les sauvegardes ni les classements de Google Play Jeux. Sans publicité ni traqueurs d’analyse, et ne collecte pas vos données personnelles.",
+    "privacyText": "Sur iOS, iCloud synchronise vos meilleurs scores de course dans chaque jardin et votre langue entre les appareils utilisant le même compte Apple. Si vous êtes connecté à Game Center, votre score de la Course au jardin ensoleillé est envoyé à Apple. Le classement peut afficher votre pseudo Game Center et votre score. Sur Android, Raypetal enregistre actuellement les records sur l’appareil et n’utilise ni les sauvegardes ni les classements de Google Play Jeux. Aucune publicité, aucun traceur d’analyse et aucune collecte de vos données personnelles.",
     "termsText": "Raypetal est fourni en l'état pour un usage personnel. Profitez des deux modes et gardez vos sauvegardes.",
     "legalLead": "Cette page est un bref résumé. Le texte complet et contraignant se trouve sur la page ipe studio liée ci-dessous.",
     "legalText": "Texte complet"
@@ -471,7 +471,7 @@
     "journal": "Jurnal",
     "journalIntro": "Catatan dari taman: cara kerja teka-teki cermin, apa yang sedang kami rapikan, dan ke mana Raypetal menuju.",
     "journalEmpty": "Belum ada tulisan. Catatan baru dari taman akan muncul di sini.",
-    "privacyText": "Di iOS, iCloud menyinkronkan skor lomba tertinggi di setiap taman dan setelan bahasa di perangkat dengan Akun Apple yang sama. Saat masuk ke Game Center, skor Lomba Taman Cerah dikirim ke Apple, dan papan peringkat dapat menampilkan nama panggilan serta skor Game Center. Di Android, saat ini Raypetal menyimpan rekor di perangkat dan tidak menggunakan penyimpanan atau papan peringkat Google Play Game. Tanpa iklan, tanpa pelacak analitik, dan tidak mengumpulkan data pribadimu.",
+    "privacyText": "Di iOS, iCloud menyinkronkan skor lomba tertinggi di setiap taman dan setelan bahasa di perangkat dengan Akun Apple yang sama. Saat masuk ke Game Center, skor Lomba Taman Cerah dikirim ke Apple, dan papan peringkat dapat menampilkan nama panggilan serta skor Game Center. Di Android, saat ini Raypetal menyimpan rekor di perangkat dan tidak menggunakan penyimpanan atau papan peringkat Google Play Game. Tidak ada iklan, tanpa pelacak analitik, dan tidak mengumpulkan data pribadimu.",
     "termsText": "Raypetal disediakan apa adanya untuk permainan pribadi. Nikmati dua mode dan simpan progresmu.",
     "legalLead": "Halaman ini ringkasan singkat. Kata lengkap yang mengikat secara hukum ada di halaman ipe studio yang ditautkan di bawah.",
     "legalText": "Teks lengkap"
@@ -524,7 +524,7 @@
     "journal": "บันทึก",
     "journalIntro": "บันทึกจากสวน: ปริศนากระจกทำงานอย่างไร เรากำลังขัดเกลาอะไร และ Raypetal กำลังมุ่งไปที่ไหน",
     "journalEmpty": "ยังไม่มีบทบันทึก บันทึกใหม่จากสวนจะปรากฏที่นี่",
-    "privacyText": "ใน iOS เมื่อใช้ iCloud คะแนนสูงสุดของโหมดแข่งในแต่ละสวนและการตั้งค่าภาษาจะซิงค์ระหว่างอุปกรณ์ที่ใช้บัญชี Apple เดียวกัน เมื่อเข้าสู่ระบบ Game Center คะแนนแข่งสวนแสงแดดจะถูกส่งไปยัง Apple และกระดานผู้นำอาจแสดงชื่อเล่น Game Center กับคะแนนของคุณ ปัจจุบัน Raypetal บน Android บันทึกสถิติไว้ในอุปกรณ์และไม่ใช้การบันทึกเกมหรือกระดานผู้นำของ Google Play Games ไม่มีโฆษณา ไม่มีตัวติดตามการวิเคราะห์ และไม่เก็บข้อมูลส่วนตัวของคุณ",
+    "privacyText": "ใน iOS เมื่อใช้ iCloud คะแนนสูงสุดของโหมดแข่งในแต่ละสวนและการตั้งค่าภาษาจะซิงค์ระหว่างอุปกรณ์ที่ใช้บัญชี Apple เดียวกัน เมื่อเข้าสู่ระบบ Game Center คะแนนแข่งสวนแสงแดดจะถูกส่งไปยัง Apple และกระดานผู้นำอาจแสดงชื่อเล่น Game Center กับคะแนนของคุณ ปัจจุบัน Raypetal บน Android บันทึกสถิติไว้ในอุปกรณ์และไม่ใช้การบันทึกเกมหรือกระดานผู้นำของ Google Play Games ไม่มีโฆษณา ไม่มีตัวติดตาม analytics และไม่เก็บข้อมูลส่วนตัวของคุณ",
     "termsText": "Raypetal ให้บริการตามสภาพสำหรับการเล่นส่วนตัว เพลิดเพลินกับสองโหมดและเก็บเซฟของคุณไว้",
     "legalLead": "หน้านี้เป็นบทสรุปสั้น ข้อความฉบับเต็มที่มีผลทางกฎหมายอยู่ในหน้า ipe studio ที่ลิงก์ไว้ด้านล่าง",
     "legalText": "ข้อความฉบับเต็ม"
@@ -577,7 +577,7 @@
     "journal": "Nhật ký",
     "journalIntro": "Ghi chép từ khu vườn: câu đố gương hoạt động thế nào, chúng tôi đang chỉnh sửa gì và Raypetal đang đi về đâu.",
     "journalEmpty": "Chưa có bài nào. Những ghi chép mới từ khu vườn sẽ xuất hiện ở đây.",
-    "privacyText": "Trên iOS, iCloud đồng bộ điểm đua cao nhất của từng khu vườn và tùy chọn ngôn ngữ giữa các thiết bị dùng cùng Tài khoản Apple. Khi bạn đăng nhập Game Center, điểm Đua vườn nắng được gửi tới Apple và bảng xếp hạng có thể hiển thị biệt danh Game Center cùng điểm của bạn. Trên Android, Raypetal hiện lưu kỷ lục trên thiết bị và không dùng tính năng lưu trò chơi hay bảng xếp hạng của Google Play Games. Không có quảng cáo, không có trình theo dõi phân tích và không thu thập dữ liệu cá nhân của bạn.",
+    "privacyText": "Trên iOS, iCloud đồng bộ điểm đua cao nhất của từng khu vườn và tùy chọn ngôn ngữ giữa các thiết bị dùng cùng Tài khoản Apple. Khi bạn đăng nhập Game Center, điểm Đua vườn nắng được gửi tới Apple và bảng xếp hạng có thể hiển thị biệt danh Game Center cùng điểm của bạn. Trên Android, Raypetal hiện lưu kỷ lục trên thiết bị và không dùng tính năng lưu trò chơi hay bảng xếp hạng của Google Play Games. Không quảng cáo, không trình theo dõi phân tích, và không thu thập dữ liệu cá nhân của bạn.",
     "termsText": "Raypetal được cung cấp nguyên trạng để chơi cá nhân. Hãy tận hưởng hai chế độ và giữ lại bản lưu.",
     "legalLead": "Trang này là bản tóm tắt ngắn. Toàn văn có hiệu lực pháp lý nằm ở trang ipe studio được liên kết bên dưới.",
     "legalText": "Toàn văn"
@@ -630,7 +630,7 @@
     "journal": "Günlük",
     "journalIntro": "Bahçeden notlar: ayna bulmacası nasıl işliyor, neyi cilalıyoruz ve Raypetal nereye gidiyor.",
     "journalEmpty": "Henüz yazı yok. Bahçeden yeni notlar burada görünecek.",
-    "privacyText": "iOS’ta iCloud, her bahçedeki en yüksek yarış puanını ve dil ayarını aynı Apple Hesabını kullanan cihazlar arasında eşitler. Game Center’da oturum açtığında Güneşli Bahçe Yarışı puanın Apple’a gönderilir. Liderlik tablosunda Game Center takma adın ve puanın görünebilir. Raypetal, Android’de şu anda rekorları cihazda saklar ve Google Play Oyunlar’ın kayıt veya liderlik tablolarını kullanmaz. Reklam yok, analiz izleyicisi yok ve kişisel verilerinizi toplamaz.",
+    "privacyText": "iOS’ta iCloud, her bahçedeki en yüksek yarış puanını ve dil ayarını aynı Apple Hesabını kullanan cihazlar arasında eşitler. Game Center’da oturum açtığında Güneşli Bahçe Yarışı puanın Apple’a gönderilir. Liderlik tablosunda Game Center takma adın ve puanın görünebilir. Raypetal, Android’de şu anda rekorları cihazda saklar ve Google Play Oyunlar’ın kayıt veya liderlik tablolarını kullanmaz. Reklam yok, analiz izleyicisi yok ve kişisel verilerini toplamaz.",
     "termsText": "Raypetal kişisel oyun için olduğu gibi sunulur. İki modun keyfini çıkarın ve kayıtlarınızı koruyun.",
     "legalLead": "Bu sayfa kısa bir özettir. Hukuken bağlayıcı tam metin aşağıda bağlantısı verilen ipe studio sayfasındadır.",
     "legalText": "Tam metin"

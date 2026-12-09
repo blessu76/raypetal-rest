@@ -203,13 +203,14 @@ def render_detail(lang, section, copy):
     return f'<section class="page wrap"><h1>{esc(copy["missing"])}</h1>{back}</section>'
 
 
-def shell(lang, url, title, description, indexing, content, stylesheets, scripts, select_href, metadata="", og_type="website"):
+def shell(lang, url, title, description, indexing, content, stylesheets, scripts, select_href, metadata="", og_type="website", entry=True):
     """Shared <head>/header/footer around `content`. `description` must already be escaped.
-    `select_href(code)` maps each language to the same page in that language."""
+    `select_href(code)` maps each language to the same page in that language.
+    `entry` marks the page as an auto-redirect entry point for the browser language."""
     copy = COPY[lang]
     brand = copy["name"]
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in stylesheets)
-    lang_entry = " data-language-entry" if lang == "en" else ""
+    lang_entry = " data-language-entry" if (entry and lang == "en") else ""
     select = langswitch.select_html(lang, select_href)
     og_locale_alt = "\n".join(
         f'<meta property="og:locale:alternate" content="{OG_LOCALE[code]}">'
@@ -336,8 +337,10 @@ def render_post_page(lang, slug, stylesheets, scripts):
         description=meta["desc"],
         publisher=seo.org_ref(),
     ))
+    # A journal post is never an entry point: the language auto-redirect would bounce readers of an
+    # untranslated post to that language's journal listing, closing the listing↔post loop.
     return shell(lang, url, title, description, indexing, render_post(lang, slug, copy),
-                 stylesheets, scripts, post_select_href(slug), metadata=metadata, og_type="article")
+                 stylesheets, scripts, post_select_href(slug), metadata=metadata, og_type="article", entry=False)
 
 
 def sitemap():

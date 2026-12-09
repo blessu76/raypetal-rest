@@ -118,10 +118,18 @@ class SiteTests(unittest.TestCase):
     def test_language_select_on_journal_posts(self):
         # A post keeps its edition when it exists; every other language falls back to that
         # language's journal listing (the post is not translated there yet).
+        #
+        # A post page must never carry data-language-entry: the language auto-redirect in
+        # assets/language.js follows the browser language, so on a post without that translation
+        # it would bounce the reader to that language's journal listing — closing a listing↔post
+        # loop. See build_site.render_post_page(entry=False).
         for slug, editions in site.POSTS.items():
             for lang in editions:
                 with self.subTest(slug=slug, lang=lang):
-                    page = Page(site.PUBLIC / site.route(lang, "journal/" + slug + "/").lstrip("/") / "index.html")
+                    path = site.PUBLIC / site.route(lang, "journal/" + slug + "/").lstrip("/") / "index.html"
+                    html = path.read_text(encoding="utf-8")
+                    self.assertNotIn("data-language-entry", html)
+                    page = Page(path)
                     values = {option["lang"]: option["value"] for option in page.find("option")}
                     expected = {
                         code: site.route(code, "journal/" + slug + "/") if code in editions else site.route(code, "journal/")
@@ -129,9 +137,33 @@ class SiteTests(unittest.TestCase):
                     }
                     self.assertEqual(values, expected)
 
+    def test_language_entry_pages_are_same_page_translations(self):
+        for lang in site.languages.SUPPORTED:
+            for section in site.SECTIONS:
+                with self.subTest(lang=lang, section=section):
+                    path = site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html"
+                    html = path.read_text(encoding="utf-8")
+                    if "data-language-entry" not in html:
+                        continue
+                    page = Page(path)
+                    values = {option["lang"]: option["value"] for option in page.find("option")}
+                    self.assertEqual(
+                        values,
+                        {code: site.route(code, section) for code in site.languages.SUPPORTED},
+                    )
+
     def test_404_has_no_language_entry(self):
         html = (site.PUBLIC / "404.html").read_text(encoding="utf-8")
         self.assertNotIn("data-language-entry", html)
+
+    def test_other_app_id_absent_from_public(self):
+        # The site must not leak the unrelated app id 6838716235 anywhere in the generated output.
+        foreign_app_id = "6838716235"
+        for path in site.PUBLIC.rglob("*"):
+            if not path.is_file():
+                continue
+            with self.subTest(path=path.relative_to(site.PUBLIC).as_posix()):
+                self.assertNotIn(foreign_app_id, path.read_text(encoding="utf-8", errors="ignore"))
 
     def test_local_legal_pages(self):
         for lang in site.languages.SUPPORTED:
@@ -149,17 +181,17 @@ class SiteTests(unittest.TestCase):
         # Source wording: foundry/F-043_lightgarden/20261209-sync-leaderboard.md.
         no_tracking = {
             "en": "It has no ads, no analytics trackers, and does not collect your personal data.",
-            "ko": "광고와 분석 추적기가 없으며 개인정보를 수집하지 않습니다.",
+            "ko": "광고나 분석 추적이 없고 개인정보를 수집하지 않습니다.",
             "ja": "広告や解析トラッカーはなく、個人情報を収集しません。",
-            "zh-Hant": "沒有廣告，也沒有分析追蹤器，不會蒐集你的個人資料。",
-            "es": "No tiene anuncios, ni rastreadores de analítica, y no recopila tus datos personales.",
-            "pt-BR": "Não tem anúncios, nem rastreadores de análise, e não coleta seus dados pessoais.",
-            "fr": "Sans publicité ni traqueurs d’analyse, et ne collecte pas vos données personnelles.",
+            "zh-Hant": "沒有廣告、沒有分析追蹤，也不蒐集你的個人資料。",
+            "es": "No tiene anuncios, ni rastreadores de analítica, ni recoge tus datos personales.",
+            "pt-BR": "Não tem anúncios, nem rastreadores de análise, nem coleta seus dados pessoais.",
+            "fr": "Aucune publicité, aucun traceur d’analyse et aucune collecte de vos données personnelles.",
             "de": "Keine Werbung, keine Analyse-Tracker und keine Erhebung deiner persönlichen Daten.",
-            "id": "Tanpa iklan, tanpa pelacak analitik, dan tidak mengumpulkan data pribadimu.",
-            "th": "ไม่มีโฆษณา ไม่มีตัวติดตามการวิเคราะห์ และไม่เก็บข้อมูลส่วนตัวของคุณ",
-            "vi": "Không có quảng cáo, không có trình theo dõi phân tích và không thu thập dữ liệu cá nhân của bạn.",
-            "tr": "Reklam yok, analiz izleyicisi yok ve kişisel verilerinizi toplamaz.",
+            "id": "Tidak ada iklan, tanpa pelacak analitik, dan tidak mengumpulkan data pribadimu.",
+            "th": "ไม่มีโฆษณา ไม่มีตัวติดตาม analytics และไม่เก็บข้อมูลส่วนตัวของคุณ",
+            "vi": "Không quảng cáo, không trình theo dõi phân tích, và không thu thập dữ liệu cá nhân của bạn.",
+            "tr": "Reklam yok, analiz izleyicisi yok ve kişisel verilerini toplamaz.",
         }
         retired = ("cloud save", "본인 클라우드", "自分のクラウド", "雲端存檔", "guardado en la nube",
                    "save na nuvem", "sauvegarde cloud", "Cloud-Speicher", "penyimpanan awanmu",
