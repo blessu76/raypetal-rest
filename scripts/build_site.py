@@ -34,6 +34,28 @@ MARKS = ("mirror", "petal", "ray")
 OG_IMAGE = "assets/design/og-card.png"
 OG_IMAGE_WIDTH = 1200
 OG_IMAGE_HEIGHT = 630
+THEME_COLOR = "#2f5d4a"
+# Icon files derived from the app icon (foundry F-044 icon-B): favicon set, apple-touch, manifest,
+# and the square 512 the game hub (play.ipe.rest) picks up. Copied verbatim into public/assets/.
+ICON_FILES = (
+    "favicon-16.png", "favicon-32.png", "favicon-48.png",
+    "apple-touch-icon.png", "icon-192.png", "icon-512.png",
+)
+MANIFEST_FILE = "site.webmanifest"
+MANIFEST = {
+    "name": "Raypetal",
+    "short_name": "Raypetal",
+    "description": "A mirror puzzle — tap mirrors to rotate the beam of light to each flower.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f6f2e6",
+    "theme_color": THEME_COLOR,
+    "icons": [
+        {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    ],
+}
 OG_LOCALE = {
     "en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hant": "zh_TW", "es": "es_ES", "pt-BR": "pt_BR",
     "fr": "fr_FR", "de": "de_DE", "id": "id_ID", "th": "th_TH", "vi": "vi_VN", "tr": "tr_TR",
@@ -203,6 +225,23 @@ def render_detail(lang, section, copy):
     return f'<section class="page wrap"><h1>{esc(copy["missing"])}</h1>{back}</section>'
 
 
+def manifest_text():
+    return json.dumps(MANIFEST, ensure_ascii=False, indent=2) + "\n"
+
+
+def head_icons():
+    """favicon · apple-touch · manifest links, each cache-busted by its file's bytes.
+    All point at the app icon (foundry F-044 icon-B) so app, web and hub share one source."""
+    lines = [
+        f'<link rel="icon" type="image/png" sizes="16x16" href="{esc(asset_url("favicon-16.png", (ROOT / "assets/favicon-16.png").read_bytes()))}">',
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{esc(asset_url("favicon-32.png", (ROOT / "assets/favicon-32.png").read_bytes()))}">',
+        f'<link rel="icon" type="image/png" sizes="48x48" href="{esc(asset_url("favicon-48.png", (ROOT / "assets/favicon-48.png").read_bytes()))}">',
+        f'<link rel="apple-touch-icon" href="{esc(asset_url("apple-touch-icon.png", (ROOT / "assets/apple-touch-icon.png").read_bytes()))}">',
+        f'<link rel="manifest" href="{esc(asset_url(MANIFEST_FILE, manifest_text().encode("utf-8")))}">',
+    ]
+    return "\n".join(lines)
+
+
 def shell(lang, url, title, description, indexing, content, stylesheets, scripts, select_href, metadata="", og_type="website", entry=True):
     """Shared <head>/header/footer around `content`. `description` must already be escaped.
     `select_href(code)` maps each language to the same page in that language.
@@ -212,6 +251,7 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in stylesheets)
     lang_entry = " data-language-entry" if (entry and lang == "en") else ""
     select = langswitch.select_html(lang, select_href)
+    og_image = og_image_url()
     og_locale_alt = "\n".join(
         f'<meta property="og:locale:alternate" content="{OG_LOCALE[code]}">'
         for code in languages.SUPPORTED if code != lang
@@ -223,6 +263,7 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{description}">
+<meta name="theme-color" content="{THEME_COLOR}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(brand)}">
 <meta property="og:title" content="{esc(title)}">
@@ -230,11 +271,12 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{OG_LOCALE[lang]}">
 {og_locale_alt}
-<meta property="og:image" content="{BASE}/{OG_IMAGE}">
+<meta property="og:image" content="{BASE}{og_image}">
 <meta property="og:image:width" content="{OG_IMAGE_WIDTH}">
 <meta property="og:image:height" content="{OG_IMAGE_HEIGHT}">
 <meta property="og:image:alt" content="{esc(brand)}">
 <meta name="twitter:card" content="summary_large_image">
+{head_icons()}
 {indexing}
 {stylesheet_tags}
 {metadata}
@@ -394,6 +436,11 @@ def asset_url(name, data):
     return f"/assets/{name}?v={hashlib.sha256(data).hexdigest()[:10]}"
 
 
+def og_image_url():
+    """`/assets/design/og-card.png?v=<hash>` — OG_IMAGE already carries its own path."""
+    return f"/{OG_IMAGE}?v={hashlib.sha256((ROOT / OG_IMAGE).read_bytes()).hexdigest()[:10]}"
+
+
 def expected_files():
     css = (ROOT / "assets/raypetal.css").read_bytes()
     script = (ROOT / "assets/language.js").read_bytes()
@@ -409,6 +456,8 @@ def expected_files():
     )
     scripts = {"js": f"/assets/ipe-lang.js?v={langswitch.asset_version()}", "local": asset_url("language.js", script)}
     og_image = (ROOT / OG_IMAGE).read_bytes()
+    icons = {f"assets/{name}": (ROOT / "assets" / name).read_bytes() for name in ICON_FILES}
+    manifest = manifest_text()
     files = {
         "CNAME": DOMAIN + "\n",
         ".nojekyll": b"",
@@ -419,6 +468,8 @@ def expected_files():
         "assets/design/tokens.css": tokens,
         **{f"assets/design/{name}.svg": data for name, data in illustrations.items()},
         OG_IMAGE: og_image,
+        **icons,
+        f"assets/{MANIFEST_FILE}": manifest,
         "robots.txt": f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n",
         "sitemap.xml": sitemap(),
         "llms.txt": llms(),

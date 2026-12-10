@@ -1,0 +1,22 @@
+{
+  "name": "Raypetal",
+  "short_name": "Raypetal",
+  "description": "A mirror puzzle — tap mirrors to rotate the beam of light to each flower.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e6",
+  "theme_color": "#2f5d4a",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

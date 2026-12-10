@@ -179,7 +179,7 @@ class SiteTests(unittest.TestCase):
         # The privacy body must describe the real app behavior: device-only storage on iOS and
         # Android, with Game Center leaderboard sends on iOS. iCloud sync is not implemented yet,
         # so neither the iCloud wording nor the retired "shared cloud save" wording may appear.
-        # Source wording: foundry/F-043_lightgarden/20261209-sync-leaderboard.md.
+        # Source wording: foundry/F-044_lightgarden/20261209-sync-leaderboard.md.
         no_tracking = {
             "en": "It has no ads, no analytics trackers, and does not collect your personal data.",
             "ko": "광고나 분석 추적이 없고 개인정보를 수집하지 않습니다.",
@@ -279,13 +279,39 @@ class SiteTests(unittest.TestCase):
         width = int.from_bytes(png.read_bytes()[16:20], "big")
         height = int.from_bytes(png.read_bytes()[20:24], "big")
         self.assertEqual((width, height), (site.OG_IMAGE_WIDTH, site.OG_IMAGE_HEIGHT))
+        og_url = site.og_image_url()
         for lang in site.languages.SUPPORTED:
             with self.subTest(lang=lang):
                 page = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
-                self.assertEqual(page.find("meta", property="og:image")[0]["content"], f"{site.BASE}/{site.OG_IMAGE}")
+                self.assertEqual(page.find("meta", property="og:image")[0]["content"], f"{site.BASE}{og_url}")
                 self.assertEqual(page.find("meta", property="og:image:width")[0]["content"], str(site.OG_IMAGE_WIDTH))
                 self.assertEqual(page.find("meta", property="og:image:height")[0]["content"], str(site.OG_IMAGE_HEIGHT))
                 self.assertEqual(page.find("meta", property="og:locale")[0]["content"], site.OG_LOCALE[lang])
+
+    def test_icons_and_manifest(self):
+        # Favicons, apple-touch, manifest and the square 512 all derive from the app icon
+        # (foundry F-044 icon-B); app, web and hub share one source. Every size is a PNG of the
+        # exact pixel size, present in public/, and linked from every page with cache-busting.
+        sizes = {
+            "favicon-16.png": 16, "favicon-32.png": 32, "favicon-48.png": 48,
+            "apple-touch-icon.png": 180, "icon-192.png": 192, "icon-512.png": 512,
+        }
+        for name, size in sizes.items():
+            with self.subTest(icon=name):
+                data = (site.PUBLIC / "assets" / name).read_bytes()
+                self.assertEqual(data[:8], b"\x89PNG\r\n\x1a\n")
+                self.assertEqual((int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")), (size, size))
+        manifest = json.loads((site.PUBLIC / "assets" / site.MANIFEST_FILE).read_text(encoding="utf-8"))
+        self.assertEqual({i["sizes"] for i in manifest["icons"]}, {"192x192", "512x512"})
+        self.assertEqual(manifest["theme_color"], site.THEME_COLOR)
+        for lang in site.languages.SUPPORTED:
+            with self.subTest(lang=lang):
+                page = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
+                icons = page.find("link", rel="icon")
+                self.assertEqual({i["sizes"] for i in icons}, {"16x16", "32x32", "48x48"})
+                self.assertEqual(len(page.find("link", rel="apple-touch-icon")), 1)
+                self.assertEqual(len(page.find("link", rel="manifest")), 1)
+                self.assertEqual(page.find("meta", name="theme-color")[0]["content"], site.THEME_COLOR)
 
     def test_journal_posts_have_pages_and_alternates(self):
         for slug, editions in site.POSTS.items():
