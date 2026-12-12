@@ -34,7 +34,7 @@ MARKS = ("mirror", "petal", "ray")
 OG_IMAGE = "assets/design/og-card.png"
 OG_IMAGE_WIDTH = 1200
 OG_IMAGE_HEIGHT = 630
-THEME_COLOR = "#2f5d4a"
+THEME_COLOR = "#4434ad"
 # Icon files derived from the app icon (foundry F-044 icon-B): favicon set, apple-touch, manifest,
 # and the square 512 the game hub (play.ipe.rest) picks up. Copied verbatim into public/assets/.
 ICON_FILES = (
@@ -49,7 +49,7 @@ MANIFEST = {
     "start_url": "/",
     "scope": "/",
     "display": "standalone",
-    "background_color": "#f6f2e6",
+    "background_color": "#f8f1e2",
     "theme_color": THEME_COLOR,
     "icons": [
         {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
@@ -108,24 +108,17 @@ def render_home(lang, copy, artwork):
     <p class="tagline">{esc(copy["tagline"])}</p>
     <h1>{esc(copy["name"])}</h1>
     <p class="hero-line">{esc(copy["hero"])}</p>
-    <p class="intro">{esc(copy["description"])}</p>
     <div class="actions">
       <a class="action" href="{route(lang, 'play/')}">{esc(copy["how"])}</a>
       <button type="button" disabled class="action store" data-store-url="{APP_STORE}">App Store <span>{esc(copy["soon"])}</span></button>
     </div>
   </div>
   <div class="scene">
-    <img class="garden-art" src="{artwork['garden']}" width="137" height="123" alt="">
-    <span class="spark spark-first" aria-hidden="true">
-      <img src="{artwork['mirror']}" width="52" height="50" alt="">
-      <img class="spark-mark" src="{artwork['petal']}" width="24" height="24" alt="">
-    </span>
-    <span class="spark spark-second" aria-hidden="true">
-      <img src="{artwork['mirror']}" width="52" height="50" alt="">
-      <img class="spark-mark" src="{artwork['ray']}" width="24" height="24" alt="">
-    </span>
+    <p class="scene-label"><span aria-hidden="true"></span>{esc(copy["tagline"])}</p>
+    <img class="garden-art" src="{artwork['garden']}" width="720" height="600" alt="{esc(copy["hero"])}" fetchpriority="high">
     <p class="round">{esc(copy["round"])}</p>
   </div>
+  <p class="intro hero-intro">{esc(copy["description"])}</p>
 </section>
 <section class="how wrap">
   <div><h2>{esc(copy["how"])}</h2><ol>{rules}</ol></div>
@@ -248,6 +241,7 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
     `entry` marks the page as an auto-redirect entry point for the browser language."""
     copy = COPY[lang]
     brand = copy["name"]
+    brand_icon = asset_url("icon-192.png", (ROOT / "assets/icon-192.png").read_bytes())
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in stylesheets)
     lang_entry = " data-language-entry" if (entry and lang == "en") else ""
     select = langswitch.select_html(lang, select_href)
@@ -286,7 +280,7 @@ def shell(lang, url, title, description, indexing, content, stylesheets, scripts
 <body>
 <header class="masthead">
   <div class="wrap">
-    <a class="wordmark" href="{route(lang)}"><span class="brand-mark" aria-hidden="true">\u2740</span>{esc(brand)}</a>
+    <a class="wordmark" href="{route(lang)}"><img class="brand-icon" src="{brand_icon}" width="44" height="44" alt="">{esc(brand)}</a>
     <div class="header-links"><a href="{route(lang, 'journal/')}">{esc(copy["journal"])}</a>{select}</div>
   </div>
 </header>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raypetal | Mirror Puzzle</title>
 <meta name="description" content="A dark garden waits for light. Tap a mirror to rotate it 90 degrees and send a beam of light across the board until it reaches the flower.">
-<meta name="theme-color" content="#2f5d4a">
+<meta name="theme-color" content="#4434ad">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raypetal">
 <meta property="og:title" content="Raypetal | Mirror Puzzle">
@@ -32,7 +32,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=8820547b81">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=10a36bf795">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=e0bc9049cc">
-<link rel="manifest" href="/assets/site.webmanifest?v=3bd8e89f6d">
+<link rel="manifest" href="/assets/site.webmanifest?v=ed12877e91">
 <link rel="canonical" href="https://raypetal.ipe.rest/">
 <link rel="alternate" hreflang="en" href="https://raypetal.ipe.rest/">
 <link rel="alternate" hreflang="ko" href="https://raypetal.ipe.rest/ko/">
@@ -48,8 +48,8 @@
 <link rel="alternate" hreflang="tr" href="https://raypetal.ipe.rest/tr/">
 <link rel="alternate" hreflang="x-default" href="https://raypetal.ipe.rest/">
 <link rel="stylesheet" href="/assets/ipe-kit.css?v=0.2.0-17090b32">
-<link rel="stylesheet" href="/assets/design/tokens.css?v=7d9cb004e8">
-<link rel="stylesheet" href="/assets/raypetal.css?v=81987ee0a2">
+<link rel="stylesheet" href="/assets/design/tokens.css?v=c611f69b7b">
+<link rel="stylesheet" href="/assets/raypetal.css?v=a47fc2282e">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ipe.rest/#organization","name":"ipe()","url":"https://ipe.rest/","logo":{"@type":"ImageObject","url":"https://ipe.rest/icon-512.png","width":512,"height":512}},{"@type":["VideoGame","MobileApplication"],"@id":"https://raypetal.ipe.rest/#game","name":"Raypetal","alternateName":["Raypetal","빛을 잇는 꽃잎"],"description":"A dark garden waits for light. Tap a mirror to rotate it 90 degrees and send a beam of light across the board until it reaches the flower. When a flower blooms, it becomes the next light source, so every bloom relights the puzzle from a new spot. Guide the light through all the flowers before the rush timer runs out. Turn mirrors, follow the dotted line, and fire the beam. No ads, playable offline.","url":"https://raypetal.ipe.rest/","inLanguage":"en","applicationCategory":"GameApplication","operatingSystem":["iOS","Android"],"genre":["Puzzle","Casual"],"numberOfPlayers":{"@type":"QuantitativeValue","value":1},"publisher":{"@id":"https://ipe.rest/#organization"}}]}</script>
 <script src="/assets/ipe-lang.js?v=1-9c968e03" defer></script>
 <script defer src="/assets/language.js?v=e6c1b7a32e"></script>
@@ -57,7 +57,7 @@
 <body>
 <header class="masthead">
   <div class="wrap">
-    <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true">❀</span>Raypetal</a>
+    <a class="wordmark" href="/"><img class="brand-icon" src="/assets/icon-192.png?v=05281f78eb" width="44" height="44" alt="">Raypetal</a>
     <div class="header-links"><a href="/journal/">Journal</a><div class="ipe-lang"><label class="ipe-lang__label" for="ipe-lang-select">Language</label><select class="ipe-lang__select" id="ipe-lang-select" aria-label="Language" onchange="var o=this.options[this.selectedIndex],l=location,u=o.value,i=u.indexOf(&#x27;#&#x27;),t=i&lt;0?&#x27;&#x27;:u.slice(i),b=i&lt;0?u:u.slice(0,i),q=l.search.slice(1);try{localStorage.setItem(&#x27;ipe_lang&#x27;,o.lang)}catch(e){}if(u){if(q)b+=(b.indexOf(&#x27;?&#x27;)&lt;0?&#x27;?&#x27;:&#x27;&amp;&#x27;)+q;l.href=b+(l.hash||t)}"><option value="/" lang="en" selected>English</option><option value="/ko/" lang="ko">한국어</option><option value="/ja/" lang="ja">日本語</option><option value="/zh-Hant/" lang="zh-Hant">繁體中文</option><option value="/es/" lang="es">Español</option><option value="/pt-BR/" lang="pt-BR">Português (Brasil)</option><option value="/fr/" lang="fr">Français</option><option value="/de/" lang="de">Deutsch</option><option value="/id/" lang="id">Bahasa Indonesia</option><option value="/th/" lang="th">ไทย</option><option value="/vi/" lang="vi">Tiếng Việt</option><option value="/tr/" lang="tr">Türkçe</option></select><noscript><nav class="ipe-lang__links" aria-label="Language"><a href="/" hreflang="en" aria-current="page">English</a><a href="/ko/" hreflang="ko">한국어</a><a href="/ja/" hreflang="ja">日本語</a><a href="/zh-Hant/" hreflang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es">Español</a><a href="/pt-BR/" hreflang="pt-BR">Português (Brasil)</a><a href="/fr/" hreflang="fr">Français</a><a href="/de/" hreflang="de">Deutsch</a><a href="/id/" hreflang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th">ไทย</a><a href="/vi/" hreflang="vi">Tiếng Việt</a><a href="/tr/" hreflang="tr">Türkçe</a></nav></noscript></div></div>
   </div>
 </header>
@@ -67,28 +67,21 @@
     <p class="tagline">Mirror Puzzle</p>
     <h1>Raypetal</h1>
     <p class="hero-line">Turn the mirrors. Bloom the flowers.</p>
-    <p class="intro">A dark garden waits for light. Tap a mirror to rotate it 90 degrees and send a beam of light across the board until it reaches the flower. When a flower blooms, it becomes the next light source, so every bloom relights the puzzle from a new spot. Guide the light through all the flowers before the rush timer runs out. Turn mirrors, follow the dotted line, and fire the beam. No ads, playable offline.</p>
     <div class="actions">
       <a class="action" href="/play/">How to play</a>
       <button type="button" disabled class="action store" data-store-url="">App Store <span>Coming soon</span></button>
     </div>
   </div>
   <div class="scene">
-    <img class="garden-art" src="/assets/design/garden.svg?v=a3e7eff1a6" width="137" height="123" alt="">
-    <span class="spark spark-first" aria-hidden="true">
-      <img src="/assets/design/mirror.svg?v=bad4e899e6" width="52" height="50" alt="">
-      <img class="spark-mark" src="/assets/design/petal.svg?v=1ffa9974f2" width="24" height="24" alt="">
-    </span>
-    <span class="spark spark-second" aria-hidden="true">
-      <img src="/assets/design/mirror.svg?v=bad4e899e6" width="52" height="50" alt="">
-      <img class="spark-mark" src="/assets/design/ray.svg?v=331e8b06ee" width="24" height="24" alt="">
-    </span>
+    <p class="scene-label"><span aria-hidden="true"></span>Mirror Puzzle</p>
+    <img class="garden-art" src="/assets/design/garden.svg?v=5e1f7a67ea" width="720" height="600" alt="Turn the mirrors. Bloom the flowers." fetchpriority="high">
     <p class="round">40- to 60-second blooms</p>
   </div>
+  <p class="intro hero-intro">A dark garden waits for light. Tap a mirror to rotate it 90 degrees and send a beam of light across the board until it reaches the flower. When a flower blooms, it becomes the next light source, so every bloom relights the puzzle from a new spot. Guide the light through all the flowers before the rush timer runs out. Turn mirrors, follow the dotted line, and fire the beam. No ads, playable offline.</p>
 </section>
 <section class="how wrap">
   <div><h2>How to play</h2><ol><li>Tap a mirror to turn it 90 degrees.</li><li>Follow the dotted line and fire the beam when it reaches the next flower.</li><li>Every bloom becomes the next light source, so keep the chain going.</li></ol></div>
-  <ul class="marks"><li class="mark"><img src="/assets/design/mirror.svg?v=bad4e899e6" width="24" height="24" alt="">Mirror</li><li class="mark"><img src="/assets/design/petal.svg?v=1ffa9974f2" width="24" height="24" alt="">Flower</li><li class="mark"><img src="/assets/design/ray.svg?v=331e8b06ee" width="24" height="24" alt="">Light</li></ul>
+  <ul class="marks"><li class="mark"><img src="/assets/design/mirror.svg?v=a19abd46cb" width="24" height="24" alt="">Mirror</li><li class="mark"><img src="/assets/design/petal.svg?v=e65f7a9b69" width="24" height="24" alt="">Flower</li><li class="mark"><img src="/assets/design/ray.svg?v=6ca503eabb" width="24" height="24" alt="">Light</li></ul>
 </section>
 </main>
 <footer class="footer">

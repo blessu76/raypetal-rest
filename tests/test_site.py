@@ -76,6 +76,27 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(game["name"], copy["name"])
                 self.assertEqual(game["alternateName"], ["Raypetal", site.COPY["ko"]["name"]])
 
+    def test_home_hero_uses_app_art_and_accessible_controls(self):
+        for lang, copy in site.COPY.items():
+            with self.subTest(lang=lang):
+                path = site.PUBLIC / site.route(lang).lstrip("/") / "index.html"
+                page = Page(path)
+                html = path.read_text(encoding="utf-8")
+                garden, = page.find("img", **{"class": "garden-art"})
+                self.assertEqual((garden["width"], garden["height"]), ("720", "600"))
+                self.assertEqual(garden["alt"], copy["hero"])
+                self.assertEqual(garden["fetchpriority"], "high")
+                self.assertEqual(len(page.find("img", **{"class": "brand-icon"})), 1)
+                self.assertIn('<p class="intro hero-intro">', html)
+                self.assertIn(f'<p class="scene-label"><span aria-hidden="true"></span>{site.esc(copy["tagline"])}</p>', html)
+
+    def test_cel_art_uses_flat_shapes(self):
+        for name in ("garden", "mirror", "petal", "ray"):
+            with self.subTest(art=name):
+                root = ET.parse(site.ROOT / f"assets/design/{name}.svg").getroot()
+                tags = {element.tag.rsplit("}", 1)[-1] for element in root.iter()}
+                self.assertFalse(tags & {"linearGradient", "radialGradient"})
+
     def test_play_page_explains_rules_in_every_language(self):
         self.assertEqual(site.BLOOM_POINTS, 100)
         self.assertEqual(site.CHAIN_BONUS, 60)

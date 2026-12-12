@@ -2,12 +2,13 @@
   <defs>
     <ellipse id="leaf" cx="12" cy="6.6" rx="3.7" ry="5.2"/>
   </defs>
-  <g fill="#b14a6b">
+  <g fill="#ff8aba" stroke="#27375b" stroke-width="1.1">
     <use href="#leaf"/>
     <use href="#leaf" transform="rotate(72 12 12)"/>
     <use href="#leaf" transform="rotate(144 12 12)"/>
     <use href="#leaf" transform="rotate(216 12 12)"/>
     <use href="#leaf" transform="rotate(288 12 12)"/>
-    <circle cx="12" cy="12" r="3.9"/>
+    <circle cx="12" cy="12" r="4" fill="#fff0b6"/>
   </g>
+  <circle cx="10.7" cy="10.7" r="1" fill="#fffdf9"/>
 </svg>
