@@ -3,8 +3,8 @@ title: Eine Kette neun Sekunden am Leben halten
 desc: Wie die Punkte im Blütenrausch zustande kommen und welche Gewohnheiten helfen, Blüten zu verketten, ohne die Kombo zu verlieren.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Zwei Spielarten

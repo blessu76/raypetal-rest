@@ -3,8 +3,8 @@ title: Empat taman, satu per satu
 desc: Keempat taman punya bentuk berbeda, tetapi cahaya selalu mengikuti urutan mekar yang sama. Berikut cara membaca setiap peta.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Berkenalan dengan taman
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal hadir dengan empat taman, dan kamu bisa memilih salah satunya dari menu. Masing-masing punya palet dan susunan dinding sendiri:
 
 - Petak Mentari — peta paling ramah, tiga bunga dalam bloom rush 40 detik.
-- Saluran Violet — empat cermin dan tiga bunga, dengan matahari di sudut lain.
-- Rumah Kaca Lumut — peta tinggi yang mengirim cahaya ke atas alih-alih menyamping.
+- Saluran Violet — empat cermin dan tiga bunga, dengan lebih banyak dinding untuk diputari.
+- Rumah Kaca Lumut — peta dengan cermin terbanyak, tempat cahaya menanjak naik papan.
 - Taman Cahaya Bintang — yang tersulit dari keempatnya, empat bunga dan bloom rush 60 detik.
 
 Mode taman dan bloom rush memakai peta yang persis sama. Bedanya hanya jam, jadi taman yang kamu pelajari dengan tenang adalah taman yang sama yang kelak kamu pacu.

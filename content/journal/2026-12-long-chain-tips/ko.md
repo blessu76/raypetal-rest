@@ -3,8 +3,8 @@ title: 9초 연쇄를 이어 가는 법
 desc: 개화 러시의 점수가 어떻게 쌓이는지, 연쇄를 끊지 않고 꽃을 잇는 요령 몇 가지를 적습니다.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 두 가지 모드

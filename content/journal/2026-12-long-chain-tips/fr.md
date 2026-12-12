@@ -3,8 +3,8 @@ title: Faire durer une chaîne pendant neuf secondes
 desc: Comment se calcule le score de la ruée de floraison, et quelques habitudes pour enchaîner les fleurs sans perdre le combo.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Deux façons de jouer

@@ -3,8 +3,8 @@ title: Bir zinciri dokuz saniye canlı tutmak
 desc: Çiçek atılımının puanlaması nasıl işliyor ve komboyu kaybetmeden çiçek dizmeye yardımcı olan birkaç alışkanlık.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## İki oynayış biçimi

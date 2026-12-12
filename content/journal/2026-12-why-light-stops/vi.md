@@ -3,8 +3,8 @@ title: Bốn lý do ánh sáng dừng lại, và cách hoàn tác chúng
 desc: Rìa, đá, nụ, vòng — bốn cách một tia sáng thất bại, ý nghĩa mỗi cách, và vì sao Hoàn tác là bạn của bạn.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Tia sáng luôn cho biết lý do

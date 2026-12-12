@@ -3,8 +3,8 @@ title: Keeping a chain alive for nine seconds
 desc: How Bloom rush scoring works, and a few habits that help you chain blooms without dropping the combo.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Two ways to play

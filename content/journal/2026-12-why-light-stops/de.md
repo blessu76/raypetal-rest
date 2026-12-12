@@ -3,8 +3,8 @@ title: Vier Gründe, warum das Licht stoppt, und wie man sie rückgängig macht
 desc: Rand, Stein, Knospe, Schleife — die vier Arten, wie ein Strahl scheitert, was jede bedeutet und warum Rückgängig dein Freund ist.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Der Strahl sagt immer, warum

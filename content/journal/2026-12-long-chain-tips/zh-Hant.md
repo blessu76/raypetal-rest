@@ -3,8 +3,8 @@ title: 讓連鎖延續九秒
 desc: 說明綻放衝刺的分數如何累積，以及幾個幫助你不斷連鎖、不掉鏈子的習慣。
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 兩種玩法

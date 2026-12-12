@@ -3,8 +3,8 @@ title: Manter uma corrente viva por nove segundos
 desc: Como a pontuação do avanço de floração funciona e alguns hábitos que ajudam a encadear flores sem perder o combo.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Duas formas de jogar

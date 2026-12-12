@@ -3,8 +3,8 @@ title: 光停下來的四個原因，以及如何復原
 desc: 邊界、石頭、花苞、迴圈——光束失敗的四種方式、各自的含意，以及為什麼「復原」是你的好幫手。
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 光束總是會告訴你原因

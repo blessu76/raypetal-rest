@@ -3,8 +3,8 @@ title: Cuatro razones por las que la luz se detiene, y cómo deshacerlas
 desc: Borde, roca, capullo, bucle: las cuatro formas en que un haz falla, qué significa cada una y por qué Deshacer es tu amigo.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## El haz siempre te dice por qué

@@ -3,8 +3,8 @@ title: Quatre raisons pour lesquelles la lumière s'arrête, et comment les annu
 desc: Bord, rocher, bouton, boucle : les quatre façons dont un rayon échoue, ce que chacune signifie, et pourquoi Annuler est votre ami.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Le rayon vous dit toujours pourquoi

@@ -3,8 +3,8 @@ title: 9秒の連鎖をつなぐコツ
 desc: ブルームラッシュの得点の仕組みと、コンボを切らさずに花をつなぐための習慣をまとめます。
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 2つの遊び方

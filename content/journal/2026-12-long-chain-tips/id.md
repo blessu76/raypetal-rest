@@ -3,8 +3,8 @@ title: Menjaga rantai tetap hidup selama sembilan detik
 desc: Bagaimana skor bloom rush dihitung, dan beberapa kebiasaan yang membantu merantai bunga tanpa memutus kombo.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Dua cara bermain

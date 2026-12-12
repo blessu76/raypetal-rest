@@ -3,8 +3,8 @@ title: Vier Gärten, einer nach dem anderen
 desc: Die vier Gärten haben unterschiedliche Formen, doch das Licht folgt stets derselben Blühreihenfolge. So liest man jede Karte.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Die Gärten kennenlernen
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal bringt vier Gärten mit, und du kannst jeden im Menü auswählen. Jeder hat seine eigene Farbwelt und Anordnung von Wänden:
 
 - Sonnenbeet — die sanfteste Karte, drei Blumen in einem 40-Sekunden-Rausch.
-- Veilchenwasserlauf — vier Spiegel und drei Blumen, mit der Sonne in einer anderen Ecke.
-- Moosgewächshaus — eine hohe Karte, die das Licht nach oben statt quer schickt.
+- Veilchenwasserlauf — vier Spiegel und drei Blumen, mit mehr Wänden zum Umgehen.
+- Moosgewächshaus — die Karte mit den meisten Spiegeln, auf der das Licht die Tafel hinaufsteigt.
 - Sternengarten — der schwerste der vier, vier Blumen und ein 60-Sekunden-Rausch.
 
 Gartenmodus und Blütenrausch nutzen genau dieselben Karten. Nur die Uhr unterscheidet sich, also ist der Garten, den du in Ruhe lernst, derselbe, den du später läufst.

@@ -3,8 +3,8 @@ title: Bốn khu vườn, từng khu một
 desc: Bốn khu vườn có hình dạng khác nhau, nhưng ánh sáng luôn theo cùng một thứ tự nở hoa. Đây là cách đọc mỗi bản đồ.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Làm quen với các khu vườn
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal có bốn khu vườn, và bạn chọn được bất kỳ khu nào từ menu. Mỗi khu có bảng màu và cách bố trí tường riêng:
 
 - Luống Nắng — bản đồ dịu nhất, ba bông hoa trong cơn bùng nổ 40 giây.
-- Kênh Tím — bốn gương và ba bông hoa, với mặt trời ở một góc khác.
-- Nhà Kính Rêu — bản đồ cao, đưa ánh sáng lên trên thay vì ngang qua.
+- Kênh Tím — bốn gương và ba bông hoa, với nhiều tường hơn để đi vòng.
+- Nhà Kính Rêu — bản đồ có nhiều gương nhất, nơi ánh sáng leo lên bàn cờ.
 - Vườn Sao Sáng — khó nhất trong bốn, bốn bông hoa và cơn bùng nổ 60 giây.
 
 Chế độ vườn và cơn bùng nổ hoa dùng đúng cùng một bản đồ. Chỉ khác ở đồng hồ, nên khu vườn bạn học chậm rãi cũng chính là khu bạn đua về sau.

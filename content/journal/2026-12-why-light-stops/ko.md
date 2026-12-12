@@ -3,8 +3,8 @@ title: 빛이 멈추는 네 가지 이유, 그리고 되돌리기
 desc: 밖·돌·꽃·고리 — 빛이 실패하는 네 가지 방식과 각각의 뜻, 그리고 되돌리기가 왜 든든한지 적습니다.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 빛은 늘 이유를 알려 줍니다

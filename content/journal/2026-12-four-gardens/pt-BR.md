@@ -3,8 +3,8 @@ title: Quatro jardins, um de cada vez
 desc: Os quatro jardins têm formas diferentes, mas a luz segue sempre a mesma ordem de floração. Veja como ler cada mapa.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Conheça os jardins
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal vem com quatro jardins, e você pode escolher qualquer um no menu. Cada um tem sua paleta e seu arranjo de muros:
 
 - Canteiro ensolarado — o mapa mais gentil, três flores num avanço de 40 segundos.
-- Canal violeta — quatro espelhos e três flores, com o sol em outro canto.
-- Estufa de musgo — um mapa alto que manda a luz para cima em vez de atravessar.
+- Canal violeta — quatro espelhos e três flores, com mais muros para contornar.
+- Estufa de musgo — o mapa com mais espelhos, onde a luz sobe pelo tabuleiro.
 - Jardim estelar — o mais difícil dos quatro, quatro flores e um avanço de 60 segundos.
 
 O modo jardim e o avanço de floração usam exatamente os mesmos mapas. Só muda o relógio, então o jardim que você aprende com calma é o mesmo que depois corre.

@@ -3,8 +3,8 @@ title: Işığın durmasının dört nedeni ve bunları geri alma yolları
 desc: Kenar, kaya, tomurcuk, döngü — bir ışının başarısız olmasının dört yolu, her birinin anlamı ve Geri Al neden dostundur.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Işın sana her zaman nedenini söyler

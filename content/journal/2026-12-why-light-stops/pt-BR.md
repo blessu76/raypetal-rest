@@ -3,8 +3,8 @@ title: Quatro motivos pelos quais a luz para, e como desfazê-los
 desc: Borda, pedra, botão, laço — as quatro formas de um feixe falhar, o que cada uma significa e por que Desfazer é seu amigo.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## O feixe sempre diz por quê

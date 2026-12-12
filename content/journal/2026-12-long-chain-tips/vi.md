@@ -3,8 +3,8 @@ title: Giữ một chuỗi sống suốt chín giây
 desc: Cách tính điểm của cơn bùng nổ hoa, và vài thói quen giúp bạn nối hoa liên tục mà không đứt chuỗi.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Hai cách chơi

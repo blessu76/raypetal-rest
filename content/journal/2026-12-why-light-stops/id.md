@@ -3,8 +3,8 @@ title: Empat alasan cahaya berhenti, dan cara membatalkannya
 desc: Tepi, batu, kuncup, lingkaran — empat cara berkas gagal, arti masing-masing, dan mengapa Batalkan itu temanmu.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Berkas selalu memberi tahu alasannya

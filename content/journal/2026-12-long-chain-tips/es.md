@@ -3,8 +3,8 @@ title: Mantener viva una cadena durante nueve segundos
 desc: Cómo se puntúa el frenesí de floración y algunas costumbres que ayudan a encadenar flores sin perder el combo.
 date: 2026-12-13
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Dos formas de jugar

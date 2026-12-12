@@ -3,8 +3,8 @@ title: Four gardens, one at a time
 desc: The four gardens have different shapes, but the light always follows the same bloom order. Here is how to read each map.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Meet the gardens
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal ships with four gardens, and you can pick any of them from the menu. Each has its own palette and its own arrangement of walls:
 
 - Sunlit Bed — the gentlest map, three flowers in a 40-second rush.
-- Violet Waterway — four mirrors and three flowers, with the sun in a different corner.
-- Moss Greenhouse — a taller map that sends the light upward instead of across.
+- Violet Waterway — four mirrors and three flowers, with more walls to work around.
+- Moss Greenhouse — the map with the most mirrors, where the light climbs the board.
 - Starlight Garden — the hardest of the four, four flowers and a 60-second rush.
 
 Garden mode and Bloom rush use the exact same maps. The only difference is the clock, so a garden you learn calmly is the same one you race later.

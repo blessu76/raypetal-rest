@@ -3,8 +3,8 @@ title: Dört bahçe, her seferinde bir tane
 desc: Dört bahçenin biçimleri farklı, ama ışık her zaman aynı çiçek açma sırasını izler. İşte her haritayı okuma yolu.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Bahçeleri tanı
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal dört bahçeyle gelir ve menüden istediğini seçebilirsin. Her birinin kendi renk düzeni ve duvar yerleşimi vardır:
 
 - Güneş Tarhı — en yumuşak harita, 40 saniyelik atılımda üç çiçek.
-- Menekşe Kanalı — dört ayna ve üç çiçek, güneş başka bir köşede.
-- Yosun Sera — ışığı yandan değil yukarı gönderen uzun bir harita.
+- Menekşe Kanalı — dört ayna ve üç çiçek, etrafından dolaşılacak daha çok duvarla.
+- Yosun Sera — en çok aynaya sahip harita; ışık tahtada yukarı tırmanır.
 - Yıldız Bahçesi — dördün en zoru, dört çiçek ve 60 saniyelik atılım.
 
 Bahçe modu ile çiçek atılımı tıpatıp aynı haritaları kullanır. Tek fark saat, yani sakince öğrendiğin bahçe, sonra koşacağın bahçenin ta kendisidir.

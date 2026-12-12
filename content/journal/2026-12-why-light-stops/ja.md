@@ -3,8 +3,8 @@ title: 光が止まる4つの理由と、やり直しの使い方
 desc: 端・岩・つぼみ・ループ — 光が失敗する4つのしかたと、それぞれの意味、そしてやり直しが頼りになる理由をまとめます。
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## 光はいつも理由を教えてくれます

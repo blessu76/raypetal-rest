@@ -3,8 +3,8 @@ title: Four reasons the light stops, and how to undo them
 desc: Edge, rock, bud, loop — the four ways a beam can fail, what each one means, and why Undo is your friend.
 date: 2026-12-15
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## The beam always tells you why

@@ -3,8 +3,8 @@ title: Cuatro jardines, uno a la vez
 desc: Los cuatro jardines tienen formas distintas, pero la luz siempre sigue el mismo orden de floración. Aquí va cómo leer cada mapa.
 date: 2026-12-14
 time: 06:00
-copy_review: pending
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-12
 ---
 
 ## Conoce los jardines
@@ -12,8 +12,8 @@ copy_review_date:
 Raypetal trae cuatro jardines y puedes elegir cualquiera desde el menú. Cada uno tiene su paleta y su disposición de muros:
 
 - Parterre soleado — el mapa más amable, tres flores en un frenesí de 40 segundos.
-- Canal violeta — cuatro espejos y tres flores, con el sol en otra esquina.
-- Invernadero de musgo — un mapa alto que manda la luz hacia arriba en vez de a lo ancho.
+- Canal violeta — cuatro espejos y tres flores, con más muros que rodear.
+- Invernadero de musgo — el mapa con más espejos, donde la luz sube por el tablero.
 - Jardín estelar — el más difícil de los cuatro, cuatro flores y un frenesí de 60 segundos.
 
 El modo jardín y el frenesí usan exactamente los mismos mapas. Lo único que cambia es el reloj, así que el jardín que aprendes con calma es el mismo que luego corres.
