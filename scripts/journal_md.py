@@ -2,17 +2,58 @@
 
 A post lives in `content/journal/<slug>/` as one `<lang>.md` per edition. A post is published
 only when all 12 editions exist and each carries Iris copy review (see ipe_web_kit.journal).
+Posts listed in `content/journal/publish.json` additionally stay hidden until the daily 06:00
+KST publish run flips their schedule entry — the committed schedule is the build's fixed input,
+so a plain rebuild never leaks a scheduled post early.
 """
 import html
+import json
 import os
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "vendor"))
 from ipe_web_kit import journal, languages  # noqa: E402
 
 ORIGINALS = ("ko", "en")
+SCHEDULE = "publish.json"
+
+
+def is_iso_date(value):
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except (ValueError, TypeError):
+        return False
+
+
+def read_schedule(root):
+    """Committed publication schedule (`content/journal/publish.json`) — missing file = no gating."""
+    path = Path(root) / "content" / "journal" / SCHEDULE
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    if not isinstance(data, dict) or not isinstance(data.get("posts", {}), dict):
+        raise ValueError(f"journal schedule must be a JSON object with a posts table: {path}")
+    return data
+
+
+def schedule_entry(schedule, slug):
+    """The slug's schedule entry, or None for posts that publish without one (existing posts)."""
+    entry = schedule.get("posts", {}).get(slug)
+    if entry is None:
+        return None
+    if isinstance(entry, str):
+        entry = {"date": entry}
+    if (not isinstance(entry, dict)
+            or not is_iso_date(entry.get("date"))
+            or not isinstance(entry.get("published", False), bool)
+            or (entry.get("published_on") is not None
+                and not is_iso_date(entry["published_on"]))):
+        raise ValueError(f"journal schedule entry needs date YYYY-MM-DD [published, published_on]: {slug}")
+    return entry
 
 
 def parse(text):
@@ -103,12 +144,14 @@ def load_posts(root):
     """Published posts, keyed by slug -> {lang: (meta, body)}.
 
     A post is published only once all 12 editions exist and each carries Iris copy review.
-    Posts with just the originals (or missing review) are drafts and are skipped.
+    Posts with just the originals (or missing review) are drafts and are skipped. A post with
+    a schedule entry additionally waits for the 06:00 KST publish run to flip it.
     """
     base = os.path.join(root, "content", "journal")
     posts = {}
     if not os.path.isdir(base):
         return posts
+    schedule = read_schedule(root)
     for slug in sorted(os.listdir(base)):
         d = os.path.join(base, slug)
         if not os.path.isdir(d):
@@ -123,5 +166,13 @@ def load_posts(root):
         stamps = {(meta.get("date"), meta.get("time")) for meta, _ in editions.values()}
         if len(stamps) != 1:
             raise ValueError(f"journal editions disagree on publish time: {slug}")
+        entry = schedule_entry(schedule, slug)
+        if entry is not None:
+            if entry["date"] != next(iter(stamps))[0]:
+                raise ValueError(f"journal schedule date disagrees with the editions: {slug}")
+            if not entry.get("published"):
+                print(f"journal scheduled for {entry['date']} 06:00 KST, hidden until the publish run: "
+                      f"content/journal/{slug}", file=sys.stderr)
+                continue
         posts[slug] = editions
     return posts
