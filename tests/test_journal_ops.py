@@ -23,6 +23,28 @@ SLUG2 = "2026-12-four-gardens"
 SLUG3 = "2026-12-why-light-stops"
 SCHEDULE = "content/journal/publish.json"
 
+# 발행 전 기준 상태. 테스트는 운영 저장소의 `publish.json`(발행기가 06:00에 실제로 고치는
+# 파일)을 복사하지 않고 이 픽스처를 명시적으로 써 넣는다 — 그래야 운영 스냅샷이 0편·1편·2편·
+# 3편 어디에 있어도 같은 결과가 나온다.
+FIXTURE_SCHEDULE = {
+    "last_published_date": None,
+    "posts": {
+        SLUG1: {"date": "2026-12-13", "published": False},
+        SLUG2: {"date": "2026-12-14", "published": False},
+        SLUG3: {"date": "2026-12-15", "published": False},
+    },
+}
+
+
+def write_fixture_schedule(root):
+    """Copy the checked-in content tree with a deterministic, unpublished schedule.
+
+    The operational `content/journal/publish.json` is flipped by the 06:00 publisher, so tests
+    that assume nothing is published yet must build their own baseline instead of reading it.
+    """
+    schedule = Path(root) / SCHEDULE
+    schedule.write_text(json.dumps(FIXTURE_SCHEDULE, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
 
 class ScheduleGateTests(unittest.TestCase):
     """정적 빌드 게이트 — 커밋된 상태만 입력으로 쓰고 시각을 보지 않는다."""
@@ -32,6 +54,7 @@ class ScheduleGateTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         shutil.copytree(HERE / "content", self.root / "content")
+        write_fixture_schedule(self.root)
 
     def schedule(self):
         return journal_md.read_schedule(self.root)
@@ -137,6 +160,8 @@ class PublishFlowTests(unittest.TestCase):
                             ignore=shutil.ignore_patterns("__pycache__", ".DS_Store"))
         for name in (".gitignore", "CNAME"):
             shutil.copyfile(HERE / name, self.repo / name)
+        # 운영 발행기가 고친 `publish.json` 을 물려받지 않도록 픽스처 기준 상태를 명시적으로 다시 쓴다.
+        write_fixture_schedule(self.repo)
         # 외부 green gate 가 이 파일을 돌리므로 픽스처의 check 는 킷 검증·빌드 드리프트만 돌린다.
         (self.repo / "scripts/check.sh").write_text(self.base_check, encoding="utf-8")
         self.build()
