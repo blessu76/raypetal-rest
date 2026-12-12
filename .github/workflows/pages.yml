@@ -2,6 +2,11 @@ name: Deploy Raypetal to GitHub Pages
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - content/journal/publish.json
 
 permissions:
   contents: read
