@@ -1,5 +1,5 @@
 {
-  "last_published_date": "2026-12-13",
+  "last_published_date": "2026-12-14",
   "posts": {
     "2026-12-long-chain-tips": {
       "date": "2026-12-13",
@@ -8,7 +8,8 @@
     },
     "2026-12-four-gardens": {
       "date": "2026-12-14",
-      "published": false
+      "published": true,
+      "published_on": "2026-12-14"
     },
     "2026-12-why-light-stops": {
       "date": "2026-12-15",
