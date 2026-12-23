@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Rückgängig nimmt einen Spiegel zurück
 
-Rückgängig nimmt deine letzte Spiegel-Drehung zurück, eine nach der anderen, bis zur letzten Blüte, die du gemacht hast. Drehst du einen weiteren Spiegel, geht der Verlauf einen Schritt weiter zurück. Was es nicht kann, ist ein Schuss zurücknehmen: Schießen ist endgültig, und ein verfehlter Schuss bleibt geschossen. Rückgängig ist also für die Drehungen, über die du noch entscheidest, nicht für einen schon abgefeuerten Schuss.
+Rückgängig nimmt deine letzte Spiegel-Drehung zurück, eine nach der anderen, bis zur letzten Blüte, die du gemacht hast. Drückst du Rückgängig noch einmal, geht der Verlauf einen Schritt weiter zurück. Was es nicht kann, ist ein Schuss zurücknehmen: Schießen ist endgültig, und ein verfehlter Schuss bleibt geschossen. Rückgängig ist also für die Drehungen, über die du noch entscheidest, nicht für einen schon abgefeuerten Schuss.
 
 ## Eine Blüte löscht die Tafel
 
@@ -25,4 +25,4 @@ Neustart ist das größere Werkzeug: Es setzt den Garten in seine Ausgangsanordn
 - Zwei, drei kleine Korrekturen an einem funktionierenden Aufbau? Geh dorthin zurück, statt neu anzufangen.
 - Die eigenen Drehungen aus den Augen verloren oder der Weg selbst ist falsch? Neustart und von einem bekannten Start neu aufbauen — und akzeptiere, dass im Rush auch die Uhr neu beginnt.
 
-Beide sind gratis; es gibt keinen Preis dafür, sie nie zu drücken. Die ganze Kunst ist zu bemerken, welches dein Moment verlangt.
+Rückgängig ist gratis; Neustart kostet die Blüten, die du schon gemacht hast — und im Rush den Lauf selbst. Die ganze Kunst ist zu bemerken, welches dein Moment verlangt.

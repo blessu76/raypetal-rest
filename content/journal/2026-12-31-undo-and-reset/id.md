@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Batalkan menarik kembali satu cermin
 
-Batalkan membatalkan putaran cermin terakhirmu, satu per satu, mundur sampai mekarnya bunga terakhir yang kamu buat. Putar cermin lain dan riwayatnya mundur satu langkah lagi. Yang tidak bisa dilakukannya adalah membatalkan tembakan: menembak itu final, dan tembakan yang meleset tetap tercatat ditembakkan. Jadi Batalkan untuk putaran yang masih kamu timbang, bukan untuk tembakan yang sudah melayang.
+Batalkan membatalkan putaran cermin terakhirmu, satu per satu, mundur sampai mekarnya bunga terakhir yang kamu buat. Tekan Batalkan sekali lagi dan riwayatnya mundur satu langkah lebih jauh. Yang tidak bisa dilakukannya adalah membatalkan tembakan: menembak itu final, dan tembakan yang meleset tetap tercatat ditembakkan. Jadi Batalkan untuk putaran yang masih kamu timbang, bukan untuk tembakan yang sudah melayang.
 
 ## Mekarnya bunga menghapus riwayat
 
@@ -25,4 +25,4 @@ Mulai ulang adalah alat yang lebih besar: ia mengembalikan taman ke susunan awal
 - Tinggal dua atau tiga perbaikan kecil dari susunan yang berhasil? Mundur sampai ke sana daripada mulai dari nol.
 - Kehilangan hitungan putaranmu sendiri, atau rutenya sendiri salah? Mulai ulang dan bangun dari titik yang diketahui — dan terima bahwa dalam rush jamnya pun mulai lagi.
 
-Keduanya gratis dipakai; tak ada hadiah karena tak pernah menekannya. Seluruh keahliannya adalah menyadari mana yang diminta momenmu.
+Batalkan gratis dipakai; mulai ulang menghapus bunga yang sudah kamu nyalakan — dan di tengah rush, run itu sendiri. Seluruh keahliannya adalah menyadari mana yang diminta momenmu.

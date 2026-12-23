@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Annuler recule d’un miroir
 
-Annuler reprend ton dernier tour de miroir, un à la fois, jusqu’à la dernière floraison que tu as faite. Tourne un autre miroir et il remonte l’historique d’un cran de plus. Ce qu’il ne peut pas faire, c’est reprendre un tir : tirer est définitif, et un tir manqué reste tiré. Annuler sert donc aux tours que tu es encore en train de décider, pas à un coup déjà parti.
+Annuler reprend ton dernier tour de miroir, un à la fois, jusqu’à la dernière floraison que tu as faite. Appuie encore sur Annuler et il remonte l’historique d’un cran de plus. Ce qu’il ne peut pas faire, c’est reprendre un tir : tirer est définitif, et un tir manqué reste tiré. Annuler sert donc aux tours que tu es encore en train de décider, pas à un coup déjà parti.
 
 ## Une floraison efface l’ardoise
 
@@ -25,4 +25,4 @@ Réinitialiser est l’outil plus grand : il remet le jardin dans sa disposition
 - À deux ou trois petits réglages d’une configuration qui marchait ? Recule jusque-là plutôt que de repartir de zéro.
 - Tu as perdu le compte de tes propres tours, ou le trajet lui-même est faux ? Réinitialise et reconstruis depuis un départ connu — et accepte qu’en rush l’horloge reparte aussi de zéro.
 
-Les deux sont gratuits ; il n’y a pas de prix à ne jamais les presser. Tout l’art est de remarquer laquelle ton instant réclame.
+Annuler est gratuit ; Réinitialiser coûte les fleurs que tu as déjà allumées — et en rush, la partie elle-même. Tout l’art est de remarquer laquelle ton instant réclame.

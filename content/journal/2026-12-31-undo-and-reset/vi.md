@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Hoàn tác lùi một tấm gương
 
-Hoàn tác hủy lần xoay gương gần nhất, mỗi lần một bước, lùi về tận lần nở hoa cuối cùng bạn đã làm. Xoay tấm gương khác thì nó lùi lịch sử thêm một bước. Điều nó không thể làm là hủy một phát bắn: bắn là chung cuộc, và phát bắn trượt vẫn cứ đã bắn. Nên Hoàn tác dành cho những lần xoay bạn còn đang cân nhắc, không dành cho phát đã bay đi.
+Hoàn tác hủy lần xoay gương gần nhất, mỗi lần một bước, lùi về tận lần nở hoa cuối cùng bạn đã làm. Bấm Hoàn tác thêm lần nữa thì nó lùi lịch sử thêm một bước. Điều nó không thể làm là hủy một phát bắn: bắn là chung cuộc, và phát bắn trượt vẫn cứ đã bắn. Nên Hoàn tác dành cho những lần xoay bạn còn đang cân nhắc, không dành cho phát đã bay đi.
 
 ## Một lần nở xóa sạch lịch sử
 
@@ -25,4 +25,4 @@ Khi một bông hoa nở, lịch sử Hoàn tác cũng bị xóa theo. Lần n�
 - Còn hai ba chỉnh sửa nhỏ tính từ một thế cờ chạy được? Lùi về đó thay vì bắt đầu lại từ số không.
 - Mất đếm số lần tự mình xoay, hoặc chính lộ trình sai? Đặt lại và dựng từ một điểm đã biết — và chấp nhận rằng trong rush, đồng hồ cũng bắt đầu lại.
 
-Cả hai đều miễn phí; chẳng có phần thưởng nào cho việc không bao giờ bấm chúng. Toàn bộ kỹ năng nằm ở việc nhận ra thời điểm của bạn gọi cái nào.
+Hoàn tác thì miễn phí; đặt lại trả bằng những bông bạn đã thắp — và giữa chừng rush, bằng chính lượt chạy đó. Toàn bộ kỹ năng nằm ở việc nhận ra thời điểm của bạn gọi cái nào.

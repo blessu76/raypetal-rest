@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Desfazer recua um espelho
 
-Desfazer cancela seu último giro de espelho, um de cada vez, até a última flor que você fez florescer. Gire outro espelho e ele anda o histórico mais um passo para trás. O que ele não pode fazer é cancelar um disparo: disparar é definitivo, e um disparo que errou continua disparado. Então Desfazer serve para os giros que você ainda está decidindo, não para um tiro que já está no ar.
+Desfazer cancela seu último giro de espelho, um de cada vez, até a última flor que você fez florescer. Toque em Desfazer de novo e ele recua mais um passo. O que ele não pode fazer é cancelar um disparo: disparar é definitivo, e um disparo que errou continua disparado. Então Desfazer serve para os giros que você ainda está decidindo, não para um tiro que já está no ar.
 
 ## Uma floração apaga a lousa
 
@@ -25,4 +25,4 @@ Reiniciar é a ferramenta maior: devolve o jardim à disposição inicial e limp
 - A dois ou três ajustes pequenos de uma configuração que funcionava? Recue por eles em vez de começar de zero.
 - Perdeu a conta dos seus próprios giros, ou a rota em si está errada? Reinicie e recomece de um ponto conhecido — e aceite que, num rush, o relógio também começa de novo.
 
-As duas são de graça; não há prêmio por nunca apertá-las. Toda a perícia está em perceber qual das duas o seu momento pede.
+Desfazer é de graça; Reiniciar custa as flores que você já acendeu — e, num rush, a própria partida. Toda a perícia está em perceber qual das duas o seu momento pede.

@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Undo steps back one mirror
 
-Undo takes back your latest mirror turn, one at a time, back to the last bloom you made. Turn another mirror and it walks the history back again. What it cannot do is take back a launch: firing is final, and a launch that misses stays fired. So Undo is for the turns you are still deciding on, not for a shot already in the air.
+Undo takes back your latest mirror turn, one at a time, back to the last bloom you made. Tap Undo again and it steps back one more turn. What it cannot do is take back a launch: firing is final, and a launch that misses stays fired. So Undo is for the turns you are still deciding on, not for a shot already in the air.
 
 ## A bloom wipes the slate
 
@@ -17,7 +17,7 @@ When a flower blooms, the undo history is cleared along with it. The bloom is a 
 
 ## Reset takes the garden home
 
-Reset is the bigger tool: it returns the garden to its opening arrangement and clears the undo history in one go. Any flower you have pinned goes back to waiting, so a reset in the middle of a rush starts that rush over from the beginning. Use it when the board has become a thicket of half-turns and the original layout is hard to see; a clean board is often faster to read than a mess you have been nudging.
+Reset is the bigger tool: it returns the garden to its opening arrangement and clears the undo history in one go. Any flower you have bloomed goes back to waiting, so a reset in the middle of a rush starts that rush over from the beginning. Use it when the board has become a thicket of half-turns and the original layout is hard to see; a clean board is often faster to read than a mess you have been nudging.
 
 ## Choosing between them
 
@@ -25,4 +25,4 @@ Reset is the bigger tool: it returns the garden to its opening arrangement and c
 - Two or three small fixes from a working setup? Undo back through them rather than starting over.
 - Lost track of your own turns, or the route itself is wrong? Reset and rebuild from a known start — and accept that in a rush the clock begins again.
 
-Both are free to use; there is no prize for never pressing them. The whole skill is noticing which of the two your moment calls for.
+Undo is free; Reset costs the blooms you have made — and in a rush, the run. The whole skill is noticing which of the two your moment calls for.

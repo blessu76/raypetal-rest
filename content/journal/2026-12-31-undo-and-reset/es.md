@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Deshacer retrocede un espejo
 
-Deshacer cancela tu último giro de espejo, uno a la vez, hasta la última floración que hiciste. Gira otro espejo y recorre el historial un paso más atrás. Lo que no puede hacer es cancelar un disparo: disparar es definitivo, y un disparo fallido sigue disparado. Así que Deshacer es para los giros que aún estás decidiendo, no para una bala ya en el aire.
+Deshacer cancela tu último giro de espejo, uno a la vez, hasta la última floración que hiciste. Pulsa Deshacer otra vez y retrocede un paso más. Lo que no puede hacer es cancelar un disparo: disparar es definitivo, y un disparo fallido sigue disparado. Así que Deshacer es para los giros que aún estás decidiendo, no para una bala ya en el aire.
 
 ## Una floración borra la pizarra
 
@@ -25,4 +25,4 @@ Reiniciar es la herramienta mayor: devuelve el jardín a su disposición inicial
 - ¿A dos o tres arreglos pequeños de una configuración que funcionaba? Retrocede por ellos en vez de empezar de cero.
 - ¿Perdiste la cuenta de tus propios giros, o la ruta en sí está mal? Reinicia y reconstruye desde un inicio conocido; acepta que en un rush el reloj también vuelve a empezar.
 
-Las dos son gratis de usar; no hay premio por no pulsarlas nunca. Toda la habilidad está en notar cuál de las dos pide tu momento.
+Deshacer es gratis; Reiniciar cuesta las flores que ya encendiste — y en un rush, la propia partida. Toda la habilidad está en notar cuál de las dos pide tu momento.
