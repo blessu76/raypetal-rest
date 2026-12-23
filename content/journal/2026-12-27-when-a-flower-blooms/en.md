@@ -17,7 +17,7 @@ A bloom keeps your mirrors exactly where they are and does one thing: the flower
 
 ## The realisation
 
-Once the light starts somewhere new, every route you worked out from the old start is out of date. The dotted line is already redrawn from the new source, so the fix is a habit, not extra cleverness: after each bloom, look again at where the light leaves from, and re-read the dotted line before touching another mirror. Treat each bloom as the start of a fresh, small puzzle rather than the continuation of the last one.
+Once the light starts somewhere new, every route you worked out from the old start is out of date. The dotted line is already redrawn from the new source, so the fix is a habit, not extra cleverness: after each bloom, look again at where the light leaves from, and plan your next mirror for that new start rather than the old one. Treat each bloom as the start of a fresh, small puzzle rather than the continuation of the last one.
 
 ## Why it stops feeling strange
 

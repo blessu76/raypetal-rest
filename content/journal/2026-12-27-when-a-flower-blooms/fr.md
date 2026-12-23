@@ -17,7 +17,7 @@ Une floraison laisse vos miroirs en place et fait une seule chose : la fleur que
 
 ## La prise de conscience
 
-Dès que la lumière part d’un nouvel endroit, tout trajet calculé depuis l’ancien départ est périmé. La ligne pointillée est déjà redessinée depuis la nouvelle source, donc la solution est une habitude, pas plus d’astuce : après chaque floraison, regardez à nouveau d’où part la lumière et relisez la ligne pointillée avant de toucher un autre miroir. Traitez chaque floraison comme le début d’un petit puzzle neuf, non comme la suite du précédent.
+Dès que la lumière part d’un nouvel endroit, tout trajet calculé depuis l’ancien départ est périmé. La ligne pointillée est déjà redessinée depuis la nouvelle source, donc la solution est une habitude, pas plus d’astuce : après chaque floraison, regardez à nouveau d’où part la lumière et préparez le prochain miroir pour ce nouveau départ plutôt que pour l’ancien. Traitez chaque floraison comme le début d’un petit puzzle neuf, non comme la suite du précédent.
 
 ## Pourquoi cela cesse d’être étrange
 

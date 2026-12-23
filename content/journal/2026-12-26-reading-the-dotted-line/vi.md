@@ -13,7 +13,7 @@ Xoay bất kỳ tấm gương nào và một đường chấm vẽ lại từ ng
 
 ## Điểm cuối cho biết cần sửa gì
 
-Có hai thứ đánh dấu điểm cuối của các chấm. Một dấu chữ thập nhỏ nằm ở ô cuối cùng chúng chạm tới, và một dòng nhắn ngắn hiện dưới bàn. Đọc cả hai trước khi chạm vào gương: dấu chữ thập cho biết ánh sáng dừng ở đâu, dòng nhắn cho biết vì sao. Kết thúc ở rìa bàn chỉ vào một tấm gương xoay sai hướng; kết thúc ở tảng đá chỉ vào một chướng ngại cố định, không phải lỗi bạn đẩy đi được.
+Điểm cuối của các chấm được đánh dấu theo một trong hai cách. Nếu ánh sáng dừng lại ở một tảng đá, một bông hoa chưa đến lượt hay một vòng lặp giữa các gương, một dấu chữ thập nhỏ đánh dấu chỗ đó; nếu nó rời khỏi bàn, các chấm chỉ đơn giản chạy ra ngoài rìa mà không có dấu nào. Dấu chữ thập cho biết ánh sáng dừng ở đâu: kết thúc ở tảng đá chỉ vào một chướng ngại cố định, không phải lỗi bạn đẩy đi được. Còn lý do chỉ được gọi tên sau một lần bắn trượt, khi một dòng nhắn ngắn dưới bàn viết nó ra; kết thúc ở rìa bàn chỉ vào một tấm gương xoay sai hướng.
 
 ## Bắn khi các chấm dày lên
 
@@ -21,4 +21,4 @@ Khi lộ trình hoàn chỉnh, các chấm đổi khác: chúng dày lên thành
 
 ## Đọc bằng mắt, rồi bắn
 
-Bạn không cần đếm ô. Xoay một tấm gương, xem các chấm vẽ lại, và để điểm cuối cùng dòng nhắn cho biết cần sửa gì; lặp lại cho tới khi các chấm dày lên và nút chuyển vàng. Đọc đường chấm như vậy biến mỗi lần bắn thành một bước ngắn mà chắc, thay vì một phỏng đoán.
+Bạn không cần đếm ô. Xoay một tấm gương, xem các chấm vẽ lại, và để điểm cuối cho biết cần sửa gì; lặp lại cho tới khi các chấm dày lên và nút chuyển vàng. Đọc đường chấm như vậy biến mỗi lần bắn thành một bước ngắn mà chắc, thay vì một phỏng đoán.

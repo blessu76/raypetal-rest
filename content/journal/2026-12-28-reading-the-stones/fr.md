@@ -15,10 +15,10 @@ Sur un plateau de Raypetal, tu ne peux changer que deux choses : l’orientation
 
 Quand la ligne pointillée heurte un rocher, elle ne se faufile pas et n’attend pas : elle s’arrête là, et une petite croix marque l’endroit. Aucun coup ne retire un rocher, aucun angle ne fait glisser un rayon à travers. Si ton trajet meurt sur un rocher, la seule réponse est un autre trajet : tourne un miroir plus tôt pour que la lumière dévie avant de rencontrer la pierre.
 
-## L’erreur est trois miroirs en arrière
+## L’erreur est à un miroir ou deux en arrière
 
-Un trajet qui s’achève sur un rocher ne s’achève presque jamais *à cause* du coup que tu viens de jouer. Remonte la ligne pointillée depuis la croix et demande quelle rotation l’a envoyée vers la pierre. C’est en général deux ou trois miroirs plus tôt, pas celui qui jouxte le rocher. Relire à rebours depuis la fin est souvent plus rapide que tripatouiller le miroir qui semble le plus proche du problème.
+Un trajet qui s’achève sur un rocher ne s’achève presque jamais *à cause* du coup que tu viens de jouer. Remonte la ligne pointillée depuis la croix et demande quelle rotation l’a envoyée vers la pierre. C’est en général un miroir ou deux plus tôt, pas celui qui jouxte le rocher. Relire à rebours depuis la fin est souvent plus rapide que tripatouiller le miroir qui semble le plus proche du problème.
 
 ## Esquisse d’abord le cadre
 
-Avant de toucher un miroir, note où sont les rochers et quelles lignes et colonnes ils ferment. Ce sont les cases où la lumière n’arrive jamais. Une fois barrées, la plupart des plateaux se réduisent à un puzzle bien plus petit : un court trajet filant entre des pierres fixes, plutôt qu’un champ grand ouvert.
+Avant de toucher un miroir, note où sont les rochers : un rayon qui en heurte un s’arrête là, donc aucun trajet ne peut passer par cette case — cherche un trajet qui entre en l’évitant. Une fois les rochers marqués, la plupart des plateaux se réduisent à un puzzle bien plus petit : un court trajet filant entre des pierres fixes, plutôt qu’un champ grand ouvert.

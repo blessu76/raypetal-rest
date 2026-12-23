@@ -17,7 +17,7 @@ Mekarnya bunga membiarkan cerminmu tetap di tempatnya dan melakukan satu hal: bu
 
 ## Kesadaran
 
-Begitu cahaya mulai dari tempat baru, setiap rute yang kamu susun dari titik awal lama jadi basi. Garis putus-putus sudah tergambar ulang dari sumber baru, jadi jalan keluarnya adalah kebiasaan, bukan kepintaran tambahan: setelah tiap mekarnya bunga, lihat lagi dari mana cahaya keluar, dan baca ulang garis putus-putus sebelum menyentuh cermin lain. Perlakukan tiap mekarnya bunga sebagai awal teka-teki baru yang kecil, bukan lanjutan dari yang sebelumnya.
+Begitu cahaya mulai dari tempat baru, setiap rute yang kamu susun dari titik awal lama jadi basi. Garis putus-putus sudah tergambar ulang dari sumber baru, jadi jalan keluarnya adalah kebiasaan, bukan kepintaran tambahan: setelah tiap mekarnya bunga, lihat lagi dari mana cahaya keluar, dan rencanakan cermin berikutnya untuk titik awal baru itu, bukan untuk yang lama. Perlakukan tiap mekarnya bunga sebagai awal teka-teki baru yang kecil, bukan lanjutan dari yang sebelumnya.
 
 ## Kenapa lama-lama tak terasa aneh
 

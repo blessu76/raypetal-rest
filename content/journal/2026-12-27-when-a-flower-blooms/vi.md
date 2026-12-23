@@ -17,7 +17,7 @@ Một lần nở để nguyên các tấm gương tại chỗ và làm đúng m�
 
 ## Nhận ra
 
-Khi ánh sáng khởi hành từ một chỗ mới, mọi lộ trình bạn tính từ điểm đầu cũ đều lỗi thời. Đường chấm đã được vẽ lại từ nguồn mới, nên cách giải là một thói quen, không phải khôn khéo thêm: sau mỗi lần nở, nhìn lại xem ánh sáng xuất phát từ đâu, và đọc lại đường chấm trước khi chạm tấm gương khác. Hãy xem mỗi lần nở là khởi đầu một câu đố nhỏ mới, chứ không phải phần tiếp của câu đố trước.
+Khi ánh sáng khởi hành từ một chỗ mới, mọi lộ trình bạn tính từ điểm đầu cũ đều lỗi thời. Đường chấm đã được vẽ lại từ nguồn mới, nên cách giải là một thói quen, không phải khôn khéo thêm: sau mỗi lần nở, nhìn lại xem ánh sáng xuất phát từ đâu, và lên kế hoạch cho tấm gương tiếp theo theo điểm khởi đầu mới ấy, chứ không phải điểm cũ. Hãy xem mỗi lần nở là khởi đầu một câu đố nhỏ mới, chứ không phải phần tiếp của câu đố trước.
 
 ## Vì sao nó không còn lạ
 

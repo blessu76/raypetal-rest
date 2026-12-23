@@ -13,7 +13,7 @@ Putar cermin mana pun dan garis putus-putus tergambar ulang dari sumber cahaya s
 
 ## Ujungnya memberitahu apa yang harus diperbaiki
 
-Ada dua hal yang menandai ujung titik-titik itu. Salib kecil berada di petak terakhir yang dicapai, dan pesan singkat muncul di bawah papan. Baca keduanya sebelum menyentuh cermin: salib menunjukkan tempat cahaya berhenti, pesan menunjukkan alasannya. Berakhir di tepi papan menunjuk cermin yang salah diputar; berakhir di batu menunjuk penghalang tetap, bukan kesalahan yang bisa kamu geser.
+Ujung titik-titik itu ditandai dengan satu dari dua cara. Kalau cahaya berhenti di batu, di bunga yang belum tiba gilirannya, atau terus berputar di antara cermin, tanda silang kecil menandai tempatnya; kalau cahaya keluar dari papan, titik-titik hanya berlanjut melewati tepi tanpa tanda apa pun. Tanda silang menunjukkan tempat cahaya berhenti: berakhir di batu berarti menunjuk penghalang tetap, bukan kesalahan yang bisa kamu geser. Alasannya baru tertulis setelah tembakan meleset, lewat pesan singkat di bawah papan; berakhir di tepi papan berarti menunjuk cermin yang salah diputar.
 
 ## Tembak saat titik-titik menebal
 
@@ -21,4 +21,4 @@ Ketika rute sudah lengkap, titik-titik berubah: menebal menjadi garis terputus y
 
 ## Baca sekilas, lalu tembak
 
-Kamu tak perlu menghitung petak. Putar cermin, lihat titik-titik tergambar ulang, dan biarkan ujungnya beserta pesannya memberitahu apa yang harus diperbaiki; ulangi sampai titik-titik menebal dan tombolnya menguning. Membaca garis putus-putus seperti ini membuat setiap tembakan jadi langkah pendek yang pasti, bukan dugaan.
+Kamu tak perlu menghitung petak. Putar cermin, lihat titik-titik tergambar ulang, dan biarkan ujungnya memberitahu apa yang harus diperbaiki; ulangi sampai titik-titik menebal dan tombolnya menguning. Membaca garis putus-putus seperti ini membuat setiap tembakan jadi langkah pendek yang pasti, bukan dugaan.

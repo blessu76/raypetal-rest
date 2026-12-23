@@ -15,10 +15,10 @@ Trên bàn Raypetal bạn chỉ đổi được hai thứ: hướng mặt của 
 
 Khi đường chấm đâm vào tảng đá, nó không lách qua và cũng không chờ: nó dừng ngay đó, và một dấu chữ thập nhỏ đánh dấu chỗ ấy. Không có nước nào dời được tảng đá và không góc nào luồn được luồng sáng xuyên qua. Nếu lộ trình chết nơi tảng đá, câu trả lời duy nhất là lộ trình khác: xoay một tấm gương sớm hơn để ánh sáng rẽ trước khi gặp hòn đá.
 
-## Lỗi nằm ở ba tấm gương về trước
+## Lỗi nằm ở một hai tấm gương về trước
 
-Một lộ trình kết thúc nơi tảng đá hầu như không bao giờ kết thúc *vì* nước bạn vừa đi. Lần theo đường chấm ngược từ dấu chữ thập và hỏi lần xoay nào đã đẩy nó về phía hòn đá. Thường là hai hay ba tấm gương trước đó, chứ không phải tấm cạnh tảng đá. Đọc ngược từ điểm cuối thường nhanh hơn là chỉnh tấm gương trông gần vấn đề nhất.
+Một lộ trình kết thúc nơi tảng đá hầu như không bao giờ kết thúc *vì* nước bạn vừa đi. Lần theo đường chấm ngược từ dấu chữ thập và hỏi lần xoay nào đã đẩy nó về phía hòn đá. Thường là một hay hai tấm gương trước đó, chứ không phải tấm cạnh tảng đá. Đọc ngược từ điểm cuối thường nhanh hơn là chỉnh tấm gương trông gần vấn đề nhất.
 
 ## Phác khung trước
 
-Trước khi chạm vào gương, ghi lại đá nằm ở đâu và chúng chặn những hàng cột nào. Đó là những ô mà ánh sáng mãi mãi không tới. Gạch bỏ chúng xong, hầu hết bàn thu lại thành một câu đố nhỏ hơn nhiều: một lộ trình ngắn luồn giữa những hòn đá cố định, thay vì một cánh đồng rộng mở.
+Trước khi chạm vào gương, ghi lại đá nằm ở đâu: luồng sáng đâm vào tảng đá thì dừng ngay đó, nên không lộ trình nào đi qua ô ấy được — hãy tìm lối vào né ô đó. Với đá đã được đánh dấu, hầu hết bàn thu lại thành một câu đố nhỏ hơn nhiều: một lộ trình ngắn luồn giữa những hòn đá cố định, thay vì một cánh đồng rộng mở.

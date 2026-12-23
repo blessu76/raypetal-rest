@@ -13,7 +13,7 @@ Tournez n’importe quel miroir et une ligne pointillée se redessine depuis la 
 
 ## La fin vous dit quoi corriger
 
-Deux choses marquent la fin des points. Une petite croix se pose sur la dernière case atteinte, et un court message s’affiche sous le plateau. Lisez les deux avant de toucher un miroir : la croix dit où la lumière s’est arrêtée et le message dit pourquoi. Une fin sur le bord du plateau désigne un miroir mal orienté ; une fin contre un rocher désigne un obstacle fixe, pas une erreur qu’on peut écarter.
+La fin des points se marque de deux façons. Si la lumière s’arrête sur un rocher, sur une fleur qui n’est pas encore son tour ou sur une boucle, une petite croix marque l’endroit ; si elle quitte le plateau, les points passent simplement au-delà du bord, sans aucune marque. La croix dit où la lumière s’est arrêtée : une fin contre un rocher désigne un obstacle fixe, pas une erreur qu’on peut écarter. La raison ne s’écrit qu’après un tir manqué, quand un court message sous le plateau la nomme ; une fin sur le bord désigne un miroir mal orienté.
 
 ## Tirez quand les points s’épaississent
 
@@ -21,4 +21,4 @@ Quand le trajet est complet, les points changent : ils deviennent un trait plus 
 
 ## Lisez à vue, puis tirez
 
-Pas besoin de compter les cases. Tournez un miroir, regardez les points se redessiner et laissez la fin et son message vous dire quoi corriger ; répétez jusqu’à ce que les points s’épaississent et que le bouton devienne jaune. Lire ainsi la ligne pointillée fait de chaque tir un pas court et sûr plutôt qu’une supposition.
+Pas besoin de compter les cases. Tournez un miroir, regardez les points se redessiner et laissez la fin vous dire quoi corriger ; répétez jusqu’à ce que les points s’épaississent et que le bouton devienne jaune. Lire ainsi la ligne pointillée fait de chaque tir un pas court et sûr plutôt qu’une supposition.

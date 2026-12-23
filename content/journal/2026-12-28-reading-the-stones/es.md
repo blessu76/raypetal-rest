@@ -15,10 +15,10 @@ En un tablero de Raypetal solo puedes cambiar dos cosas: hacia dónde mira un es
 
 Cuando la línea de puntos choca con una roca, no se cuela ni espera: simplemente se detiene ahí, y una pequeña cruz marca el sitio. No hay jugada que quite una roca ni ángulo que cuele un haz por una. Si tu ruta muere en una roca, la única respuesta es otra ruta: gira un espejo anterior para que la luz se desvíe antes de encontrarse con la piedra.
 
-## El error está tres espejos atrás
+## El error está a un espejo o dos de distancia
 
-Una ruta que termina en una roca casi nunca termina *por* el paso que acabas de dar. Sigue la línea de puntos hacia atrás desde la cruz y pregúntate qué giro la envió hacia la piedra. Normalmente es dos o tres espejos antes, no el que está junto a la roca. Leer hacia atrás desde el final suele ser más rápido que retocar el espejo que parece más cercano al problema.
+Una ruta que termina en una roca casi nunca termina *por* el paso que acabas de dar. Sigue la línea de puntos hacia atrás desde la cruz y pregúntate qué giro la envió hacia la piedra. Normalmente es un espejo o dos antes, no el que está junto a la roca. Leer hacia atrás desde el final suele ser más rápido que retocar el espejo que parece más cercano al problema.
 
 ## Dibuja el marco primero
 
-Antes de tocar un espejo, anota dónde están las rocas y qué filas y columnas cierran. Esas son las casillas a las que la luz jamás llega. Cuando las taches, casi todos los tableros se reducen a un puzle mucho menor: una ruta corta que se cuela entre piedras fijas, en vez de un campo abierto y vasto.
+Antes de tocar un espejo, anota dónde están las rocas: un haz que choca contra una se detiene ahí, así que ninguna ruta puede pasar por esa casilla — busca una que entre esquivándola. Con las rocas marcadas, casi todos los tableros se reducen a un puzle mucho menor: una ruta corta que se cuela entre piedras fijas, en vez de un campo abierto y vasto.

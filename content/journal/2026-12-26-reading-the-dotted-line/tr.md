@@ -13,7 +13,7 @@ Herhangi bir aynayı çevir, bulunduğun ışık kaynağından tahta boyunca nok
 
 ## Sonu, neyi düzelteceğini söyler
 
-Noktaların sonunu iki şey belirler. Küçük bir artı ulaşılan son kareye oturur ve tahtanın altında kısa bir bilgi çıkar. Bir aynaya dokunmadan önce ikisini de oku: artı ışığın nerede durduğunu, bilgi nedenini söyler. Tahtanın kenarında bitmek yanlış çevrilmiş bir aynayı gösterir; bir kayada bitmek, itip uzaklaştıramayacağın sabit bir engeli gösterir.
+Noktaların sonu iki biçimden biriyle belirir. Işık bir kayada, sırası henüz gelmemiş bir çiçekte ya da aynalar arasında bir döngüde durursa küçük bir artı o yeri işaretler; tahtadan çıkarsa noktalar herhangi bir işaret olmadan kenarın ötesine uzar gider. Artı ışığın nerede durduğunu söyler: bir kayada bitmek, itip uzaklaştıramayacağın sabit bir engeli gösterir. Nedenini ancak ışığı ıskaladıktan sonra öğrenirsin: o zaman tahtanın altında kısa bir bilgi onu yazar; tahtanın kenarında bitmek, yanlış çevrilmiş bir aynayı gösterir.
 
 ## Noktalar kalınlaşınca ateş et
 
@@ -21,4 +21,4 @@ Yol tamamlanınca noktalar değişir: çiçeğin renginde daha kalın bir kısa 
 
 ## Gözle oku, sonra ateş et
 
-Kareleri saymana gerek yok. Bir aynayı çevir, noktaların yeniden çizilişini izle ve sonu ile bilginin sana neyi düzelteceğini söylemesine izin ver; noktalar kalınlaşıp düğme sarıya dönene kadar tekrarla. Noktalı çizgiyi böyle okumak, her atışı bir tahmin yerine kısa ve kesin bir adıma çevirir.
+Kareleri saymana gerek yok. Bir aynayı çevir, noktaların yeniden çizilişini izle ve sonun sana neyi düzelteceğini söylemesine izin ver; noktalar kalınlaşıp düğme sarıya dönene kadar tekrarla. Noktalı çizgiyi böyle okumak, her atışı bir tahmin yerine kısa ve kesin bir adıma çevirir.

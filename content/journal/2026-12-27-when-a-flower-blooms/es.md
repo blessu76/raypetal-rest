@@ -17,7 +17,7 @@ Una floración deja tus espejos donde están y hace una sola cosa: la flor que e
 
 ## La revelación
 
-Cuando la luz parte de un sitio nuevo, toda ruta que calculaste desde el inicio antiguo queda desfasada. La línea de puntos ya está redibujada desde la nueva fuente, así que la solución es un hábito, no más astucia: tras cada floración, mira otra vez de dónde sale la luz y relee la línea de puntos antes de tocar otro espejo. Trata cada floración como el inicio de un puzle nuevo y pequeño, no como la continuación del anterior.
+Cuando la luz parte de un sitio nuevo, toda ruta que calculaste desde el inicio antiguo queda desfasada. La línea de puntos ya está redibujada desde la nueva fuente, así que la solución es un hábito, no más astucia: tras cada floración, mira otra vez de dónde sale la luz y planea el siguiente espejo para ese nuevo inicio, no para el antiguo. Trata cada floración como el inicio de un puzle nuevo y pequeño, no como la continuación del anterior.
 
 ## Por qué deja de resultar raro
 

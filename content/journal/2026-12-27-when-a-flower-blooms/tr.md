@@ -17,7 +17,7 @@ Bir açış aynalarını olduğu yerde bırakır ve tek bir şey yapar: Yaktığ
 
 ## Farkına varma
 
-Işık yeni bir yerden başlayınca, eski başlangıçtan hesapladığın her güzergâh eskimiş olur. Noktalı çizgi yeni kaynaktan çoktan yeniden çizildi, yani çözüm daha fazla kurnazlık değil bir alışkanlıktır: her açıştan sonra ışığın nereden çıktığına yeniden bak ve başka bir aynaya dokunmadan önce noktalı çizgiyi yeniden oku. Her açışı öncekinin devamı değil, yepyeni küçük bir bulmacanın başı say.
+Işık yeni bir yerden başlayınca, eski başlangıçtan hesapladığın her güzergâh eskimiş olur. Noktalı çizgi yeni kaynaktan çoktan yeniden çizildi, yani çözüm daha fazla kurnazlık değil bir alışkanlıktır: her açıştan sonra ışığın nereden çıktığına yeniden bak ve sonraki aynayı eski başlangıç için değil, o yeni başlangıç için planla. Her açışı öncekinin devamı değil, yepyeni küçük bir bulmacanın başı say.
 
 ## Neden artık tuhaf gelmiyor
 

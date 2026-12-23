@@ -13,7 +13,7 @@ Dreh irgendeinen Spiegel, und eine gepunktete Linie wird von der aktuellen Licht
 
 ## Das Ende sagt dir, was du änderst
 
-Zwei Dinge markieren das Ende der Punkte. Ein kleines Kreuz liegt auf dem letzten erreichten Feld, und unter dem Feld erscheint ein kurzer Hinweis. Lies beides, bevor du einen Spiegel anfasst: Das Kreuz sagt, wo das Licht stoppte, der Hinweis sagt, warum. Ein Ende am Feldrand zeigt auf einen falsch gedrehten Spiegel; ein Ende an einem Stein zeigt auf ein festes Hindernis, nicht auf einen Fehler, den du wegdrücken könntest.
+Das Ende der Punkte zeigt sich auf eine von zwei Arten. Stoppt das Licht an einem Stein, an einer Blume, die noch nicht dran ist, oder in einem Kreislauf zwischen den Spiegeln, markiert ein kleines Kreuz die Stelle; verlässt es das Feld, laufen die Punkte einfach über den Rand hinaus, ganz ohne Markierung. Das Kreuz sagt, wo das Licht stoppte — ein Ende an einem Stein zeigt auf ein festes Hindernis, nicht auf einen Fehler, den du wegdrücken könntest. Den Grund nennt erst ein fehlgeschlagener Schuss: Dann erscheint unter dem Feld ein kurzer Hinweis, und ein Ende am Feldrand zeigt auf einen falsch gedrehten Spiegel.
 
 ## Schieße, wenn die Punkte dicker werden
 
@@ -21,4 +21,4 @@ Ist der Weg vollständig, ändern sich die Punkte: Sie werden zu einem dickeren 
 
 ## Vom Blatt lesen, dann schießen
 
-Du musst keine Felder zählen. Dreh einen Spiegel, sieh zu, wie die Punkte neu gezeichnet werden, und lass das Ende samt Hinweis dir sagen, was zu ändern ist; wiederhole das, bis die Punkte dicker werden und der Knopf gelb wird. So gelesen wird jeder Schuss ein kurzer, sicherer Schritt statt eines Ratespiels.
+Du musst keine Felder zählen. Dreh einen Spiegel, sieh zu, wie die Punkte neu gezeichnet werden, und lass das Ende dir sagen, was zu ändern ist; wiederhole das, bis die Punkte dicker werden und der Knopf gelb wird. So gelesen wird jeder Schuss ein kurzer, sicherer Schritt statt eines Ratespiels.

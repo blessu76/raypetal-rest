@@ -13,7 +13,7 @@ Turn any mirror and a dotted line redraws from the current light source across t
 
 ## The ending tells you the fix
 
-Two things mark the end of the dots. A small cross sits on the last square they reach, and a short message appears under the board. Read both before you touch a mirror: the cross says where the light stopped, and the message says why. An ending at the board's edge points at a mirror turned the wrong way; an ending against a rock points at a fixed obstacle, not a mistake you can nudge away.
+The ending is marked in one of two ways. If the light stops at a rock, a waiting flower or a loop, a small cross marks the spot; if it leaves the board, the dots simply run off the edge with no mark at all. The cross says where the light stopped — an ending against a rock points at a fixed obstacle, not a mistake you can nudge away. The reason is named only after a missed launch, when a short line under the board spells it out: an ending at the board's edge points at a mirror turned the wrong way.
 
 ## Fire when the dots thicken
 
@@ -21,4 +21,4 @@ When the route is complete the dots change: they thicken into a longer dash in t
 
 ## Sight-read, then fire
 
-You do not have to count squares. Turn a mirror, watch the dots redraw, and let the ending and its message tell you what to fix; repeat until the dots thicken and the button turns yellow. Reading the dotted line this way turns every launch into a short, certain step instead of a guess.
+You do not have to count squares. Turn a mirror, watch the dots redraw, and let the ending tell you what to fix; repeat until the dots thicken and the button turns yellow. Reading the dotted line this way turns every launch into a short, certain step instead of a guess.

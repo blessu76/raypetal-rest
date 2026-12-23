@@ -17,7 +17,7 @@ Eine Blüte lässt deine Spiegel, wo sie sind, und tut eines: Die Blume, die du 
 
 ## Die Erkenntnis
 
-Sobald das Licht an einem neuen Ort startet, ist jeder Weg, den du vom alten Start aus berechnet hast, veraltet. Die gepunktete Linie ist bereits von der neuen Quelle neu gezeichnet, also ist die Lösung eine Gewohnheit, nicht mehr Schlauheit: Sieh nach jeder Blüte wieder nach, woher das Licht kommt, und lies die gepunktete Linie neu, bevor du einen weiteren Spiegel anfasst. Behandle jede Blüte als Beginn eines frischen, kleinen Rätsels statt als Fortsetzung des letzten.
+Sobald das Licht an einem neuen Ort startet, ist jeder Weg, den du vom alten Start aus berechnet hast, veraltet. Die gepunktete Linie ist bereits von der neuen Quelle neu gezeichnet, also ist die Lösung eine Gewohnheit, nicht mehr Schlauheit: Sieh nach jeder Blüte wieder nach, woher das Licht kommt, und plane den nächsten Spiegel für diesen neuen Start statt für den alten. Behandle jede Blüte als Beginn eines frischen, kleinen Rätsels statt als Fortsetzung des letzten.
 
 ## Warum es nicht mehr fremd wirkt
 

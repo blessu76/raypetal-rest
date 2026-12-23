@@ -15,10 +15,10 @@ Bir Raypetal tahtasında yalnızca iki şeyi değiştirebilirsin: bir aynanın b
 
 Noktalı çizgi bir taşa çarptığında aralarından sıvışmaz ve beklemez: orada durur ve küçük bir artı yeri işaretler. Hiçbir hamle bir taşı kaldırmaz, hiçbir açı bir ışını içinden geçirmez. Güzergâhın bir taşta ölürse tek cevap başka bir güzergâhtır: ışık taşla karşılaşmadan önce dönsün diye daha erken bir aynayı çevir.
 
-## Hata üç ayna geride
+## Hata bir iki ayna geride
 
-Bir taşta biten güzergâh, neredeyse hiçbir zaman az önce yaptığın hamle *yüzünden* bitmez. Noktalı çizgiyi artıdan geriye doğru izle ve onu hangi dönüşün taşa yolladığını sor. Genelde taşın yanındaki değil, iki üç ayna öncekidir. Sondan geriye okumak, soruna en yakın görünen aynayı dürtmekten çoğu zaman daha hızlıdır.
+Bir taşta biten güzergâh, neredeyse hiçbir zaman az önce yaptığın hamle *yüzünden* bitmez. Noktalı çizgiyi artıdan geriye doğru izle ve onu hangi dönüşün taşa yolladığını sor. Genelde taşın yanındaki değil, bir iki ayna öncekidir. Sondan geriye okumak, soruna en yakın görünen aynayı dürtmekten çoğu zaman daha hızlıdır.
 
 ## Önce çerçeveyi çiz
 
-Bir aynaya dokunmadan önce taşların nerede oturduğunu ve hangi satırla sütunu kapattığını not et. Işığın asla ulaşamayacağı kareler bunlardır. Onları karaladığında çoğu tahta çok daha küçük bir bulmacaya iner: geniş açık bir alan yerine, sabit taşların arasından geçen kısa bir güzergâh.
+Bir aynaya dokunmadan önce taşların nerede oturduğunu not et: bir taşa çarpan ışın orada durur, dolayısıyla hiçbir güzergâh o kareden geçemez — yolu o kareyi dolaşarak kur. Taşlar işaretlendiğinde çoğu tahta çok daha küçük bir bulmacaya iner: geniş açık bir alan yerine, sabit taşların arasından geçen kısa bir güzergâh.

@@ -17,7 +17,7 @@ Uma floração deixa seus espelhos onde estão e faz uma única coisa: a flor qu
 
 ## A percepção
 
-Quando a luz parte de um lugar novo, toda rota que você montou a partir do início antigo fica desatualizada. A linha pontilhada já está redesenhada a partir da nova fonte, então a solução é um hábito, não mais esperteza: depois de cada floração, olhe de novo de onde a luz sai e releia a linha pontilhada antes de tocar em outro espelho. Trate cada floração como o começo de um quebra-cabeça novo e pequeno, não como a continuação do anterior.
+Quando a luz parte de um lugar novo, toda rota que você montou a partir do início antigo fica desatualizada. A linha pontilhada já está redesenhada a partir da nova fonte, então a solução é um hábito, não mais esperteza: depois de cada floração, olhe de novo de onde a luz sai e planeje o próximo espelho para esse novo começo, não para o antigo. Trate cada floração como o começo de um quebra-cabeça novo e pequeno, não como a continuação do anterior.
 
 ## Por que deixa de parecer estranho
 

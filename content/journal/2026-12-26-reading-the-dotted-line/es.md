@@ -13,7 +13,7 @@ Gira cualquier espejo y una línea de puntos se redibuja desde la fuente de luz 
 
 ## El final te dice qué arreglar
 
-Dos cosas marcan el final de los puntos. Una pequeña cruz se posa en la última casilla que alcanzan y aparece un mensaje corto debajo del tablero. Lee ambos antes de tocar un espejo: la cruz dice dónde se detuvo la luz y el mensaje dice por qué. Un final en el borde del tablero apunta a un espejo mal girado; un final contra una roca apunta a un obstáculo fijo, no a un error que puedas apartar.
+El final de los puntos se marca de una de dos maneras. Si la luz se detiene en una roca, en una flor que aún no tiene turno o en un bucle, una pequeña cruz marca el lugar; si sale del tablero, los puntos simplemente pasan el borde sin marca alguna. La cruz dice dónde se detuvo la luz: un final contra una roca apunta a un obstáculo fijo, no a un error que puedas apartar. La razón se escribe solo tras un disparo fallido, cuando un mensaje corto debajo del tablero la nombra; un final en el borde apunta a un espejo mal girado.
 
 ## Dispara cuando los puntos engrosen
 
@@ -21,4 +21,4 @@ Cuando la ruta está completa, los puntos cambian: se vuelven un trazo más grue
 
 ## Lee a vista y dispara
 
-No tienes que contar casillas. Gira un espejo, mira cómo se redibujan los puntos y deja que el final y su mensaje te digan qué arreglar; repite hasta que los puntos engrosen y el botón se ponga amarillo. Leer así la línea de puntos convierte cada disparo en un paso corto y seguro en vez de una conjetura.
+No tienes que contar casillas. Gira un espejo, mira cómo se redibujan los puntos y deja que el final te diga qué arreglar; repite hasta que los puntos engrosen y el botón se ponga amarillo. Leer así la línea de puntos convierte cada disparo en un paso corto y seguro en vez de una conjetura.

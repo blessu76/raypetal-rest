@@ -15,10 +15,10 @@ Auf einem Raypetal-Feld kannst du nur zwei Dinge ändern: wohin ein Spiegel zeig
 
 Trifft die gepunktete Linie auf einen Stein, quetscht sie sich nicht vorbei und wartet nicht: Sie hält einfach dort an, und ein kleines Kreuz markiert die Stelle. Kein Zug entfernt einen Stein, kein Winkel lässt einen Strahl durch einen hindurchschlüpfen. Stirbt dein Weg an einem Stein, ist die einzige Antwort ein anderer Weg — dreh einen früheren Spiegel, damit das Licht abbiegt, bevor es den Stein je träfe.
 
-## Der Fehler liegt drei Spiegel zurück
+## Der Fehler liegt einen Spiegel oder zwei zurück
 
-Ein Weg, der an einem Stein endet, endet fast nie *wegen* des Schritts, den du gerade gemacht hast. Folge der gepunkteten Linie vom Kreuz rückwärts und frag, welche Drehung sie zum Stein schickte. Meist ist es zwei oder drei Spiegel früher, nicht der neben dem Stein. Vom Ende rückwärts zu lesen ist oft schneller, als den Spiegel zu schieben, der dem Problem am nächsten scheint.
+Ein Weg, der an einem Stein endet, endet fast nie *wegen* des Schritts, den du gerade gemacht hast. Folge der gepunkteten Linie vom Kreuz rückwärts und frag, welche Drehung sie zum Stein schickte. Meist ist es ein Spiegel oder zwei früher, nicht der neben dem Stein. Vom Ende rückwärts zu lesen ist oft schneller, als an dem Spiegel herumzudrehen, der dem Problem am nächsten scheint.
 
 ## Zeichne zuerst den Rahmen
 
-Bevor du einen Spiegel anfasst, notiere, wo die Steine sitzen und welche Zeilen und Spalten sie sperren. Das sind die Felder, die das Licht nie erreicht. Hast du sie durchgestrichen, schrumpft fast jedes Feld zu einem viel kleineren Rätsel: ein kurzer Weg, der zwischen festen Steinen hindurchfädelt, statt eines weiten offenen Feldes.
+Bevor du einen Spiegel anfasst, notiere, wo die Steine sitzen: Ein Strahl, der auf einen trifft, hält dort an, also führt kein Weg durch dieses Feld — finde einen, der ihm ausweicht. Sind die Steine markiert, schrumpft fast jedes Feld zu einem viel kleineren Rätsel: ein kurzer Weg, der zwischen festen Steinen hindurchfädelt, statt eines weiten offenen Feldes.

@@ -15,10 +15,10 @@ On a Raypetal board there are only two things you can change: the way a mirror f
 
 When the dotted line runs into a rock, it does not squeeze past and it does not wait: it simply stops there, and a small cross marks the spot. There is no move that removes a rock and no angle that slips a beam through one. If your route dies on a rock, the only answer is a different route — turn an earlier mirror so the light bends before it would ever have met the stone.
 
-## Find the mistake three mirrors back
+## Find the mistake a mirror or two back
 
-A route that ends on a rock almost never ends *because* of the step you just made. Follow the dotted line backwards from the cross and ask which turn sent it toward the stone. Usually it is two or three mirrors earlier, not the one next to the rock. Reading backwards from the ending is often faster than nudging the mirror that looks closest to the problem.
+A route that ends on a rock almost never ends *because* of the step you just made. Follow the dotted line backwards from the cross and ask which turn sent it toward the stone. Usually it is a mirror or two earlier, not the one next to the rock. Reading backwards from the ending is often faster than nudging the mirror that looks closest to the problem.
 
 ## Sketch the frame first
 
-Before you touch a mirror, note where the rocks sit and which rows and columns they close off. Those are the squares the light can simply never reach. Once you have crossed them out, most boards shrink to a much smaller puzzle — a short route threading between fixed stones rather than a wide-open field.
+Before you touch a mirror, note where the rocks sit: a beam that runs into one stops there, so no route can pass through that cell — find a way that comes in around it. Once the rocks are marked, most boards shrink to a much smaller puzzle — a short route threading between fixed stones rather than a wide-open field.
