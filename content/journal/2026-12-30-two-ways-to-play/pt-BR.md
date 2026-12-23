@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Um relógio, não outro tabuleiro
 
-O Bloom rush roda no mesmo tabuleiro do modo jardim: as mesmas flores, a mesma ordem de florescimento, as mesmas pedras fixas. A única adição é uma contagem regressiva, e ela é generosa: de 40 a 60 segundos no começo e uma nova janela de nove segundos cada vez que uma flor floresce. Nada do que você faz no jardim tranquilo falta aqui; o rush só pede que você use bem esse tempo.
+O Bloom rush roda no mesmo tabuleiro do modo jardim: as mesmas flores, a mesma ordem de florescimento, as mesmas pedras fixas. A única adição é uma contagem regressiva — de 40 a 60 segundos no começo — mais uma janela de cadeia de nove segundos depois de cada floração. Nada do que você faz no jardim tranquilo falta aqui; o rush só pede que você use bem esse tempo.
 
 ## Gaste segundos na rota, não num espelho
 
 O relógio é mais cruel quando você para duvidando de um único espelho. O rush premia outro hábito: montar primeiro a rota inteira com a linha pontilhada, disparar, e então ler os pontos novos e montar o próximo trecho. Avançar pelo tabuleiro passo a passo vence polir uma jogada enquanto o cronômetro esvazia.
 
-## Deixe cada floração comprar tempo
+## Deixe cada floração começar uma cadeia
 
-Cada floração abre uma nova janela de nove segundos, então uma flor que floresce é também um pequeno respiro. Use essa janela para olhar a linha pontilhada recém-traçada em vez de disparar às cegas. Uma corrente de florações que renovam o relógio é o cerne de uma pontuação de rush, não um único plano longo e perfeito feito antes do primeiro disparo.
+Cada floração abre uma janela de cadeia de nove segundos: faça a próxima flor florescer dentro dela e a cadeia cresce, e cada elo vale mais. O relógio principal continua correndo, então use esses segundos para ler rápido a linha pontilhada recém-traçada em vez de disparar às cegas. Uma cadeia que cresce assim é o cerne de uma pontuação de rush, não um único plano longo e perfeito feito antes do primeiro disparo.
 
 ## Corra o jardim que você já conhece
 

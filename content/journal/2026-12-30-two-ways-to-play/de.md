@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Eine Uhr, kein anderes Feld
 
-Der Bloom rush läuft auf demselben Feld wie der Gartenmodus: dieselben Blumen, dieselbe Blühreihenfolge, dieselben festen Steine. Hinzu kommt nur ein Countdown, und der ist großzügig: 40 bis 60 Sekunden zum Start und ein frisches Neun-Sekunden-Fenster bei jeder blühenden Blume. Nichts, was du im ruhigen Garten kannst, fehlt hier; der Rush bittet dich nur, diese Zeit gut zu nutzen.
+Der Bloom rush läuft auf demselben Feld wie der Gartenmodus: dieselben Blumen, dieselbe Blühreihenfolge, dieselben festen Steine. Hinzu kommt nur ein Countdown — 40 bis 60 Sekunden zum Start — plus ein Neun-Sekunden-Kettenfenster nach jeder Blüte. Nichts, was du im ruhigen Garten kannst, fehlt hier; der Rush bittet dich nur, diese Zeit gut zu nutzen.
 
 ## Verbringe Sekunden auf dem Weg, nicht an einem Spiegel
 
 Am härtesten ist die Uhr, wenn du stehst und an einem einzigen Spiegel zweifelst. Der Rush belohnt eine andere Gewohnheit: den ganzen Weg zuerst mit der gepunkteten Linie legen, schießen, dann die neuen Punkte lesen und den nächsten Abschnitt legen. Schritt für Schritt durch das Feld zu gehen schlägt das Feilen an einem Zug, während der Timer leerläuft.
 
-## Lass jede Blüte dir Zeit kaufen
+## Lass jede Blüte eine Kette starten
 
-Jede Blüte öffnet ein neues Neun-Sekunden-Fenster, also ist eine blühende Blume auch eine kleine Pause. Nutze dieses Fenster, um die frisch gezeichnete gepunktete Linie anzusehen, statt blind zu schießen. Eine Kette von Blüten, die die Uhr erneuern, ist der Kern einer Rush-Punktzahl — nicht ein einziger langer perfekter Plan vor dem ersten Schuss.
+Jede Blüte öffnet ein Neun-Sekunden-Kettenfenster: Bring die nächste Blume darin zum Blühen, wächst die Kette, und jedes Glied zählt mehr. Die Hauptuhr läuft weiter, also nutze die Sekunden, um die frisch gezeichnete gepunktete Linie zügig zu lesen, statt blind zu schießen. Eine so wachsende Kette ist der Kern einer Rush-Punktzahl — nicht ein einziger langer perfekter Plan vor dem ersten Schuss.
 
 ## Lauf den Garten, den du schon kennst
 

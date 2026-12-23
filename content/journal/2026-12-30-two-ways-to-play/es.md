@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Un reloj, no otro tablero
 
-Bloom rush corre sobre el mismo tablero que el modo jardín: las mismas flores, el mismo orden de floración, las mismas rocas fijas. Lo único que se añade es una cuenta atrás, y es generosa: de 40 a 60 segundos al empezar y una nueva ventana de nueve segundos cada vez que florece una flor. Nada de lo que puedes hacer en el jardín tranquilo falta aquí; el rush solo te pide gastar bien ese tiempo.
+Bloom rush corre sobre el mismo tablero que el modo jardín: las mismas flores, el mismo orden de floración, las mismas rocas fijas. Lo único que se añade es una cuenta atrás — de 40 a 60 segundos al empezar — más una ventana de cadena de nueve segundos tras cada floración. Nada de lo que puedes hacer en el jardín tranquilo falta aquí; el rush solo te pide gastar bien ese tiempo.
 
 ## Gasta segundos en la ruta, no en un espejo
 
 El reloj es más cruel cuando te quedas quieto dudando de un solo espejo. El rush premia otra costumbre: montar primero toda la ruta con la línea de puntos, disparar, y luego leer los puntos nuevos y montar el siguiente tramo. Avanzar por el tablero paso a paso gana a pulir una jugada mientras el cronómetro se vacía.
 
-## Deja que cada floración te compre tiempo
+## Deja que cada floración inicie una cadena
 
-Cada floración abre una nueva ventana de nueve segundos, así que una flor que florece es también un pequeño respiro. Usa esa ventana para mirar la línea de puntos recién dibujada en vez de disparar a ciegas. Una cadena de floraciones que renuevan el reloj es la esencia de una puntuación de rush, no un único plan largo y perfecto hecho antes del primer disparo.
+Cada floración abre una ventana de cadena de nueve segundos: logra que florezca la siguiente flor dentro de ella y la cadena crece, y cada eslabón vale más. El reloj principal sigue corriendo, así que usa esos segundos para leer deprisa la línea de puntos recién dibujada en vez de disparar a ciegas. Una cadena que crece así es la esencia de una puntuación de rush, no un único plan largo y perfecto hecho antes del primer disparo.
 
 ## Corre el jardín que ya conoces
 

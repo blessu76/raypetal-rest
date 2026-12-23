@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Sebuah jam, bukan papan yang lain
 
-Bloom rush berjalan di papan yang sama dengan mode taman: bunga sama, urutan mekar sama, batu tetap yang sama. Satu-satunya tambahan adalah hitungan mundur, dan itu pun lapang: 40 sampai 60 detik di awal, dan jendela sembilan detik yang segar setiap kali bunga mekar. Tak ada yang bisa kamu lakukan di taman yang tenang lalu hilang di sini; rush hanya meminta kamu memakai waktu itu dengan baik.
+Bloom rush berjalan di papan yang sama dengan mode taman: bunga sama, urutan mekar sama, batu tetap yang sama. Satu-satunya tambahan adalah hitungan mundur — 40 sampai 60 detik di awal — plus jendela rangkaian sembilan detik setiap kali bunga mekar. Tak ada yang bisa kamu lakukan di taman yang tenang lalu hilang di sini; rush hanya meminta kamu memakai waktu itu dengan baik.
 
 ## Habiskan detik untuk rute, bukan untuk satu cermin
 
 Jam paling kejam saat kamu berhenti ragu-ragu soal satu cermin. Rush memberi ganjaran pada kebiasaan lain: pasang dulu seluruh rute dengan garis putus-putus, tembak, lalu baca titik-titik baru dan pasang bagian berikutnya. Bergerak maju selangkah demi selangkah lebih baik daripada memoles satu langkah sementara penghitung waktu terkuras.
 
-## Biarkan tiap mekarnya bunga membeli waktu
+## Biarkan tiap mekarnya bunga memulai rangkaian
 
-Setiap mekarnya bunga membuka jendela sembilan detik yang baru, jadi bunga yang sedang mekar juga jeda kecil. Pakai jendela itu untuk melihat garis putus-putus yang baru tergambar, bukan untuk menembak membabi buta. Rangkaian mekar yang memperbarui jam itulah inti skor rush, bukan satu rencana panjang yang sempurna sebelum tembakan pertama.
+Setiap mekarnya bunga membuka jendela rangkaian sembilan detik: bungakan bunga berikutnya di dalamnya dan rangkaian bertambah, dengan tiap mata rantai bernilai lebih. Jam utama terus berjalan, jadi pakai detiknya untuk membaca cepat garis putus-putus yang baru tergambar, bukan menembak membabi buta. Rangkaian yang terus bertambah itulah inti skor rush, bukan satu rencana panjang yang sempurna sebelum tembakan pertama.
 
 ## Jalani taman yang sudah kamu kenal
 

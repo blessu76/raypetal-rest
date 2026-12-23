@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Một chiếc đồng hồ, không phải bàn khác
 
-Bloom rush chạy trên cùng bàn với chế độ vườn: cùng hoa, cùng thứ tự nở, cùng những hòn đá cố định. Thứ duy nhất thêm vào là đồng hồ đếm ngược, và nó rộng rãi: 40 đến 60 giây lúc đầu, và một khung chín giây mới mỗi khi hoa nở. Không điều gì bạn làm được ở khu vườn tĩnh lặng lại thiếu ở đây; rush chỉ yêu cầu bạn dùng thời gian ấy cho tốt.
+Bloom rush chạy trên cùng bàn với chế độ vườn: cùng hoa, cùng thứ tự nở, cùng những hòn đá cố định. Thứ duy nhất thêm vào là đồng hồ đếm ngược — 40 đến 60 giây lúc đầu — cùng một khung chuỗi chín giây sau mỗi lần hoa nở. Không điều gì bạn làm được ở khu vườn tĩnh lặng lại thiếu ở đây; rush chỉ yêu cầu bạn dùng thời gian ấy cho tốt.
 
 ## Dành giây cho lộ trình, không cho một tấm gương
 
 Đồng hồ khó chịu nhất khi bạn đứng yên mà cân nhắc một tấm gương. Rush thưởng cho một thói quen khác: dựng cả lộ trình trước bằng đường chấm, bắn, rồi đọc các chấm mới và dựng đoạn kế. Tiến qua bàn từng bước thật thà hơn là mài một nước trong khi đồng hồ cạn dần.
 
-## Để mỗi lần nở mua thời gian cho bạn
+## Để mỗi lần nở bắt đầu một chuỗi
 
-Mỗi lần nở mở một khung chín giây mới, nên bông hoa đang nở cũng là một khoảng nghỉ nhỏ. Hãy dùng khung đó để nhìn đường chấm vừa vẽ lại, thay vì bắn mò. Chuỗi những lần nở lần lượt nạp lại đồng hồ chính là cốt lõi điểm rush, chứ không phải một kế hoạch dài hoàn hảo dựng trước lần bắn đầu.
+Mỗi lần nở mở một khung chuỗi chín giây: làm bông tiếp theo nở trong khung đó, chuỗi sẽ dài thêm và mỗi mắt xích đáng giá hơn. Đồng hồ chính vẫn chạy, nên hãy dùng mấy giây đó đọc nhanh đường chấm vừa vẽ lại thay vì bắn mò. Một chuỗi dài thêm như vậy chính là cốt lõi điểm rush, chứ không phải một kế hoạch dài hoàn hảo dựng trước lần bắn đầu.
 
 ## Chạy khu vườn bạn đã biết
 

@@ -9,15 +9,15 @@ copy_review_date:
 
 ## Başka bir tahta değil, bir saat
 
-Bloom rush, bahçe moduyla aynı tahtada işler: aynı çiçekler, aynı açma sırası, aynı sabit taşlar. Tek eklenen bir geri sayım, o da cömert: başta 40 ila 60 saniye ve bir çiçek açtığında taze bir dokuz saniyelik pencere. Sakin bahçede yapabildiğin hiçbir şey burada eksik değil; rush sadece o zamanı iyi harcamanı ister.
+Bloom rush, bahçe moduyla aynı tahtada işler: aynı çiçekler, aynı açma sırası, aynı sabit taşlar. Tek eklenen bir geri sayım — başta 40 ila 60 saniye — artık her açıştan sonra dokuz saniyelik bir zincir penceresi. Sakin bahçede yapabildiğin hiçbir şey burada eksik değil; rush sadece o zamanı iyi harcamanı ister.
 
 ## Saniyeleri güzergâha harca, tek bir aynaya değil
 
 Saat en çok, tek bir aynada duraksayıp durduğunda acımasızdır. Rush başka bir alışkanlığı ödüllendirir: önce noktalı çizgiyle tüm güzergâhı kur, ateş et, sonra yeni noktaları oku ve sonraki bölümü kur. Tahtada dürüstçe adım adım ilerlemek, zamanlayıcı boşalırken tek bir hamleyi cilalamaktan iyidir.
 
-## Her açışın sana zaman satın almasına izin ver
+## Her açışın bir zincir başlatmasına izin ver
 
-Her açış yeni bir dokuz saniyelik pencere açar, yani açan bir çiçek aynı zamanda küçük bir mola. O pencereyi körlemesine ateş etmeye değil, yeni çizilen noktalı çizgiye bakmaya kullan. Saati her seferinde tazeleyen bir açış zinciri, bir rush skorunun özüdür — ilk atıştan önce kurulmuş tek bir uzun, kusursuz plan değil.
+Her açış dokuz saniyelik bir zincir penceresi açar: bir sonraki çiçeği bu pencere içinde açtır ki zincir büyüsün ve her halka daha çok değsin. Ana saat akmaya devam eder, o yüzden körlemesine ateş etmek yerine o saniyeleri yeni çizilen noktalı çizgiyi hızlıca okumaya harca. Böyle büyüyen bir zincir, bir rush skorunun özüdür — ilk atıştan önce kurulmuş tek bir uzun, kusursuz plan değil.
 
 ## Bildiğin bahçeyi koş
 

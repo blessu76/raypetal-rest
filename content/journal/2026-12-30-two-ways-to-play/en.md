@@ -9,15 +9,15 @@ copy_review_date:
 
 ## A clock, not a different board
 
-Bloom rush runs on the same board as Garden mode: same flowers, same bloom order, same fixed stones. The only addition is a countdown, and it is generous — 40 to 60 seconds to begin with, and a fresh nine-second window each time a flower blooms. Nothing you can do in the calm garden is missing here; the rush just asks you to spend that time well.
+Bloom rush runs on the same board as Garden mode: same flowers, same bloom order, same fixed stones. The only addition is a countdown — 40 to 60 seconds to begin with — plus a nine-second chain window after each bloom. Nothing you can do in the calm garden is missing here; the rush just asks you to spend that time well.
 
 ## Spend seconds on the route, not on one mirror
 
 The clock is hardest when you stand still second-guessing a single mirror. The rush rewards a different habit: set the whole route first with the dotted line, then launch, then read the new dots and set the next stretch. Moving through the board one honest step at a time beats polishing one move while the timer drains.
 
-## Let each bloom buy you time
+## Let each bloom start a chain
 
-Every bloom opens a new nine-second window, so a blooming flower is also a small time-out. Use that window to look at the fresh dotted line rather than to fire blind. A chain of blooms that each renew the clock is the whole point of a rush score — not one long perfect plan made before the first launch.
+Every bloom opens a nine-second chain window: bloom the next flower inside it and the chain grows, and each link is worth more. The main clock keeps running, so use those seconds to read the fresh dotted line rather than to fire blind. A growing chain is the whole point of a rush score — not one long perfect plan made before the first launch.
 
 ## Run the garden you already know
 
