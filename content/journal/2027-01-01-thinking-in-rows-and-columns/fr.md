@@ -15,7 +15,7 @@ Quand nous avons disposé Raypetal, nous sommes partis d'un fait simple : chaque
 
 Le soleil n'inonde pas le plateau : il envoie une seule flèche le long d'une ligne, sa propre ligne ou sa propre colonne, selon la direction qu'il regarde. Cette première ligne est fixe. Suivez-la depuis le soleil jusqu'au premier miroir ; c'est là que votre faisceau commence à se plier, et chaque changement que vous faites part de là.
 
-## Lis une ligne à la fois
+## Lisez une ligne à la fois
 
 Plutôt que de chercher « le bon endroit », nommez les lignes. Trouvez la ligne et la colonne de la fleur dont c'est le tour, puis remontez le long de ces deux lignes vers le soleil jusqu'à rencontrer le miroir à faire tourner. Un faisceau ne peut se trouver que sur une ligne ou une colonne : tout le trajet est donc une courte liste de lignes à aligner, pas une recherche sur tout le plateau.
 
