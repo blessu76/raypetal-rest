@@ -1,9 +1,21 @@
 {
-  "last_published_date": null,
+  "last_published_date": "2026-12-15",
   "posts": {
-    "2026-12-long-chain-tips": {"date": "2026-12-13", "published": false},
-    "2026-12-four-gardens": {"date": "2026-12-14", "published": false},
-    "2026-12-why-light-stops": {"date": "2026-12-15", "published": false},
+    "2026-12-long-chain-tips": {
+      "date": "2026-12-13",
+      "published": true,
+      "published_on": "2026-12-13"
+    },
+    "2026-12-four-gardens": {
+      "date": "2026-12-14",
+      "published": true,
+      "published_on": "2026-12-14"
+    },
+    "2026-12-why-light-stops": {
+      "date": "2026-12-15",
+      "published": true,
+      "published_on": "2026-12-15"
+    },
     "2026-12-26-reading-the-dotted-line": {"date": "2026-12-26", "published": false},
     "2026-12-27-when-a-flower-blooms": {"date": "2026-12-27", "published": false},
     "2026-12-28-rocks-and-walls": {"date": "2026-12-28", "published": false},
