@@ -115,7 +115,7 @@ def render_home(lang, copy, artwork):
   </div>
   <div class="scene">
     <p class="scene-label"><span aria-hidden="true"></span>{esc(copy["tagline"])}</p>
-    <img class="garden-art" src="{artwork['garden']}" width="720" height="600" alt="{esc(copy["hero"])}" fetchpriority="high">
+    <img class="garden-art" src="{artwork['garden']}" width="720" height="600" alt="" aria-hidden="true" fetchpriority="high">
     <p class="round">{esc(copy["round"])}</p>
   </div>
   <p class="intro hero-intro">{esc(copy["description"])}</p>

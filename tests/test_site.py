@@ -84,11 +84,31 @@ class SiteTests(unittest.TestCase):
                 html = path.read_text(encoding="utf-8")
                 garden, = page.find("img", **{"class": "garden-art"})
                 self.assertEqual((garden["width"], garden["height"]), ("720", "600"))
-                self.assertEqual(garden["alt"], copy["hero"])
+                # Decorative art: empty alt + aria-hidden so the screen reader reads the hero
+                # line once, not the same sentence twice (review W1). See test_hero_alt_is_not_duplicated.
+                self.assertEqual(garden["alt"], "")
+                self.assertEqual(garden["aria-hidden"], "true")
                 self.assertEqual(garden["fetchpriority"], "high")
                 self.assertEqual(len(page.find("img", **{"class": "brand-icon"})), 1)
                 self.assertIn('<p class="intro hero-intro">', html)
                 self.assertIn(f'<p class="scene-label"><span aria-hidden="true"></span>{site.esc(copy["tagline"])}</p>', html)
+
+    def test_hero_alt_is_not_duplicated(self):
+        # The first screen repeats the same sentence in several elements (tagline, hero line,
+        # intro). The hero image is decorative, so it must carry no alt text at all rather than
+        # repeat one of those sentences — the review flagged the hero <img alt> echoing
+        # copy["hero"] verbatim (W1). It is also hidden from assistive tech so the sentence is
+        # announced once.
+        for lang, copy in site.COPY.items():
+            with self.subTest(lang=lang):
+                page = Page(site.PUBLIC / site.route(lang).lstrip("/") / "index.html")
+                garden, = page.find("img", **{"class": "garden-art"})
+                self.assertEqual(garden["alt"], "")
+                self.assertEqual(garden["aria-hidden"], "true")
+                # No <img> anywhere on the page may repeat a visible hero sentence as alt text,
+                # which is what produced the duplicate announcement.
+                for attrs in page.find("img"):
+                    self.assertNotIn(attrs.get("alt", ""), {copy["tagline"], copy["hero"], copy["description"]})
 
     def test_cel_art_uses_flat_shapes(self):
         for name in ("garden", "mirror", "petal", "ray"):
