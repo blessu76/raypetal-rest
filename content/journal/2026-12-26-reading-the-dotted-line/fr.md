@@ -13,7 +13,7 @@ Tournez n’importe quel miroir et une ligne pointillée se redessine depuis la 
 
 ## La fin vous dit quoi corriger
 
-La fin des points se marque de deux façons. Si la lumière s’arrête sur un rocher, sur une fleur qui n’est pas encore son tour ou sur une boucle, une petite croix marque l’endroit ; si elle quitte le plateau, les points passent simplement au-delà du bord, sans aucune marque. La croix dit où la lumière s’est arrêtée : une fin contre un rocher désigne un obstacle fixe, pas une erreur qu’on peut écarter. La raison ne s’écrit qu’après un tir manqué, quand un court message sous le plateau la nomme ; une fin sur le bord désigne un miroir mal orienté.
+La fin des points se marque de deux façons. Si la lumière s’arrête sur un rocher, sur une fleur dont ce n’est pas encore le tour ou sur une boucle, une petite croix marque l’endroit ; si elle quitte le plateau, les points passent simplement au-delà du bord, sans aucune marque. La croix dit où la lumière s’est arrêtée : une fin contre un rocher désigne un obstacle fixe, pas une erreur qu’on peut écarter. La raison ne s’écrit qu’après un tir manqué, quand un court message sous le plateau la nomme ; une fin sur le bord désigne un miroir mal orienté.
 
 ## Tirez quand les points s’épaississent
 

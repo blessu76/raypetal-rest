@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Başka bir tahta değil, bir saat
 
-Bloom rush, bahçe moduyla aynı tahtada işler: aynı çiçekler, aynı açma sırası, aynı sabit taşlar. Tek eklenen bir geri sayım — başta 40 ila 60 saniye — artık her açıştan sonra dokuz saniyelik bir zincir penceresi. Sakin bahçede yapabildiğin hiçbir şey burada eksik değil; rush sadece o zamanı iyi harcamanı ister.
+Bloom rush, bahçe moduyla aynı tahtada işler: aynı çiçekler, aynı açma sırası, aynı sabit taşlar. Tek eklenen bir geri sayım — başta 40 ila 60 saniye — artı her açıştan sonra dokuz saniyelik bir zincir penceresi. Sakin bahçede yapabildiğin hiçbir şey burada eksik değil; rush sadece o zamanı iyi harcamanı ister.
 
 ## Saniyeleri güzergâha harca, tek bir aynaya değil
 
