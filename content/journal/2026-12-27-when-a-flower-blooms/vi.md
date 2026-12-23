@@ -1,24 +1,24 @@
 ---
-title: Điều gì xảy ra ngay khoảnh khắc một bông hoa nở
-desc: Một lần nở giữ nguyên gương của bạn, dời nguồn sáng và mở ra một cửa sổ vài giây. Đây là cuộc tiếp sức, thật chi tiết.
+title: Khi một bông hoa nở, ánh sáng chuyển nhà
+desc: Lỗi mà gần như người chơi mới nào cũng mắc là lên kế hoạch cho bông thứ hai bằng lộ trình của bông thứ nhất. Đây là khoảnh khắc dạy bạn làm tốt hơn.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Ánh sáng đổi tay
+## Lỗi ấy
 
-Khi luồng sáng chạm tới một bông hoa, việc nở hoa không đặt lại bàn. Gương của bạn vẫn nguyên chỗ cũ, và bông hoa bạn vừa thắp sáng trở thành nguồn sáng mới. Giờ đây ánh sáng đi ra từ bông hoa đó chứ không phải từ mặt trời, nên điểm xuất phát của mọi luồng sáng sau đã dịch đi.
+Bạn thắp sáng bông hoa đầu, thấy hài lòng, rồi chuẩn bị bông thứ hai y hệt cách bạn làm với bông đầu: cùng tấm gương, cùng góc. Thế rồi luồng sáng lướt qua bông thứ hai và tắt ngấm nơi tảng đá. Lần chuẩn bị thứ hai của bạn không hề lười; nó chỉ giải sai bức hình. Bức hình đã đổi ngay khoảnh khắc bông hoa đầu nở.
 
-## Bông hoa có mũi tên riêng
+## Điều mà một lần nở thực sự thay đổi
 
-Một bông hoa đã nở mang theo mũi tên nhỏ cho biết ánh sáng của nó đi ra theo hướng nào. Hướng đó cố định: bạn không thể xoay một bông hoa như xoay một tấm gương. Muốn ngắm ánh sáng đi ra từ một bông hoa, bạn xoay những tấm gương xa hơn trên đường đi của nó, chứ không xoay bông hoa.
+Một lần nở để nguyên các tấm gương tại chỗ và làm đúng một việc: bông hoa bạn vừa thắp sáng trở thành nguồn sáng mới. Ánh sáng giờ xuất phát từ bông hoa ấy, theo hướng mũi tên nhỏ vẽ trên nó, chứ không còn từ mặt trời. Hướng đó cố định — bạn xoay gương để ngắm một bông đã nở, chứ không bao giờ xoay bông hoa.
 
-## Kế hoạch cũ giờ đã sai
+## Nhận ra
 
-Vì nguồn sáng đã dịch, lộ trình bạn tập cho bông hoa đầu gần như không bao giờ là lộ trình của bông thứ hai. Bản xem trước chấm sẽ vẽ lại từ nguồn mới ngay khi hoa nở, nên hãy đọc lại trước khi bắn tiếp. Đặt các gương ở xa trước, rồi đọc các chấm hướng tới bông kế tiếp, thường nhanh hơn là sửa các gương gần.
+Khi ánh sáng khởi hành từ một chỗ mới, mọi lộ trình bạn tính từ điểm đầu cũ đều lỗi thời. Đường chấm đã được vẽ lại từ nguồn mới, nên cách giải là một thói quen, không phải khôn khéo thêm: sau mỗi lần nở, nhìn lại xem ánh sáng xuất phát từ đâu, và đọc lại đường chấm trước khi chạm tấm gương khác. Hãy xem mỗi lần nở là khởi đầu một câu đố nhỏ mới, chứ không phải phần tiếp của câu đố trước.
 
-## Một cửa sổ ngắn mở ra
+## Vì sao nó không còn lạ
 
-Trong Bloom rush, mỗi lần nở bắt đầu một đếm ngược mới: chín giây để chạm bông kế tiếp trước khi chuỗi đứt. Ở chế độ Vườn hoàn toàn không có đồng hồ, nên bạn có thể đặt một gương mỗi lần nở và ngắm đường chấm bao lâu cũng được. Cùng cuộc tiếp sức, cùng những mũi tên; chỉ khác khoảng thở.
+Lên kế hoạch từng bông một. Thắp bông kế tiếp trong thứ tự nở, rồi quên lộ trình đã đưa bạn tới đó và đọc bàn như thể nó mới. Làm hai lần là hết bất ngờ: một lần nở không phải phần thưởng để bạn thu về, mà là khởi đầu mới để bạn chơi tiếp từ đó.

@@ -1,24 +1,28 @@
 ---
-title: Dua cara memainkan taman yang sama
-desc: Mode Taman dan Bloom rush berbagi setiap peta. Hanya jamnya yang berbeda — begini cara memakai masing-masing.
+title: Irama sebuah Bloom rush
+desc: Sebuah rush bukan taman yang lebih cepat, melainkan cara bergerak yang lain. Inilah irama yang perlu kamu masuki: apa yang dikerjakan cepat, apa yang lambat.
 date: 2026-12-30
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Petanya sama persis
+## Sebuah jam, bukan papan yang lain
 
-Setiap taman bisa dimainkan di mode Taman atau Bloom rush, dan keduanya memakai papan yang sama persis: batu sama, dinding sama, bunga sama, urutan mekar sama. Tak ada apa pun di versi rush yang tak bisa kamu lihat di versi santainya. Itulah intinya: taman yang kamu pelajari pelan adalah taman yang sudah kamu tahu cara melarikannya.
+Bloom rush berjalan di papan yang sama dengan mode taman: bunga sama, urutan mekar sama, batu tetap yang sama. Satu-satunya tambahan adalah hitungan mundur, dan itu pun lapang: 40 sampai 60 detik di awal, dan jendela sembilan detik yang segar setiap kali bunga mekar. Tak ada yang bisa kamu lakukan di taman yang tenang lalu hilang di sini; rush hanya meminta kamu memakai waktu itu dengan baik.
 
-## Mode Taman: tanpa jam sama sekali
+## Habiskan detik untuk rute, bukan untuk satu cermin
 
-Mode Taman tak punya pengatur waktu. Kamu bisa memutar cermin, membatalkannya, membaca ulang garis putus-putus, dan mengatur ulang sesering dan selama yang kamu mau. Di sinilah kamu sebaiknya berkenalan dengan taman baru. Pasang sasaran kecil alih-alih waktu: nyalakan bunga pertama, lalu dua yang pertama, lalu semuanya, biarkan pratinjau putus-putus menuntun tiap langkah.
+Jam paling kejam saat kamu berhenti ragu-ragu soal satu cermin. Rush memberi ganjaran pada kebiasaan lain: pasang dulu seluruh rute dengan garis putus-putus, tembak, lalu baca titik-titik baru dan pasang bagian berikutnya. Bergerak maju selangkah demi selangkah lebih baik daripada memoles satu langkah sementara penghitung waktu terkuras.
 
-## Bloom rush: hanya jamnya
+## Biarkan tiap mekarnya bunga membeli waktu
 
-Bloom rush menambah satu hal: hitungan mundur 40 sampai 60 detik tergantung taman, dengan tiap mekar membuka jendela sembilan detik untuk yang berikutnya. Papan, cermin, dan urutannya tak berubah; yang baru hanya tekanannya. Rute yang bisa kamu lalui dengan tenang menjadi rute yang bisa kamu lari, kalau kamu sudah melaluinya dulu.
+Setiap mekarnya bunga membuka jendela sembilan detik yang baru, jadi bunga yang sedang mekar juga jeda kecil. Pakai jendela itu untuk melihat garis putus-putus yang baru tergambar, bukan untuk menembak membabi buta. Rangkaian mekar yang memperbarui jam itulah inti skor rush, bukan satu rencana panjang yang sempurna sebelum tembakan pertama.
 
-## Berlatih tenang, berlari cepat
+## Jalani taman yang sudah kamu kenal
 
-Cara paling andal mencetak skor Rush lebih baik bukan menghafal trik tersembunyi, melainkan mempelajari tiap peta dulu di mode Taman. Pasang cerminmu dengan cara yang sama, tembak dalam urutan yang sama, dan baru setelah itu coba melawan jam. Rush memberi ganjaran persis atas kebiasaan yang dibangun mode santai.
+Tak ada rush yang jadi tempat baik untuk mempelajari peta. Pelajari tiap taman dengan tenang dulu, lalu jalani versi yang kamu kenal: ke mana cermin pertama pergi, di mana cahaya membelok, bunga mana yang mekar kedua. Kalau papan tak lagi mengejutkan, jam berhenti jadi musuh dan menjadi irama tempatmu bermain.
+
+## Tenang dulu, lalu skor yang lebih baik
+
+Jalan paling pasti menuju skor yang lebih baik bukan trik tersembunyi, melainkan tanah yang akrab: langkah-langkah yang sudah kamu buat di mode taman, dilakukan tanpa jeda. Latih peta itu perlahan sampai kamu tak lagi membacanya; jalani cepat begitu kamu mampu. Rush hanya mengukur seberapa kenal kamu pada taman yang sudah kamu lalui.

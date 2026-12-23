@@ -1,24 +1,24 @@
 ---
-title: Bir çiçek açtığı anda ne olur
-desc: Bir açış aynalarını yerinde bırakır, ışık kaynağını taşır ve birkaç saniyelik bir pencere açar. İşte bayrak yarışı ayrıntılı olarak.
+title: Bir çiçek açınca ışık ev değiştirir
+desc: Neredeyse her yeni oyuncunun yaptığı hata, ikinci çiçeği birincinin güzergâhıyla planlamaktır. İşte sana daha iyisini öğreten an.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Işık el değiştirir
+## Hata
 
-Işın bir çiçeğe ulaştığında açış tahtayı sıfırlamaz. Aynaların tam durduğu yerde kalır ve yeni açtığın çiçek yeni ışık kaynağı olur. Artık ışık güneşten değil o çiçekten çıkar, yani bundan sonraki her ışının başlangıç noktası yer değiştirmiştir.
+İlk çiçeği yakarsın, sevinirsin ve ikinciyi birinciyi kurduğun gibi hazırlarsın: aynı aynalar, aynı açılar. Sonra ışın ikinci çiçeğin yanından geçip bir kayada söner. İkinci hazırlığın tembellik değildi; yalnızca yanlış resmi çözüyordu. Resim, ilk çiçek açtığı anda değişti.
 
-## Çiçeğin kendi oku var
+## Bir açış gerçekte neyi değiştirir
 
-Açmış bir çiçek, ışığının hangi yöne çıktığını gösteren küçük bir ok taşır. Bu yön sabittir: bir çiçeği ayna gibi döndüremezsin. Bir çiçekten çıkan ışığı nişan almak için çiçeği değil, yolunun ilerisindeki aynaları döndürürsün.
+Bir açış aynalarını olduğu yerde bırakır ve tek bir şey yapar: Yaktığın çiçek yeni ışık kaynağı olur. Işık artık güneşten değil, o çiçeğin üzerine çizili küçük okun yönünde, o çiçekten çıkar. O yön sabittir — açmış bir çiçeği nişan almak için aynaları çevirirsin, çiçeği asla.
 
-## Eski planın artık yanlış plan
+## Farkına varma
 
-Kaynak yer değiştirdiği için, ilk çiçek için prova ettiğin yol neredeyse hiçbir zaman ikinci çiçeğin yolu değildir. Noktalı önizleme, açış gerçekleştiği anda yeni kaynaktan yeniden çizilir, bu yüzden tekrar ateş etmeden önce yeniden oku. Önce uzaktaki aynaları koyup sonra noktaları bir sonraki çiçeğe doğru okumak, yakındakileri düzeltmekten çoğu zaman daha hızlıdır.
+Işık yeni bir yerden başlayınca, eski başlangıçtan hesapladığın her güzergâh eskimiş olur. Noktalı çizgi yeni kaynaktan çoktan yeniden çizildi, yani çözüm daha fazla kurnazlık değil bir alışkanlıktır: her açıştan sonra ışığın nereden çıktığına yeniden bak ve başka bir aynaya dokunmadan önce noktalı çizgiyi yeniden oku. Her açışı öncekinin devamı değil, yepyeni küçük bir bulmacanın başı say.
 
-## Kısa bir pencere açılır
+## Neden artık tuhaf gelmiyor
 
-Bloom rush'ta her açış yeni bir geri sayım başlatır: zincir kopmadan önce bir sonraki çiçeğe ulaşmak için dokuz saniye. Bahçe modunda saat hiç yoktur, bu yüzden her açışta bir ayna koyup noktalı çizgiyi istediğin kadar inceleyebilirsin. Aynı bayrak yarışı, aynı oklar; yalnızca nefes alma payı farklıdır.
+Bir seferde tek çiçek planla. Açma sırasındaki bir sonraki çiçeği yak, sonra seni oraya getiren güzergâhı unut ve tahtayı yeniymiş gibi oku. İki kez yap, şaşkınlık biter: bir açış topladığın bir ödül değil, oradan yeniden başladığın yeni bir başlangıçtır.

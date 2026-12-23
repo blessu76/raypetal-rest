@@ -1,24 +1,24 @@
 ---
-title: A ordem de florescimento e por que só uma flor escuta
-desc: O painel à direita decide qual flor pode ser acesa. Lê-lo transforma um emaranhado numa lista.
+title: A ordem de florescimento é uma lista, não um labirinto
+desc: Só uma flor pode receber luz por vez. A lista embaixo do tabuleiro diz qual — e lê-la como uma lista transforma um emaranhado em passos curtos.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## Uma flor por vez
 
-A qualquer momento, exatamente uma flor do tabuleiro pode receber luz: a próxima na ordem de florescimento. A lista aparece à direita do tabuleiro, na ordem em que a luz deve alcançá-las. Qualquer outra flor é, para o feixe, apenas uma parede até chegar a vez dela.
+A cada momento só uma flor do tabuleiro pode receber luz: a próxima na ordem de florescimento. Essa ordem aparece como uma lista embaixo do tabuleiro, na sequência em que a luz precisa alcançá-las. As outras flores, até chegar a vez delas, agem para a luz como um bloqueio fixo: toque numa cedo demais e a luz para ali em vez de fazê-la florescer.
 
-## Uma flor tocada cedo demais bloqueia a luz
+## Toque numa flor mais adiante e nada acontece
 
-Se o feixe alcança uma flor que está mais abaixo na lista, nada floresce. Em vez disso, a flor detém a luz, exatamente como faria uma pedra. É a causa mais comum de uma rota promissora falhar: o feixe ia para uma flor posterior enquanto a anterior ainda esperava. Acenda as flores na ordem da lista e cada uma terá a sua vez.
+O jeito mais comum de uma rota promissora falhar: o feixe segue para uma flor perto do topo da lista enquanto uma anterior ainda espera. Nada floresce; a luz morre na flor que ainda não era a vez. A solução nunca é mirar com mais força, e sim revisar a ordem. Acenda as flores na sequência que a lista dá e cada uma assume a vez sem reclamar.
 
-## A ordem muda o plano, não o tabuleiro
+## Leia como uma lista
 
-Você não pode reordenar a lista, mas quase nunca precisa. O que a ordem realmente diz é onde a luz precisa estar a cada passo. Leia as duas primeiras flores, resolva só a primeira, dispare e deixe a floração mover a fonte de luz por você. Depois leia as duas seguintes, e assim por diante. O tabuleiro nunca muda; só a fonte se move.
+Você não precisa guardar o jardim inteiro na cabeça. Leia as duas primeiras flores da lista, resolva só a primeira e dispare. Quando ela florescer, risque-a e leia as duas seguintes. O tabuleiro não muda e a lista não muda; só muda o passo em que você está. Sete flores viram sete tarefas curtas e separadas, em vez de um longo palpite.
 
-## Uma última checagem antes de disparar
+## A última olhada antes de disparar
 
-Antes de disparar, olhe a lista e a linha pontilhada juntas. Os pontos devem terminar na flor no topo da lista, e não em outra mais bonita lá embaixo. Se terminarem numa flor posterior, o feixe vai parar ali em vão: gire um espelho anterior até os pontos caírem na flor que espera.
+Antes de lançar, olhe a lista e a linha pontilhada juntas. Os pontos devem terminar na flor do topo da lista — a da vez —, não numa mais bonita lá embaixo. Se terminarem numa flor mais adiante, a luz parará ali em vão, então gire um espelho anterior até os pontos caírem na flor que espera.

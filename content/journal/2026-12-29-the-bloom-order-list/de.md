@@ -1,24 +1,24 @@
 ---
-title: Die Blühreihenfolge und warum nur eine Blume hinhört
-desc: Das Panel rechts entscheidet, welche Blume leuchten darf. Wer es liest, macht aus einem Knäuel eine Liste.
+title: Die Blühreihenfolge ist eine Liste, kein Labyrinth
+desc: Genau eine Blume kann zugleich Licht aufnehmen. Die Liste unter dem Feld sagt, welche — und als Liste gelesen macht sie aus einem Knäuel kurze Schritte.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## Eine Blume nach der anderen
 
-Zu jedem Zeitpunkt kann genau eine Blume auf dem Feld Licht annehmen: die nächste in der Blühreihenfolge. Die Liste steht rechts vom Feld, in der Reihenfolge, in der das Licht sie erreichen muss. Jede andere Blume ist für den Strahl nur eine Wand, bis ihr Zug kommt.
+In jedem Moment kann genau eine Blume auf dem Feld Licht aufnehmen: die nächste in der Blühreihenfolge. Diese Reihenfolge steht als Liste unter dem Feld, in der Folge, in der das Licht sie erreichen muss. Jede andere Blume wirkt für das Licht bis zu ihrem Zug wie eine feste Sperre: Berührst du sie zu früh, hält das Licht einfach dort an, statt sie zum Blühen zu bringen.
 
-## Eine zu früh getroffene Blume blockiert das Licht
+## Triff eine spätere Blume, und nichts geschieht
 
-Erreicht der Strahl eine weiter unten in der Liste stehende Blume, blüht nichts. Stattdessen hält die Blume das Licht auf, genau wie es ein Stein täte. Das ist der häufigste Grund, warum ein vielversprechender Weg scheitert: Der Strahl zielte auf eine spätere Blume, während die frühere noch wartete. Blühe die Blumen in der Reihenfolge der Liste, und jede nimmt ihren Zug.
+Die häufigste Art, wie ein vielversprechender Weg scheitert: Der Strahl zielt auf eine Blume nahe dem Listenanfang, während eine frühere noch wartet. Nichts blüht; das Licht erlischt an der Blume, die noch nicht dran war. Die Lösung ist nie, fester zu zielen, sondern die Reihenfolge erneut zu prüfen. Entzünde die Blumen in der Folge der Liste, und jede nimmt ihren Zug ohne Murren.
 
-## Die Reihenfolge ändert den Plan, nicht das Feld
+## Lies sie wie eine Liste
 
-Du kannst die Liste nicht umsortieren, musst es aber selten. Was die Reihenfolge wirklich verrät, ist, wo das Licht bei jedem Schritt sein muss. Lies die ersten zwei Blumen, löse nur für die erste, schieße und lass die Blüte die Lichtquelle verschieben. Dann lies die nächsten zwei, und so weiter. Das Feld ändert sich nie; nur die Quelle wandert.
+Du musst nicht den ganzen Garten im Kopf halten. Lies die ersten zwei Blumen der Liste, löse nur die erste und schieße. Blüht sie, hake sie ab und lies die nächsten zwei. Das Feld ändert sich nicht und die Liste nicht; nur der Schritt, bei dem du bist. Sieben Blumen werden sieben kurze, getrennte Aufgaben statt einer langen Vermutung.
 
-## Eine letzte Prüfung vor dem Schuss
+## Der letzte Blick vor dem Schuss
 
-Wirf vor dem Schuss einen Blick auf Liste und gepunktete Linie zugleich. Die Punkte sollten auf der Blume ganz oben in der Liste enden, nicht auf einer hübscheren weiter unten. Enden sie auf einer späteren Blume, bleibt der Strahl dort vergebens stehen — dreh einen früheren Spiegel, bis die Punkte auf der wartenden Blume landen.
+Sieh vor dem Schuss Liste und gepunktete Linie zusammen an. Die Punkte sollten auf der Blume oben auf der Liste enden — der, die dran ist —, nicht auf einer schöneren weiter unten. Enden sie auf einer späteren Blume, hält das Licht dort vergeblich an, also dreh einen früheren Spiegel, bis die Punkte auf der wartenden Blume landen.

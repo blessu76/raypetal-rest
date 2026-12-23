@@ -1,24 +1,24 @@
 ---
 title: Ateş etmeden önce noktalı çizgiyi okumak
-desc: Noktalı yol bedava bir prova: tüm güzergâhı ve nerede bittiğini gösterir. İşte nasıl kullanılır.
+desc: Noktalı yol bedava bir prova. Tek bir sahne, nerede bittiğini okumayı ve ateş zamanını söyleyen tek rengi gösterir.
 date: 2026-12-26
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Noktalar ışının provasıdır
+## İzleyebileceğin bir prova
 
-Bir aynayı çevirdiğin an, bulunduğun ışık kaynağından tahtanın üzerinden geçen noktalı bir çizgi belirir. Bu süs değil: şimdi ateş etsen ışının izleyeceği yolun ta kendisidir, sonuna kadar. Sadece noktalar açma sırasındaki bir sonraki çiçeğe ulaştığında ateş et.
+Herhangi bir aynayı çevir, bulunduğun ışık kaynağından tahta boyunca noktalı bir çizgi yeniden çizilir. Bu süs değil: tam o anda ateş etsen ışığın izleyeceği yolun tamamıdır, durduğu yere kadar çizilir. Onu okumak hiçbir hamleye mal olmaz, öyleyse noktaları istediğin kadar izleyebileceğin bir sahne say.
 
-## Nerede bitiyor ve neden
+## Sonu, neyi düzelteceğini söyler
 
-Noktalı çizgi bir çiçekten önce durursa, bitişine bak. Küçük bir artı ulaştığı son noktayı işaretler ve oyun nedeni tahtanın altına yazar. Tahtanın kenarında bitmesi, bir aynanın yanlış çevrildiği anlamına gelir; bir kayaya çarpıp bitmesi, yolun kıpırdamayan bir şeyle kapandığı anlamına gelir.
+Noktaların sonunu iki şey belirler. Küçük bir artı ulaşılan son kareye oturur ve tahtanın altında kısa bir bilgi çıkar. Bir aynaya dokunmadan önce ikisini de oku: artı ışığın nerede durduğunu, bilgi nedenini söyler. Tahtanın kenarında bitmek yanlış çevrilmiş bir aynayı gösterir; bir kayada bitmek, itip uzaklaştıramayacağın sabit bir engeli gösterir.
 
-## Çevir, bak, yine çevir
+## Noktalar kalınlaşınca ateş et
 
-Bir aynayı çevirip bakmanın hiçbir bedeli yok. Birini yerleştir, noktaların yeniden çizilişini gör, sonra sıradakini yerleştir. Her açan çiçek yeni bir ışık kaynağı olduğu için, ilk çiçek için prova ettiğin yol ikinci çiçek için gereken yol olmayabilir: eski çizgiye güvenmek yerine her açıştan sonra noktaları yeniden oku.
+Yol tamamlanınca noktalar değişir: çiçeğin renginde daha kalın bir kısa çizgiye dönüşür ve büyük ateş düğmesi sarıya döner. O renk ateş işaretidir: eksiksiz, kesintisiz bir yol ve sonunda bekleyen bir çiçek. Noktalar hâlâ ince ve griyse, ne kadar yakın görünürse görünsün yol bitmemiştir.
 
-## Noktaların çizgiye dönüştüğü an
+## Gözle oku, sonra ateş et
 
-Yol tamamlanınca noktalar boşluklarını kaybeder: bir sonraki çiçeğe kesintisiz bir bağlantıya dönüşür ve büyük ateş düğmesi sarıya döner. Bu renk değişimi oyunun sana verdiği işarettir: temiz, kesintisiz bir yol ve ışığı bekleyen bir hedef. İşte o an ateş et.
+Kareleri saymana gerek yok. Bir aynayı çevir, noktaların yeniden çizilişini izle ve sonu ile bilginin sana neyi düzelteceğini söylemesine izin ver; noktalar kalınlaşıp düğme sarıya dönene kadar tekrarla. Noktalı çizgiyi böyle okumak, her atışı bir tahmin yerine kısa ve kesin bir adıma çevirir.

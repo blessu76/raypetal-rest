@@ -1,24 +1,24 @@
 ---
 title: Lire la ligne pointillée avant de tirer
-desc: Le tracé pointillé est une répétition gratuite : il montre tout le trajet et où il s’arrête. Voici comment s’en servir.
+desc: Le tracé pointillé est une répétition gratuite. Une scène montre comment lire où il s’arrête et la seule couleur qui dit qu’il est temps de tirer.
 date: 2026-12-26
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Les points sont la répétition du rayon
+## Une répétition qu’on peut regarder
 
-Dès que vous tournez un miroir, une ligne pointillée part de la source de lumière actuelle et traverse le plateau. Ce n’est pas décoratif : c’est exactement le trajet du rayon si vous tiriez maintenant, jusqu’à son extrémité. Ne tirez que lorsque les points atteignent la fleur suivante dans l’ordre de floraison.
+Tournez n’importe quel miroir et une ligne pointillée se redessine depuis la source de lumière actuelle à travers le plateau. Elle n’est pas décorative : c’est tout le trajet que suivrait la lumière si vous tiriez à cet instant précis, tracé jusqu’à l’endroit où elle s’arrête. La lire ne coûte aucun coup, alors voyez-la comme une scène que vous pouvez regarder autant de fois que vous voulez.
 
-## Où cela s’arrête, et pourquoi
+## La fin vous dit quoi corriger
 
-Si la ligne pointillée s’arrête avant une fleur, regardez sa fin. Une petite croix marque le dernier point atteint, et le jeu écrit la raison sous le plateau. Une fin sur le bord du plateau signifie qu’un miroir est mal orienté ; une fin contre un rocher signifie que quelque chose qui ne bouge pas bloque le chemin.
+Deux choses marquent la fin des points. Une petite croix se pose sur la dernière case atteinte, et un court message s’affiche sous le plateau. Lisez les deux avant de toucher un miroir : la croix dit où la lumière s’est arrêtée et le message dit pourquoi. Une fin sur le bord du plateau désigne un miroir mal orienté ; une fin contre un rocher désigne un obstacle fixe, pas une erreur qu’on peut écarter.
 
-## Tourner, regarder, retourner
+## Tirez quand les points s’épaississent
 
-Tourner un miroir pour regarder ne coûte rien. Placez-en un, regardez les points se redessiner, puis placez le suivant. Comme chaque floraison devient une nouvelle source de lumière, le trajet répété pour la première fleur n’est pas forcément celui qu’il faut pour la deuxième : relisez les points après chaque floraison au lieu de vous fier à l’ancienne ligne.
+Quand le trajet est complet, les points changent : ils deviennent un trait plus épais de la couleur de la fleur, et le grand bouton de tir devient jaune. Cette couleur est le signal de tirer : un trajet entier, sans coupure, et une fleur qui attend au bout. Si les points sont encore fins et gris, le trajet n’est pas terminé, aussi proche qu’il paraisse.
 
-## Quand les points deviennent une ligne
+## Lisez à vue, puis tirez
 
-La ligne perd ses trous quand le trajet est complet : les points deviennent une liaison continue vers la fleur suivante et le grand bouton de tir devient jaune. Ce changement de couleur est le signal du jeu : un chemin net, sans coupure, et une cible qui attend la lumière. Tirez à ce moment-là.
+Pas besoin de compter les cases. Tournez un miroir, regardez les points se redessiner et laissez la fin et son message vous dire quoi corriger ; répétez jusqu’à ce que les points s’épaississent et que le bouton devienne jaune. Lire ainsi la ligne pointillée fait de chaque tir un pas court et sûr plutôt qu’une supposition.

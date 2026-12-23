@@ -1,24 +1,24 @@
 ---
-title: Apa yang terjadi saat sekuntum bunga mekar
-desc: Sekali mekar menjaga cerminmu, memindahkan sumber cahaya, dan membuka jendela waktu beberapa detik. Berikut estafetnya secara rinci.
+title: Saat bunga mekar, cahaya pindah rumah
+desc: Kesalahan yang hampir dilakukan setiap pemain baru adalah merancang bunga kedua dengan rute bunga pertama. Inilah momen yang mengajarkan cara yang lebih baik.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Cahaya berpindah tangan
+## Kesalahannya
 
-Saat si beam mencapai bunga, mekarnya tidak mengatur ulang papan. Cerminmu tetap di tempatnya, dan bunga yang baru kamu nyalakan menjadi sumber cahaya baru. Kini cahaya keluar dari bunga itu, bukan dari matahari, jadi titik awal setiap beam berikutnya sudah bergeser.
+Kamu menyalakan bunga pertama, merasa senang, lalu menyiapkan bunga kedua persis seperti menyiapkan yang pertama: cermin sama, sudut sama. Lalu cahaya melintas melewati bunga kedua dan mati di batu. Persiapan keduamu bukan malas; ia hanya menyelesaikan gambar yang salah. Gambar itu berubah begitu bunga pertama mekar.
 
-## Bunga punya panahnya sendiri
+## Apa yang sebenarnya diubah oleh mekarnya bunga
 
-Bunga yang sudah mekar membawa panah kecil yang menunjukkan arah keluarnya cahaya. Arah itu tetap: kamu tidak bisa memutar bunga seperti memutar cermin. Untuk membidik cahaya yang keluar dari bunga, kamu memutar cermin yang lebih jauh di jalurnya, bukan bunganya.
+Mekarnya bunga membiarkan cerminmu tetap di tempatnya dan melakukan satu hal: bunga yang kamu nyalakan menjadi sumber cahaya baru. Cahaya kini keluar dari bunga itu, dengan arah panah kecil yang tergambar padanya, bukan lagi dari matahari. Arah itu tetap — kamu memutar cermin untuk membidik bunga yang mekar, bukan bunganya.
 
-## Rencana lamamu sudah tidak berlaku
+## Kesadaran
 
-Karena sumbernya bergeser, rute yang kamu latih untuk bunga pertama hampir tidak pernah menjadi rute bunga kedua. Pratinjau putus-putus tergambar ulang dari sumber baru begitu mekar terjadi, jadi baca lagi sebelum menembak lagi. Menaruh cermin jauh lebih dulu, lalu membaca titik menuju bunga berikutnya, sering lebih cepat daripada membetulkan yang dekat.
+Begitu cahaya mulai dari tempat baru, setiap rute yang kamu susun dari titik awal lama jadi basi. Garis putus-putus sudah tergambar ulang dari sumber baru, jadi jalan keluarnya adalah kebiasaan, bukan kepintaran tambahan: setelah tiap mekarnya bunga, lihat lagi dari mana cahaya keluar, dan baca ulang garis putus-putus sebelum menyentuh cermin lain. Perlakukan tiap mekarnya bunga sebagai awal teka-teki baru yang kecil, bukan lanjutan dari yang sebelumnya.
 
-## Jendela pendek terbuka
+## Kenapa lama-lama tak terasa aneh
 
-Di Bloom rush, tiap mekar memulai hitungan baru: sembilan detik untuk mencapai bunga berikutnya sebelum rantai putus. Di mode Taman tidak ada jam sama sekali, jadi kamu bisa memasang satu cermin per mekar dan menelaah garis putus-putus sesuka hati. Estafet yang sama, panah yang sama; hanya kelapangan untuk bernapas yang berbeda.
+Rancang satu bunga pada satu waktu. Nyalakan bunga berikutnya dalam urutan mekar, lalu lupakan rute yang membawamu ke sana dan baca papan seolah baru. Lakukan dua kali dan kejutannya hilang: mekarnya bunga bukan hadiah yang kamu pungut, melainkan awal baru tempat kamu bermain.

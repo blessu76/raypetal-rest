@@ -1,24 +1,24 @@
 ---
-title: Qué pasa en el instante en que florece una flor
-desc: Una floración conserva tus espejos, mueve la fuente de luz y abre una ventana de segundos. Aquí el relevo en detalle.
+title: Cuando una flor florece, la luz se muda
+desc: El error que casi todo jugador nuevo comete es planear la segunda flor con la ruta de la primera. Aquí está el momento que te enseña a hacerlo mejor.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## La luz cambia de manos
+## El error
 
-Cuando el haz llega a una flor, la floración no reinicia el tablero. Tus espejos se quedan donde están y la flor que acabas de encender se convierte en la nueva fuente de luz. Ahora la luz sale de esa flor y no del sol, así que el punto de partida de cada haz futuro se ha movido.
+Enciendes la primera flor, te alegras y preparas la segunda igual que preparaste la primera: los mismos espejos, los mismos ángulos. Entonces el haz pasa de largo junto a la segunda flor y muere contra una roca. Tu segunda preparación no fue perezosa; es que resolvía el cuadro equivocado. El cuadro cambió en el instante en que floreció la primera flor.
 
-## La flor tiene su propia flecha
+## Qué cambia de verdad una floración
 
-Una flor florecida lleva una pequeña flecha que indica por dónde sale su luz. Esa dirección es fija: no puedes girar una flor como giras un espejo. Para apuntar la luz que sale de una flor, giras los espejos más adelante en su camino, no la flor.
+Una floración deja tus espejos donde están y hace una sola cosa: la flor que encendiste se vuelve la nueva fuente de luz. La luz sale ahora de esa flor, en la dirección de la pequeña flecha dibujada en ella, y ya no del sol. Esa dirección es fija: giras espejos para apuntar a una flor abierta, nunca la flor.
 
-## Tu viejo plan ya no sirve
+## La revelación
 
-Como la fuente se movió, la ruta que ensayaste para la primera flor casi nunca es la ruta de la segunda. La vista previa de puntos se redibuja desde la nueva fuente en cuanto cae la floración, así que vuélvela a leer antes de disparar otra vez. Colocar primero los espejos lejanos y luego leer los puntos hacia la siguiente flor suele ser más rápido que arreglar los cercanos.
+Cuando la luz parte de un sitio nuevo, toda ruta que calculaste desde el inicio antiguo queda desfasada. La línea de puntos ya está redibujada desde la nueva fuente, así que la solución es un hábito, no más astucia: tras cada floración, mira otra vez de dónde sale la luz y relee la línea de puntos antes de tocar otro espejo. Trata cada floración como el inicio de un puzle nuevo y pequeño, no como la continuación del anterior.
 
-## Se abre una ventana corta
+## Por qué deja de resultar raro
 
-En Bloom rush, cada floración inicia una cuenta nueva: nueve segundos para llegar a la siguiente flor antes de que se rompa la cadena. En el modo Jardín no hay reloj alguno, así que puedes colocar un espejo por floración y estudiar la línea de puntos todo lo que quieras. El mismo relevo, las mismas flechas; solo cambia el margen para respirar.
+Planifica una flor a la vez. Enciende la que toca según el orden de floración, olvida luego la ruta que te trajo hasta ahí y lee el tablero como si fuera nuevo. Hazlo dos veces y la sorpresa se va: una floración no es una recompensa que recoges, es un comienzo nuevo desde el que juegas.

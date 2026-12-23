@@ -1,30 +1,28 @@
 ---
 title: Desfazer ou reiniciar: duas ferramentas, dois momentos
-desc: As duas desfazem um erro, mas servem para coisas diferentes. Saber qual usar economiza muito tempo.
+desc: Uma te devolve um único giro de espelho; a outra leva o jardim inteiro de volta ao início. Saber qual serve em cada momento faz você perder bem menos tempo.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Desfazer volta um passo
+## Desfazer recua um espelho
 
-Desfazer retira sua jogada mais recente: uma rotação de espelho, um disparo. Gire outro espelho e Desfazer recua no histórico de uma jogada por vez. Nem Desfazer nem as jogadas que ele remove custam pontos ou tempo por si sós, então desfaça à vontade enquanto ainda está decidindo.
+Desfazer cancela seu último giro de espelho, um de cada vez, até a última flor que você fez florescer. Gire outro espelho e ele anda o histórico mais um passo para trás. O que ele não pode fazer é cancelar um disparo: disparar é definitivo, e um disparo que errou continua disparado. Então Desfazer serve para os giros que você ainda está decidindo, não para um tiro que já está no ar.
 
-## Reiniciar volta até o começo
+## Uma floração apaga a lousa
 
-Reiniciar é a ferramenta maior: devolve o jardim à disposição inicial e apaga todo o histórico de desfazer de uma vez. Use quando o tabuleiro virou um emaranhado de meias voltas e você já não enxerga a disposição original. Um tabuleiro limpo costuma se ler mais rápido do que uma bagunça que você vem empurrando há um minuto.
+Quando uma flor floresce, o histórico de Desfazer é apagado junto. A floração é um novo ponto de partida, e os movimentos que levaram até ela somem de vez: não sobra nada para onde voltar. Por isso, depois de cada floração, o mais limpo é tratar o tabuleiro como recém-entregue a você, em vez de continuar esticando a mão para Desfazer.
 
-## Quando cada uma vence
+## Reiniciar leva o jardim para casa
 
-- Acabou de girar o espelho errado? Desfaça uma vez e siga.
-- Faltam dois ou três ajustes pequenos para uma configuração que funciona? Volte até lá em vez de começar de novo.
-- Perdeu a conta de quantas voltas deu? Reinicie e reconstrua a partir de um início conhecido.
+Reiniciar é a ferramenta maior: devolve o jardim à disposição inicial e limpa o histórico de Desfazer de uma vez. Qualquer flor que você tenha acendido volta a esperar, então reiniciar no meio de um rush faz esse rush começar de novo desde o começo. Use quando o tabuleiro virou um emaranhado de meias-voltas e a disposição original ficou difícil de ver; um tabuleiro limpo costuma ser mais rápido de ler do que a bagunça que você vinha empurrando.
 
-## A linha entre elas
+## Escolher entre as duas
 
-Desfazer é para a última jogada; Reiniciar é para a partida inteira. No modo Jardim você pode contar com qualquer uma sem custo. No Bloom rush, o único relógio que corre é o do tempo, então a mesma regra vale, só que mais rápido: desfaça um giro errado enquanto ele sai barato, reinicie o tabuleiro inteiro quando a rota toda estiver errada.
+- Girou o espelho errado e ainda está planejando? Desfaça uma vez e siga.
+- A dois ou três ajustes pequenos de uma configuração que funcionava? Recue por eles em vez de começar de zero.
+- Perdeu a conta dos seus próprios giros, ou a rota em si está errada? Reinicie e recomece de um ponto conhecido — e aceite que, num rush, o relógio também começa de novo.
 
-## Um hábito tranquilo
-
-Antes de apertar reiniciar, pergunte uma vez se um Desfazer já bastaria. Antes de gastar um minuto consertando uma rota velha, pergunte se Reiniciar o deixaria resolvendo de novo mais cedo. As duas são gratuitas; a habilidade está em escolher a mais barata.
+As duas são de graça; não há prêmio por nunca apertá-las. Toda a perícia está em perceber qual das duas o seu momento pede.

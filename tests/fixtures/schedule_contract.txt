@@ -6,7 +6,7 @@
     "2026-12-why-light-stops": {"date": "2026-12-15", "published": false},
     "2026-12-26-reading-the-dotted-line": {"date": "2026-12-26", "published": false},
     "2026-12-27-when-a-flower-blooms": {"date": "2026-12-27", "published": false},
-    "2026-12-28-rocks-and-walls": {"date": "2026-12-28", "published": false},
+    "2026-12-28-reading-the-stones": {"date": "2026-12-28", "published": false},
     "2026-12-29-the-bloom-order-list": {"date": "2026-12-29", "published": false},
     "2026-12-30-two-ways-to-play": {"date": "2026-12-30", "published": false},
     "2026-12-31-undo-and-reset": {"date": "2026-12-31", "published": false},

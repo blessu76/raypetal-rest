@@ -1,28 +1,28 @@
 ---
 title: In Zeilen und Spalten denken
-desc: Das Brett ist ein ordentliches Raster, und das Licht hält sich daran. Wer das Feld in Zeilen und Spalten liest, verwandelt ein Spiegelknäuel in wenige klare Schritte.
+desc: Eine Notiz von hinter dem Brett: Der Garten ist ein Raster, und das Licht folgt ihm. Wer das Feld nach Linien liest, macht aus einem Gewirr von Spiegeln ein paar klare Schritte.
 date: 2027-01-01
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## Das Feld ist ein Raster
 
-Jeder Garten ist als quadratisches Raster aus Zellen angelegt: Spiegel, Steine, Blumen und das Licht stehen an den Kreuzungen von Zeilen und Spalten. Das Licht zieht immer nur eine Zeile oder eine Spalte weit und biegt dann ab. Nichts wandert diagonal. Wenn du die Zeile und die Spalte eines Spiegels benennen kannst, weißt du schon, wie weit sein Strahl reicht.
+Als wir Raypetal anlegten, gingen wir von einer schlichten Tatsache aus: Jeder Garten ist ein Raster aus Zellen, und auf ihm liegt alles — die Sonne, die Spiegel, die Steine, die Blumen. Das Licht wandert immer nur entlang einer Zeile oder einer Spalte und biegt dann ab; nie geht es diagonal. Wenn du die Zeile und die Spalte nennen kannst, in der ein Spiegel liegt, kennst du schon die Linien, die sein Licht erreichen kann.
+
+## Die Sonne schießt nur in eine Richtung
+
+Die Sonne flutet das Brett nicht: Sie schickt einen einzigen Pfeil entlang einer Linie, ihrer eigenen Zeile oder ihrer eigenen Spalte, je nachdem, wohin sie blickt. Diese erste Linie ist fest. Folge ihr von der Sonne bis zum ersten Spiegel; dort beginnt dein Strahl sich zu biegen, und jede Änderung, die du machst, geschieht von dort aus.
 
 ## Lies eine Linie nach der anderen
 
-Bevor du etwas anfasst, fahre das Feld als Linien ab. Folge der Zeile der Sonne bis zum Rand; folge ihrer Spalte bis zum Rand. Wo beide auf einen Spiegel treffen, biegt der Strahl. Statt „die richtige Stelle“ zu suchen, frag, in welcher Zeile und welcher Spalte die Blume steht, und geh entlang dieser zwei Linien zur Sonne zurück.
+Statt nach «der richtigen Stelle» zu suchen, benenne die Linien. Finde die Zeile und die Spalte der Blume, die an der Reihe ist, und arbeite dann entlang dieser zwei Linien zurück zur Sonne, bis sie auf den Spiegel treffen, den du drehen musst. Ein Strahl kann immer nur auf einer Zeile oder einer Spalte liegen. Der ganze Weg ist also eine kurze Liste von Linien, die auszurichten sind, keine Suche über das ganze Brett.
 
-## Auch senkrecht geht es voran
+## Zähle zwischen den Linien
 
-Das Licht steigt und fällt über das Brett, so wie es es durchquert. In den höheren Gärten muss der Strahl oft eine Spalte hinaufsteigen, um eine Blume nahe der Krone zu erreichen, also schau nach oben und unten, nicht nur nach links und rechts. Ein Spiegel in einer fernen Spalte kann genau das sein, worauf eine Blume zwei Zeilen höher wartet.
-
-## Zwischen den Linien zählen
-
-Abstände im Raster lassen sich zählen: Die Blume liegt drei Zellen rechts vom Spiegel, zwei Zellen unter dem Stein. Wenn zwei Lösungen gleich gut aussehen, zähl die Zellen. Die Route mit weniger Biegungen und geraderen Stücken ist meist die, die die nächste Blume mit Reserve erreicht.
+Abstände im Raster lassen sich zählen: Die Blume ist drei Zellen vom Spiegel entfernt, zwei Zellen unter dem Stein. Wenn zwei Anordnungen gleich gut aussehen, zähle die Zellen zwischen dem Licht und seinem Ziel. Der Weg mit geraderen Abschnitten und weniger Kurven ist meist der, der die wartende Blume mit Luft erreicht.
 
 ## Lass das Raster dich beruhigen
 
-Zeilen und Spalten geben dir eine kleine, feste Karte, auch wenn das Brett geschäftig aussieht. Halt kurz inne, benenne Zeile und Spalte der Blume, und der nächste Zug zeigt sich oft von selbst. In einem Raster ist jedes Problem ein kurzer Spaziergang entlang einer Linie — und ein Spaziergang, den du vor dem ersten Schritt bis zum Ende überblicken kannst.
+Zeilen und Spalten geben dir eine kleine, feste Karte, auch wenn das Brett viel beschäftigt aussieht — und das ist der stille Gedanke, auf dem das Spiel aufbaut. Halte kurz inne, benenne die Zeile und die Spalte der Blume, und der nächste Zug taucht meist von selbst auf. Im Raster ist jedes Rätsel ein kurzer Spaziergang entlang einer Linie — ein Spaziergang, den du bis zum Ende überblicken kannst, bevor du ihn gehst.

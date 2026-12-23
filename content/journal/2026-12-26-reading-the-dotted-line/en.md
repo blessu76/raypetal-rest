@@ -1,24 +1,24 @@
 ---
 title: Reading the dotted line before you fire
-desc: The dotted path is a free rehearsal — it shows the whole route and where it ends. Here is how to use it.
+desc: The dotted path is a free rehearsal. One scene shows how to read where it ends — and the one colour that means it is time to fire.
 date: 2026-12-26
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## The dots are the beam's rehearsal
+## A rehearsal you can watch
 
-The moment a mirror turns, a dotted line runs from the current light source across the board. It is not decoration: it is exactly where the beam would go if you fired right now, all the way to its end. Fire only when the dots reach the flower that is next in the bloom order.
+Turn any mirror and a dotted line redraws from the current light source across the board. It is not decoration: it is the whole route the light would take if you fired at that exact moment, drawn all the way to where it stops. Nothing you do while reading it costs a move, so treat the dots as a scene you can watch as many times as you like.
 
-## Where it ends, and why
+## The ending tells you the fix
 
-If the dotted line stops before a flower, look at its ending. A little cross marks the last point it reaches, and the game prints the reason underneath the board. An ending at the board's edge means a mirror is turned the wrong way; an ending against a rock means the path is blocked by something that will not move.
+Two things mark the end of the dots. A small cross sits on the last square they reach, and a short message appears under the board. Read both before you touch a mirror: the cross says where the light stopped, and the message says why. An ending at the board's edge points at a mirror turned the wrong way; an ending against a rock points at a fixed obstacle, not a mistake you can nudge away.
 
-## Turn, watch, turn again
+## Fire when the dots thicken
 
-There is no cost to turning a mirror and looking. Set one mirror, watch the dots redraw, set the next. Because every bloom becomes a new light source, the route you rehearsed for the first flower may not be the route you need for the second — re-read the dots after each bloom instead of trusting the old line.
+When the route is complete the dots change: they thicken into a longer dash in the flower's colour, and the big fire button turns yellow. That colour is the signal to launch — a whole, unbroken route and a flower waiting at its end. If the dots are still thin and grey, the path is not finished, however close they look.
 
-## When the dots turn into a line
+## Sight-read, then fire
 
-The line loses its gaps when the path is complete: the dots become a solid connection to the next flower and the big fire button turns yellow. That colour change is the signal the game gives you — a clear, unbroken path and a target waiting for light. Fire then.
+You do not have to count squares. Turn a mirror, watch the dots redraw, and let the ending and its message tell you what to fix; repeat until the dots thicken and the button turns yellow. Reading the dotted line this way turns every launch into a short, certain step instead of a guess.

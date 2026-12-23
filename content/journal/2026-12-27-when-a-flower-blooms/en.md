@@ -1,24 +1,24 @@
 ---
-title: What happens the moment a flower blooms
-desc: A bloom keeps your mirrors, moves the light source, and opens a window of seconds. Here is the relay in detail.
+title: When a flower blooms, the light moves house
+desc: The one mistake almost every new player makes is planning the second flower with the first flower's route. Here is the moment that teaches you better.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## The light changes hands
+## The mistake
 
-When the beam reaches a flower, the bloom does not reset the board. Your mirrors stay exactly where they are, and the flower you just lit becomes the new light source. The light now leaves from that flower instead of from the sun, so the starting point of every future beam has moved.
+You light the first flower, feel pleased, and set up the second the same way you set up the first — same mirrors, same angles. Then the beam sails past the second flower and dies against a rock. Nothing about your second set-up was lazy; it just solved the wrong picture. The picture changed the instant the first flower bloomed.
 
-## The flower has its own arrow
+## What a bloom actually changes
 
-A bloomed flower carries a small arrow that shows which way its light leaves. That direction is fixed — you cannot spin a flower the way you spin a mirror. To aim the light from a flower, you turn the mirrors further along its path, not the flower itself.
+A bloom keeps your mirrors exactly where they are and does one thing: the flower you lit becomes the new light source. Light now leaves from that flower, in the direction of the small arrow drawn on it, instead of from the sun. That direction is fixed — you turn mirrors to aim a bloom, never the flower.
 
-## Your old plan is now the wrong plan
+## The realisation
 
-Because the source moved, the route you rehearsed for the first flower is usually not the route for the second. The dotted preview redraws from the new source the instant the bloom lands, so re-read it before you fire again. Setting the far mirrors first, then reading the dots toward the next flower, is often faster than fixing the near ones.
+Once the light starts somewhere new, every route you worked out from the old start is out of date. The dotted line is already redrawn from the new source, so the fix is a habit, not extra cleverness: after each bloom, look again at where the light leaves from, and re-read the dotted line before touching another mirror. Treat each bloom as the start of a fresh, small puzzle rather than the continuation of the last one.
 
-## A short window opens
+## Why it stops feeling strange
 
-In Bloom rush, a bloom starts a new countdown — nine seconds to reach the next flower before the chain breaks. In Garden mode there is no clock at all, so you can set one mirror per bloom and study the dotted line as long as you like. Same relay, same arrows; only the breathe-room differs.
+Plan one flower at a time. Light the flower that is next in the bloom order, then forget the route that got you there and read the board as if it were new. Do this twice and the surprise is gone: a bloom is not a reward you collect, it is a new beginning you play from.

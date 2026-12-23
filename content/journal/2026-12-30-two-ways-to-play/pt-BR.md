@@ -1,24 +1,28 @@
 ---
-title: Duas formas de jogar o mesmo jardim
-desc: O modo Jardim e o Bloom rush dividem todos os mapas. Só o relógio muda — veja como usar cada um.
+title: O ritmo de um Bloom rush
+desc: Um rush não é um jardim mais rápido, mas outra forma de se mover. Este é o ritmo em que se acomodar: o que fazer rápido e o que fazer devagar.
 date: 2026-12-30
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Os mapas são idênticos
+## Um relógio, não outro tabuleiro
 
-Todo jardim pode ser jogado no modo Jardim ou no Bloom rush, e os dois usam exatamente o mesmo tabuleiro: as mesmas pedras, as mesmas paredes, as mesmas flores, a mesma ordem de florescimento. Não há nada na versão corrida que você não veja na calma. É esse o ponto: um jardim que você aprende devagar é um jardim que você já sabe correr.
+O Bloom rush roda no mesmo tabuleiro do modo jardim: as mesmas flores, a mesma ordem de florescimento, as mesmas pedras fixas. A única adição é uma contagem regressiva, e ela é generosa: de 40 a 60 segundos no começo e uma nova janela de nove segundos cada vez que uma flor floresce. Nada do que você faz no jardim tranquilo falta aqui; o rush só pede que você use bem esse tempo.
 
-## Modo Jardim: sem relógio nenhum
+## Gaste segundos na rota, não num espelho
 
-O modo Jardim não tem cronômetro. Você pode girar um espelho, desfazer, reler a linha pontilhada e reiniciar quantas vezes quiser, pelo tempo que quiser. É onde você deve conhecer um jardim novo. Defina uma meta pequena em vez de um tempo: acenda a primeira flor, depois as duas primeiras, depois todas, deixando a prévia pontilhada guiar cada passo.
+O relógio é mais cruel quando você para duvidando de um único espelho. O rush premia outro hábito: montar primeiro a rota inteira com a linha pontilhada, disparar, e então ler os pontos novos e montar o próximo trecho. Avançar pelo tabuleiro passo a passo vence polir uma jogada enquanto o cronômetro esvazia.
 
-## Bloom rush: só o relógio
+## Deixe cada floração comprar tempo
 
-O Bloom rush acrescenta uma única coisa: uma contagem de 40 a 60 segundos conforme o jardim, com cada floração abrindo uma janela de nove segundos para a próxima. O tabuleiro, os espelhos e a ordem não mudam; o que é novo é só a pressão. Uma rota que você percorre com calma vira uma rota que você corre, se tiver percorrido antes.
+Cada floração abre uma nova janela de nove segundos, então uma flor que floresce é também um pequeno respiro. Use essa janela para olhar a linha pontilhada recém-traçada em vez de disparar às cegas. Uma corrente de florações que renovam o relógio é o cerne de uma pontuação de rush, não um único plano longo e perfeito feito antes do primeiro disparo.
 
-## Treine com calma, corra rápido
+## Corra o jardim que você já conhece
 
-A forma mais confiável de conseguir um placar melhor no Rush não é decorar um truque escondido, mas aprender cada mapa primeiro no modo Jardim. Coloque os espelhos do mesmo jeito, dispare na mesma ordem e só então tente contra o relógio. O rush premia exatamente os hábitos que o modo calmo deixa você construir.
+Nenhum rush é bom lugar para aprender um mapa. Aprenda cada jardim com calma primeiro e depois corra a versão que você conhece: onde vai o primeiro espelho, onde a luz vira, qual flor abre em segundo. Quando o tabuleiro não surpreende, o relógio deixa de ser inimigo e passa a ser o ritmo com que você joga.
+
+## Calma primeiro, depois uma pontuação melhor
+
+O caminho mais seguro para uma pontuação melhor não é um truque escondido, mas terreno conhecido: os mesmos movimentos que você já faz no modo jardim, feitos sem pausas. Pratique o mapa devagar até deixar de lê-lo; corra-o rápido quando conseguir. O rush apenas mede o quanto você conhece um jardim que já percorreu.

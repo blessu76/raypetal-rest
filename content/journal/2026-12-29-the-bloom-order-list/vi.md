@@ -1,24 +1,24 @@
 ---
-title: Thứ tự nở hoa, và vì sao chỉ một bông hoa đang lắng nghe
-desc: Bảng bên phải quyết định bông hoa nào được thắp sáng. Đọc nó biến một mớ rối thành danh sách kiểm.
+title: Thứ tự nở là một danh sách, không phải mê cung
+desc: Mỗi lúc chỉ một bông hoa nhận được ánh sáng. Danh sách dưới bàn cho biết là bông nào — và đọc nó như một danh sách biến mớ rối thành những bước ngắn.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Mỗi lần một bông hoa
+## Từng bông một
 
-Ở bất kỳ thời điểm nào, đúng một bông hoa trên bàn có thể nhận ánh sáng: bông kế tiếp trong thứ tự nở. Danh sách hiện bên phải bàn cờ, theo thứ tự mà ánh sáng phải chạm tới. Mọi bông hoa khác, với luồng sáng, chỉ là một bức tường cho tới khi đến lượt nó.
+Ở mỗi thời điểm chỉ một bông hoa trên bàn nhận được ánh sáng: bông kế tiếp trong thứ tự nở. Thứ tự ấy hiện thành một danh sách dưới bàn, theo trình tự ánh sáng phải tới chúng. Những bông khác, cho tới lượt của chúng, hành xử với ánh sáng như một vật cản cố định: chạm quá sớm thì ánh sáng dừng ngay đó thay vì làm nó nở.
 
-## Bông hoa bị chạm quá sớm sẽ chặn ánh sáng
+## Chạm bông phía sau thì không có gì xảy ra
 
-Nếu luồng sáng chạm tới một bông hoa ở phía dưới danh sách, không có gì nở cả. Thay vào đó, bông hoa đó chặn ánh sáng lại, y như một tảng đá. Đây là lý do phổ biến nhất khiến một lộ trình đầy hứa hẹn thất bại: luồng sáng hướng tới một bông hoa về sau trong khi bông phía trước vẫn đang chờ. Thắp sáng các bông hoa theo thứ tự trong danh sách và mỗi bông sẽ chờ tới lượt mình.
+Cách phổ biến nhất khiến một lộ trình hứa hẹn thất bại: luồng sáng lao tới một bông gần đầu danh sách trong khi một bông trước đó vẫn đang chờ. Không gì nở cả; ánh sáng chết nơi bông chưa tới lượt. Cách giải chẳng bao giờ là nhắm mạnh hơn, mà là xem lại thứ tự. Thắp sáng các bông theo trình tự danh sách đưa ra và mỗi bông sẽ nhận lượt mình mà không phàn nàn.
 
-## Thứ tự đổi kế hoạch, không đổi bàn cờ
+## Đọc như một danh sách
 
-Bạn không thể xếp lại danh sách, nhưng hầu như chẳng cần. Điều thứ tự thật sự cho bạn biết là ở mỗi bước, ánh sáng phải ở đâu. Đọc hai bông đầu, chỉ giải bông đầu, bắn, rồi để việc nở hoa dời nguồn sáng hộ bạn. Sau đó đọc hai bông kế tiếp, cứ thế. Bàn cờ không bao giờ đổi; chỉ nguồn sáng dịch đi.
+Bạn không cần giữ cả khu vườn trong đầu. Đọc hai bông đầu trong danh sách, giải chỉ bông đầu, rồi bắn. Khi nó nở, gạch đi và đọc hai bông kế. Bàn không đổi và danh sách không đổi; chỉ bước bạn đang ở là đổi. Bảy bông hoa trở thành bảy việc ngắn, tách rời, thay vì một lần phỏng đoán dài.
 
-## Kiểm tra lần cuối trước khi bắn
+## Cái nhìn cuối trước khi bắn
 
-Trước khi bắn, hãy nhìn danh sách và đường chấm cùng lúc. Các chấm phải kết thúc ở bông hoa trên cùng của danh sách, chứ không phải ở bông nào đó đẹp hơn ở dưới. Nếu chúng kết thúc ở một bông về sau, luồng sáng sẽ dừng ở đó một cách vô ích: xoay một tấm gương phía trước cho tới khi các chấm rơi xuống bông hoa đang chờ.
+Trước khi bắn, nhìn danh sách và đường chấm cùng lúc. Các chấm nên kết ở bông trên cùng của danh sách — bông đang tới lượt — chứ không phải một bông đẹp hơn ở phía dưới. Nếu chúng kết ở bông phía sau, ánh sáng sẽ dừng ở đó vô ích, nên xoay một tấm gương sớm hơn cho tới khi các chấm rơi đúng bông đang chờ.

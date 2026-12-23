@@ -1,24 +1,24 @@
 ---
-title: Açma sırası ve neden yalnızca bir çiçek dinliyor
-desc: Sağdaki panel hangi çiçeğin ışık alabileceğini belirler. Onu okumak bir düğümü denetim listesine çevirir.
+title: Açma sırası bir labirent değil, bir listedir
+desc: Aynı anda yalnızca bir çiçek ışık alabilir. Tahtanın altındaki liste hangisi olduğunu söyler — onu bir kontrol listesi gibi okumak, düğümü kısa adımlara çevirir.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Her seferinde bir çiçek
+## Bir seferde tek çiçek
 
-Her an, tahtada tam olarak bir çiçek ışık alabilir: açma sırasındaki bir sonraki. Liste tahtanın sağında, ışığın onlara ulaşması gereken sırayla gösterilir. Başka her çiçek, sırası gelene kadar ışın için yalnızca bir duvardır.
+Her an tahtada ışık alabilecek tek bir çiçek vardır: açma sırasındaki bir sonraki. Bu sıra, tahtanın altında bir liste olarak, ışığın onlara ulaşması gereken dizide gösterilir. Diğer çiçekler, sırası gelene dek, ışık için sabit bir engel gibi davranır: ona çok erken dokunursan ışık onu açtırmak yerine orada durur.
 
-## Çok erken değen çiçek ışığı engeller
+## Sonraki bir çiçeğe dokunursan hiçbir şey olmaz
 
-Işın, listede daha aşağıda olan bir çiçeğe ulaşırsa hiçbir şey açmaz. Bunun yerine o çiçek, tıpkı bir kaya gibi ışığı durdurur. Umut veren bir yolun başarısız olmasının en yaygın nedeni budur: ışın, önceki çiçek hâlâ beklerken sonraki bir çiçeğe yönelmiştir. Çiçekleri listedeki sırayla aç, her biri sırasını bekler.
+Umut veren bir güzergâhın başarısız olmasının en yaygın yolu: Işın listenin üst kısmındaki bir çiçeğe giderken daha önceki bir çiçek hâlâ bekler. Hiçbir şey açmaz; ışık, sırası henüz gelmemiş çiçekte söner. Çözüm asla daha sert nişan almak değil, sırayı yeniden denetlemektir. Çiçekleri listenin verdiği dizide yak, her biri sırasını söylenmeden alır.
 
-## Sıra planı değiştirir, tahtayı değiştirmez
+## Liste gibi oku
 
-Listeyi yeniden sıralayamazsın, ama buna neredeyse hiç gerek kalmaz. Sıra gerçekte sana her adımda ışığın nerede olması gerektiğini söyler. İlk iki çiçeği oku, yalnızca ilkini çöz, ateş et ve açışın ışık kaynağını senin yerine taşımasına izin ver. Sonra sonraki ikisini oku, böyle sürer. Tahta asla değişmez; yalnızca kaynak kayar.
+Bütün bahçeyi aklında tutmana gerek yok. Listedeki ilk iki çiçeği oku, yalnızca ilkini çöz ve ateş et. O açınca üstünü çiz ve sonraki ikisini oku. Tahta değişmez ve liste değişmez; yalnızca bulunduğun adım değişir. Yedi çiçek, uzun bir tahmin yerine kısa, ayrı yedi işe dönüşür.
 
-## Ateş etmeden önceki son kontrol
+## Ateş etmeden önceki son bakış
 
-Ateş etmeden önce listeye ve noktalı çizgiye birlikte bak. Noktalar listenin en üstündeki çiçekte bitmeli, daha aşağıda daha güzel bir çiçekte değil. Daha sonraki bir çiçekte bitiyorsa ışın orada boş yere durur: noktalar bekleyen çiçeğe düşene kadar daha önceki bir aynayı çevir.
+Ateş etmeden önce listeye ve noktalı çizgiye birlikte bak. Noktalar listenin en üstündeki çiçekte — sırası gelende — bitmeli, daha aşağıdaki daha güzel bir çiçekte değil. Daha sonraki bir çiçekte biterse ışık orada boşuna durur, öyleyse noktalar bekleyen çiçeğe düşene dek daha erken bir aynayı çevir.

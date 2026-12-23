@@ -1,30 +1,28 @@
 ---
 title: Deshacer o reiniciar: dos herramientas, dos momentos
-desc: Ambas retiran un error, pero cumplen funciones distintas. Saber cuál usar ahorra mucho tiempo.
+desc: Una te devuelve un solo giro de espejo; la otra lleva todo el jardín al inicio. Saber cuál encaja en cada momento te hace perder mucho menos tiempo.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Deshacer retrocede un paso
+## Deshacer retrocede un espejo
 
-Deshacer retira tu jugada más reciente: una rotación de espejo, un disparo. Gira otro espejo y Deshacer recorre el historial hacia atrás de una jugada en una. Ni Deshacer ni las jugadas que revierte cuestan puntos o tiempo por sí mismos, así que deshaz con libertad mientras sigues decidiendo.
+Deshacer cancela tu último giro de espejo, uno a la vez, hasta la última floración que hiciste. Gira otro espejo y recorre el historial un paso más atrás. Lo que no puede hacer es cancelar un disparo: disparar es definitivo, y un disparo fallido sigue disparado. Así que Deshacer es para los giros que aún estás decidiendo, no para una bala ya en el aire.
 
-## Reiniciar vuelve hasta el principio
+## Una floración borra la pizarra
 
-Reiniciar es la herramienta mayor: devuelve el jardín a su disposición inicial y borra todo el historial de deshacer de una vez. Úsala cuando el tablero se haya vuelto un enredo de medias vueltas y ya no veas la disposición original. Un tablero limpio suele leerse más rápido que un lío que llevas un minuto empujando.
+Cuando una flor florece, el historial de Deshacer se borra con ella. La floración es un nuevo punto de partida, y los movimientos que llevaron hasta ella desaparecen para siempre: no queda nada a lo que retroceder. Por eso, tras cada floración, lo más limpio es tratar el tablero como recién entregado en vez de seguir alargando la mano hacia Deshacer.
 
-## Cuándo gana cada una
+## Reiniciar lleva el jardín a casa
 
-- ¿Acabas de girar el espejo equivocado? Deshaz una vez y sigue.
-- ¿Estás a dos o tres arreglos pequeños de una configuración que funciona? Deshaz hasta ahí en vez de empezar de cero.
-- ¿Perdiste la cuenta de cuántas vueltas llevas? Reinicia y reconstruye desde un inicio conocido.
+Reiniciar es la herramienta mayor: devuelve el jardín a su disposición inicial y borra el historial de Deshacer de una vez. Cualquier flor que tuvieras encendida vuelve a esperar, así que reiniciar en mitad de un rush hace que ese rush empiece de nuevo desde el principio. Úsalo cuando el tablero se haya vuelto un matorral de medias vueltas y cueste ver la disposición original; un tablero limpio suele leerse más rápido que un desastre que llevas rato empujando.
 
-## La línea entre ellas
+## Elegir entre las dos
 
-Deshacer es para la última jugada; Reiniciar es para toda la partida. En el modo Jardín puedes apoyarte en cualquiera sin coste. En Bloom rush lo único que corre es el reloj, así que la misma regla se aplica, pero más rápido: deshaz un giro equivocado cuando salga barato, reinicia todo el tablero cuando la ruta entera estuviera mal.
+- ¿Giraste el espejo equivocado y sigues planeando? Deshaz una vez y continúa.
+- ¿A dos o tres arreglos pequeños de una configuración que funcionaba? Retrocede por ellos en vez de empezar de cero.
+- ¿Perdiste la cuenta de tus propios giros, o la ruta en sí está mal? Reinicia y reconstruye desde un inicio conocido; acepta que en un rush el reloj también vuelve a empezar.
 
-## Un hábito tranquilo
-
-Antes de reiniciar, pregúntate si bastaría con un Deshacer. Antes de gastar un minuto reparando una ruta vieja, pregúntate si Reiniciar te tendría resolviendo de nuevo antes. Ambas son gratis; la destreza está en elegir la más barata.
+Las dos son gratis de usar; no hay premio por no pulsarlas nunca. Toda la habilidad está en notar cuál de las dos pide tu momento.

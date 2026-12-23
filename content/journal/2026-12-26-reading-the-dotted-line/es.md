@@ -1,24 +1,24 @@
 ---
 title: Leer la línea de puntos antes de disparar
-desc: El camino de puntos es un ensayo gratis: muestra toda la ruta y dónde termina. Así se aprovecha.
+desc: El camino de puntos es un ensayo gratis. Una escena muestra cómo leer dónde termina y el único color que indica que toca disparar.
 date: 2026-12-26
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Los puntos son el ensayo del haz
+## Un ensayo que puedes mirar
 
-En cuanto giras un espejo, una línea de puntos recorre el tablero desde la fuente de luz actual. No es decoración: es exactamente por donde iría el haz si dispararas ahora mismo, hasta su final. Dispara solo cuando los puntos lleguen a la flor que toca según el orden de floración.
+Gira cualquier espejo y una línea de puntos se redibuja desde la fuente de luz actual por todo el tablero. No es decoración: es toda la ruta que seguiría la luz si dispararas en ese preciso instante, dibujada hasta donde se detiene. Leerla no cuesta ningún movimiento, así que trátala como una escena que puedes mirar cuantas veces quieras.
 
-## Dónde termina y por qué
+## El final te dice qué arreglar
 
-Si la línea de puntos se detiene antes de una flor, mira su final. Una pequeña cruz marca el último punto al que llega, y el juego escribe el motivo debajo del tablero. Un final en el borde del tablero significa que hay un espejo mal girado; un final contra una roca significa que algo que no se mueve bloquea el camino.
+Dos cosas marcan el final de los puntos. Una pequeña cruz se posa en la última casilla que alcanzan y aparece un mensaje corto debajo del tablero. Lee ambos antes de tocar un espejo: la cruz dice dónde se detuvo la luz y el mensaje dice por qué. Un final en el borde del tablero apunta a un espejo mal girado; un final contra una roca apunta a un obstáculo fijo, no a un error que puedas apartar.
 
-## Gira, observa, vuelve a girar
+## Dispara cuando los puntos engrosen
 
-Girar un espejo y mirar no cuesta nada. Coloca uno, observa cómo se redibujan los puntos y coloca el siguiente. Como cada floración se convierte en una nueva fuente de luz, la ruta que ensayaste para la primera flor puede no ser la que necesitas para la segunda: relee los puntos tras cada floración en vez de fiarte de la línea anterior.
+Cuando la ruta está completa, los puntos cambian: se vuelven un trazo más grueso del color de la flor, y el gran botón de disparo se pone amarillo. Ese color es la señal para lanzar: una ruta entera y sin cortes, y una flor esperando al final. Si los puntos siguen finos y grises, la ruta no está terminada, por cerca que parezca.
 
-## Cuando los puntos se vuelven una línea
+## Lee a vista y dispara
 
-La línea pierde sus huecos cuando el camino está completo: los puntos se vuelven una conexión continua hasta la siguiente flor y el gran botón de disparo se pone amarillo. Ese cambio de color es la señal que te da el juego: un camino despejado y sin cortes, y un objetivo esperando luz. Dispara entonces.
+No tienes que contar casillas. Gira un espejo, mira cómo se redibujan los puntos y deja que el final y su mensaje te digan qué arreglar; repite hasta que los puntos engrosen y el botón se ponga amarillo. Leer así la línea de puntos convierte cada disparo en un paso corto y seguro en vez de una conjetura.

@@ -1,24 +1,28 @@
 ---
-title: Deux façons de jouer le même jardin
-desc: Le mode Jardin et le Bloom rush partagent toutes les cartes. Seule l’horloge change : voici comment utiliser chacun.
+title: Le rythme d’un Bloom rush
+desc: Un rush n’est pas un jardin plus rapide, c’est une autre façon de bouger. Voici le rythme à adopter : ce qu’on fait vite, ce qu’on fait lentement.
 date: 2026-12-30
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Les cartes sont identiques
+## Une horloge, pas un autre plateau
 
-Chaque jardin se joue en mode Jardin ou en Bloom rush, et les deux utilisent exactement le même plateau : mêmes rochers, mêmes murs, mêmes fleurs, même ordre de floraison. Rien dans la version course ne manque à la version tranquille. C’est tout l’intérêt : un jardin appris lentement est un jardin que vous savez déjà courir.
+Le Bloom rush tourne sur le même plateau que le mode jardin : mêmes fleurs, même ordre de floraison, mêmes rochers fixes. Le seul ajout est un compte à rebours, et il est généreux : de 40 à 60 secondes au départ, et une nouvelle fenêtre de neuf secondes à chaque fleur qui s’ouvre. Rien de ce que tu fais dans le jardin tranquille ne manque ici ; le rush te demande seulement de bien employer ce temps.
 
-## Mode Jardin : aucune horloge
+## Dépense les secondes sur le trajet, pas sur un miroir
 
-Le mode Jardin n’a pas de minuteur. Vous pouvez tourner un miroir, l’annuler, relire la ligne pointillée et réinitialiser autant de fois que vous voulez, aussi longtemps que vous voulez. C’est là qu’il faut découvrir un nouveau jardin. Fixez-vous un petit objectif plutôt qu’un temps : allumez la première fleur, puis les deux premières, puis toutes, en laissant l’aperçu pointillé guider chaque pas.
+L’horloge est la plus dure quand tu t’arrêtes à douter d’un seul miroir. Le rush récompense une autre habitude : poser d’abord tout le trajet avec la ligne pointillée, tirer, puis relire les nouveaux points et poser le tronçon suivant. Avancer sur le plateau pas à pas vaut mieux que peaufiner un coup pendant que le chrono se vide.
 
-## Bloom rush : seulement l’horloge
+## Laisse chaque floraison t’acheter du temps
 
-Le Bloom rush ajoute une seule chose : un compte à rebours de 40 à 60 secondes selon le jardin, chaque floraison ouvrant une fenêtre de neuf secondes pour la suivante. Le plateau, les miroirs et l’ordre ne changent pas ; seule la pression est nouvelle. Un trajet que vous parcourez avec calme devient un trajet que vous courez, si vous l’avez parcouru d’abord.
+Chaque floraison ouvre une nouvelle fenêtre de neuf secondes, donc une fleur qui s’ouvre est aussi un petit répit. Sers-toi de cette fenêtre pour regarder la ligne pointillée fraîchement tracée plutôt que de tirer à l’aveugle. Une chaîne de floraisons qui renouvellent l’horloge est le cœur d’un score de rush, non un seul long plan parfait conçu avant le premier tir.
 
-## Répétez au calme, courez vite
+## Cours le jardin que tu connais déjà
 
-Le moyen le plus fiable d’obtenir un meilleur score en Rush n’est pas de mémoriser une astuce cachée, mais d’apprendre chaque carte d’abord en mode Jardin. Placez vos miroirs de la même façon, tirez dans le même ordre, et seulement alors tentez-le contre l’horloge. Le rush récompense exactement les habitudes que le mode tranquille vous laisse acquérir.
+Aucun rush n’est un bon endroit pour apprendre une carte. Apprends chaque jardin tranquillement d’abord, puis cours la version que tu connais : où va le premier miroir, où la lumière tourne, quelle fleur s’ouvre en second. Quand le plateau ne surprend plus, l’horloge cesse d’être une ennemie et devient le rythme sur lequel tu joues.
+
+## Tranquille d’abord, puis un meilleur score
+
+Le chemin le plus sûr vers un meilleur score n’est pas un truc caché mais un terrain connu : les mêmes gestes que tu fais déjà en mode jardin, faits sans pause. Entraîne la carte lentement jusqu’à ne plus la lire ; cours-la vite une fois que tu peux. Le rush mesure simplement à quel point tu connais un jardin que tu as déjà parcouru.

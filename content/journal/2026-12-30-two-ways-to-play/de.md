@@ -1,24 +1,28 @@
 ---
-title: Zwei Arten, denselben Garten zu spielen
-desc: Garten-Modus und Bloom rush teilen jede Karte. Nur die Uhr ändert sich — so nutzt du beide.
+title: Der Rhythmus eines Bloom rush
+desc: Ein Rush ist kein schnellerer Garten, sondern eine andere Art, sich zu bewegen. Hier ist der Rhythmus, in den du dich einfindest: was schnell geht, was langsam.
 date: 2026-12-30
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Die Karten sind identisch
+## Eine Uhr, kein anderes Feld
 
-Jeder Garten lässt sich im Garten-Modus oder im Bloom rush spielen, und beide nutzen exakt dasselbe Feld: dieselben Steine, dieselben Wände, dieselben Blumen, dieselbe Blühreihenfolge. In der Rush-Version gibt es nichts, was du in der ruhigen nicht siehst. Genau darum geht es: Ein Garten, den du langsam lernst, ist ein Garten, den du schon zu laufen weißt.
+Der Bloom rush läuft auf demselben Feld wie der Gartenmodus: dieselben Blumen, dieselbe Blühreihenfolge, dieselben festen Steine. Hinzu kommt nur ein Countdown, und der ist großzügig: 40 bis 60 Sekunden zum Start und ein frisches Neun-Sekunden-Fenster bei jeder blühenden Blume. Nichts, was du im ruhigen Garten kannst, fehlt hier; der Rush bittet dich nur, diese Zeit gut zu nutzen.
 
-## Garten-Modus: gar keine Uhr
+## Verbringe Sekunden auf dem Weg, nicht an einem Spiegel
 
-Der Garten-Modus hat keinen Timer. Du kannst einen Spiegel drehen, rückgängig machen, die gepunktete Linie neu lesen und beliebig oft zurücksetzen, so lange du magst. Hier solltest du einen neuen Garten kennenlernen. Setz dir statt einer Zeit ein kleines Ziel: zünde die erste Blume, dann die ersten zwei, dann alle — und lass die gepunktete Vorschau jeden Schritt führen.
+Am härtesten ist die Uhr, wenn du stehst und an einem einzigen Spiegel zweifelst. Der Rush belohnt eine andere Gewohnheit: den ganzen Weg zuerst mit der gepunkteten Linie legen, schießen, dann die neuen Punkte lesen und den nächsten Abschnitt legen. Schritt für Schritt durch das Feld zu gehen schlägt das Feilen an einem Zug, während der Timer leerläuft.
 
-## Bloom rush: nur die Uhr
+## Lass jede Blüte dir Zeit kaufen
 
-Der Bloom rush fügt genau eines hinzu: einen Countdown von 40 bis 60 Sekunden je nach Garten, wobei jede Blüte ein neunsekündiges Fenster für die nächste öffnet. Feld, Spiegel und Reihenfolge bleiben gleich; neu ist nur der Druck. Ein Weg, den du ruhig gehst, wird ein Weg, den du läufst — wenn du ihn zuerst gegangen bist.
+Jede Blüte öffnet ein neues Neun-Sekunden-Fenster, also ist eine blühende Blume auch eine kleine Pause. Nutze dieses Fenster, um die frisch gezeichnete gepunktete Linie anzusehen, statt blind zu schießen. Eine Kette von Blüten, die die Uhr erneuern, ist der Kern einer Rush-Punktzahl — nicht ein einziger langer perfekter Plan vor dem ersten Schuss.
 
-## Ruhig üben, schnell laufen
+## Lauf den Garten, den du schon kennst
 
-Der verlässlichste Weg zu einer besseren Rush-Punktzahl ist nicht, einen versteckten Trick auswendig zu lernen, sondern jede Karte zuerst im Garten-Modus zu lernen. Setze deine Spiegel gleich, schieße in derselben Reihenfolge und versuche es erst dann gegen die Uhr. Der Rush belohnt genau die Gewohnheiten, die der ruhige Modus dich aufbauen lässt.
+Kein Rush ist ein guter Ort, eine Karte zu lernen. Lerne jeden Garten erst ruhig, dann lauf die Version, die du kennst: wohin der erste Spiegel geht, wo das Licht dreht, welche Blume als Zweite aufgeht. Wenn das Feld nicht mehr überrascht, hört die Uhr auf, ein Feind zu sein, und wird zum Rhythmus, zu dem du spielst.
+
+## Erst ruhig, dann eine bessere Punktzahl
+
+Der sicherste Weg zu einer besseren Punktzahl ist kein verborgener Trick, sondern vertrauter Boden: dieselben Züge, die du im Gartenmodus schon machst, nur ohne Pausen. Übe die Karte langsam, bis du sie nicht mehr lesen musst; lauf sie schnell, sobald du kannst. Der Rush misst nur, wie gut du einen Garten kennst, den du schon gegangen bist.

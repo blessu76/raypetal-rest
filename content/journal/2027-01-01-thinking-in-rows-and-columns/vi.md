@@ -1,28 +1,28 @@
 ---
 title: Nghĩ theo hàng và cột
-desc: Bàn chơi là một lưới ngay ngắn, và ánh sáng tuân theo nó. Đọc sân theo hàng và cột biến mớ gương rối thành vài bước ngắn, rõ ràng.
+desc: Một ghi chú từ phía sau bàn cờ: khu vườn là một lưới ô, và ánh sáng tuân theo nó. Đọc sân theo từng đường biến mớ gương rối thành vài bước rõ ràng.
 date: 2027-01-01
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Sân là một lưới
+## Sân là một lưới ô
 
-Mỗi khu vườn được bày thành một lưới ô vuông: gương, đá, hoa và ánh sáng đều đứng ở giao điểm của hàng và cột. Ánh sáng đi theo một hàng hoặc một cột mỗi lần, rồi rẽ. Không có gì đi chéo. Nếu bạn gọi được tên hàng và cột của một tấm gương, bạn đã biết tia của nó có thể với tới đâu.
+Khi bày ra Raypetal, chúng tôi bắt đầu từ một sự thật đơn giản: mỗi khu vườn là một lưới ô vuông, và mọi thứ đều đứng trên đó — mặt trời, gương, đá, hoa. Ánh sáng đi theo một hàng hoặc một cột mỗi lần, rồi rẽ; không có gì từng đi chéo. Nếu bạn gọi được tên hàng và cột nơi một tấm gương đứng, bạn đã biết những đường mà ánh sáng của nó có thể chạm tới.
 
-## Đọc từng dòng một
+## Mặt trời chỉ bắn về một hướng
 
-Trước khi chạm vào bất cứ thứ gì, hãy lần theo sân như những đường thẳng. Đi theo hàng của mặt trời tới mép; đi theo cột của nó tới mép. Nơi cả hai gặp một tấm gương, tia sáng bẻ hướng. Thay vì lùng "đúng chỗ", hãy hỏi bông hoa nằm ở hàng nào, cột nào, rồi đi ngược theo hai đường đó về phía mặt trời.
+Mặt trời không tràn kín bàn cờ: nó gửi một mũi tên duy nhất dọc theo một đường, chính hàng nó hoặc chính cột nó, tùy theo hướng nó hướng tới. Đường đầu tiên ấy là cố định. Hãy đi theo nó từ mặt trời cho đến tấm gương đầu tiên; đó là nơi chùm sáng của bạn bắt đầu bẻ cong, và mọi thay đổi bạn làm đều diễn ra từ đó.
 
-## Đi dọc cũng là đi
+## Đọc từng đường một
 
-Ánh sáng lên và xuống trên bàn chơi cũng như khi nó băng ngang. Ở những khu vườn cao hơn, tia sáng thường phải leo lên theo một cột để tới bông hoa gần đỉnh, nên hãy nhìn lên và nhìn xuống, không chỉ nhìn trái phải. Một tấm gương ở cột xa có thể đúng là thứ mà bông hoa hai hàng phía trên đang chờ.
+Thay vì đi tìm «đúng chỗ», hãy gọi tên các đường. Tìm hàng và cột của bông hoa đang đến lượt, rồi lần ngược theo hai đường đó về phía mặt trời cho đến khi gặp tấm gương cần xoay. Một chùm sáng chỉ có thể nằm trên một hàng hoặc một cột, nên toàn bộ lộ trình là một danh sách ngắn những đường cần xếp thẳng, chứ không phải một cuộc dò khắp bàn cờ.
 
 ## Đếm giữa các đường
 
-Khoảng cách trên một lưới đếm được: bông hoa ở ba ô bên phải tấm gương, hai ô dưới hòn đá. Khi hai cách giải trông ngang nhau, hãy đếm ô. Con đường ít rẽ và có đoạn thẳng dài hơn thường là con đường tới bông hoa kế tiếp còn dư khoảng trống.
+Khoảng cách trên lưới đếm được: bông hoa cách gương ba ô, cách hòn đá hai ô xuống dưới. Khi hai cách bày trông hay ngang nhau, hãy đếm số ô giữa ánh sáng và mục tiêu. Lộ trình có những đoạn thẳng hơn và ít khúc cua hơn thường là lộ trình tới được bông hoa đang chờ với dư dả.
 
 ## Để lưới làm bạn lắng lại
 
-Hàng và cột cho bạn một tấm bản đồ nhỏ, cố định, dù bàn chơi trông bận rộn. Dừng lại một chút, gọi tên hàng và cột của bông hoa, và bước đi kế tiếp thường tự hiện ra. Trên một lưới, mọi bài toán là một cuộc dạo ngắn dọc theo một đường — và một cuộc dạo bạn có thể nhìn tới tận cuối trước khi bước đi.
+Hàng và cột cho bạn một tấm bản đồ nhỏ, cố định, ngay cả khi bàn cờ trông bận rộn, và đó là ý niệm lặng lẽ mà trò chơi dựng trên đó. Dừng một chút, gọi tên hàng và cột của bông hoa, và nước đi kế tiếp thường tự hiện ra. Trên một lưới, mỗi câu đố là một bước đi ngắn dọc theo một đường — một bước đi bạn nhìn thấy tận cuối trước khi bước.

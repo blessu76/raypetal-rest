@@ -1,24 +1,24 @@
 ---
-title: The bloom order, and why only one flower is listening
-desc: The panel on the right decides which flower can be lit. Reading it turns a tangle into a checklist.
+title: The bloom order is a checklist, not a maze
+desc: Exactly one flower can take light at a time. The list under the board says which — and reading it as a checklist turns a tangle into short steps.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## One flower at a time
 
-At any moment, exactly one flower on the board can accept light: the next one in the bloom order. The list is shown on the right of the board, in the order the light has to reach them. Every other flower is simply a wall to the beam until its turn comes.
+At any moment exactly one flower on the board can accept light: the next one in the bloom order. That order is shown as a list beneath the board, running in the sequence the light has to reach them. Every other flower, until its turn comes, behaves for the light like a fixed block — touch it too early and the light simply stops there instead of blooming it.
 
-## A flower hit too early blocks the light
+## Hit a later flower and nothing happens
 
-If the beam reaches a flower that is further down the list, nothing blooms. Instead the flower stops the light, exactly like a rock would. This is the most common reason a promising route fails: the beam was heading for a later flower while the earlier one still waited. Light the flowers in the listed order and each one will take its turn.
+The most common way a promising route fails: the beam is heading for a flower near the top of the list while an earlier one still waits. Nothing blooms; the light dies on the flower that was not due yet. The fix is never to aim harder — it is to re-check the order. Light the flowers in the sequence the list gives and each one takes its turn without complaint.
 
-## Bloom order changes the plan, not the board
+## Read it like a checklist
 
-You cannot reorder the list, but you rarely need to. What the order really tells you is where the light has to be at each step. Read the first two flowers, solve only for the first, fire, and let the bloom move the light source for you. Then read the next two, and so on. The board never changes; only the source moves.
+You do not have to hold the whole garden in your head. Read the first two flowers on the list, solve only for the first, and fire. When it blooms, tick it off and read the next two. The board does not change and the list does not change; only the step you are on does. Seven flowers become seven short, separate tasks instead of one long guess.
 
-## A last check before firing
+## The last look before you fire
 
-Before a launch, glance at the list and at the dotted line together. The dots should end on the flower at the top of the list, not on a prettier one further down. If they end on a later flower, the beam will stop there in vain — turn an earlier mirror until the dots land on the waiting flower instead.
+Before a launch, glance at the list and the dotted line together. The dots should end on the flower at the top of the list — the one whose turn it is — not on a prettier one further down. If they end on a later flower, the light will stop there in vain, so turn an earlier mirror until the dots land on the flower that is waiting.

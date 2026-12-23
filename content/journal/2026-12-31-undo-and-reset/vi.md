@@ -1,30 +1,28 @@
 ---
 title: Hoàn tác hay đặt lại: hai công cụ, hai thời điểm
-desc: Cả hai đều xóa một lỗi, nhưng dùng cho việc khác nhau. Biết chọn cái nào giúp tiết kiệm rất nhiều thời gian.
+desc: Một cái lùi lại đúng một lần xoay gương; cái kia đưa cả khu vườn về đầu. Biết cái nào hợp với thời điểm giúp bạn mất ít thời gian hơn nhiều.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Hoàn tác lùi lại một bước
+## Hoàn tác lùi một tấm gương
 
-Hoàn tác rút lại nước đi gần nhất của bạn: một lần xoay gương, một phát bắn. Xoay một gương khác thì Hoàn tác lần ngược lịch sử từng nước một. Cả Hoàn tác lẫn những nước nó rút lại đều không tốn điểm hay thời gian, nên cứ thoải mái hoàn tác khi bạn còn đang phân vân.
+Hoàn tác hủy lần xoay gương gần nhất, mỗi lần một bước, lùi về tận lần nở hoa cuối cùng bạn đã làm. Xoay tấm gương khác thì nó lùi lịch sử thêm một bước. Điều nó không thể làm là hủy một phát bắn: bắn là chung cuộc, và phát bắn trượt vẫn cứ đã bắn. Nên Hoàn tác dành cho những lần xoay bạn còn đang cân nhắc, không dành cho phát đã bay đi.
 
-## Đặt lại lùi về tận đầu
+## Một lần nở xóa sạch lịch sử
 
-Đặt lại là công cụ lớn hơn: nó trả khu vườn về thế sắp ban đầu và xóa sạch toàn bộ lịch sử hoàn tác trong một lần. Dùng khi bàn chơi đã rối thành mớ nửa vòng xoay và bạn không còn nhìn ra thế sắp gốc. Một bàn chơi sạch thường dễ đọc hơn mớ hỗn độn mà bạn đã xoay suốt một phút.
+Khi một bông hoa nở, lịch sử Hoàn tác cũng bị xóa theo. Lần nở là điểm khởi đầu mới, và những nước đưa bạn tới đó biến mất hẳn — không còn gì để lùi về. Vì thế, sau mỗi lần nở, sạch sẽ nhất là xem bàn như vừa được trao cho bạn, thay vì cứ với tay tìm Hoàn tác.
 
-## Khi nào cái nào thắng
+## Đặt lại đưa khu vườn về nhà
 
-- Vừa xoay nhầm gương? Hoàn tác một lần rồi đi tiếp.
-- Chỉ còn hai ba chỉnh sửa nhỏ nữa là tới một thế sắp chạy được? Lùi về đó thay vì bắt đầu lại từ đầu.
-- Quên mất mình đã xoay bao nhiêu vòng? Đặt lại rồi dựng lại từ một điểm khởi đầu đã biết.
+Đặt lại là công cụ lớn hơn: nó trả khu vườn về cách sắp xếp ban đầu và xóa lịch sử Hoàn tác trong một lần. Bất kỳ bông nào bạn đã thắp sáng đều trở lại trạng thái chờ, nên đặt lại giữa chừng một rush khiến rush đó bắt đầu lại từ đầu. Dùng khi bàn đã thành bụi rậm của những nửa vòng xoay và cách xếp ban đầu khó nhìn; một bàn sạch thường đọc nhanh hơn mớ hỗn độn bạn đã chọc ngoáy.
 
-## Ranh giới giữa hai cái
+## Chọn giữa hai cái
 
-Hoàn tác dành cho nước đi cuối; Đặt lại dành cho cả ván. Ở chế độ Garden bạn có thể dựa vào cả hai mà không tốn gì. Ở Bloom rush chỉ có một chiếc đồng hồ chạy là thời gian, nên quy tắc cũ vẫn đúng, chỉ nhanh hơn: hoàn tác một vòng xoay nhầm khi còn rẻ, đặt lại cả bàn khi chính cả con đường đã sai.
+- Xoay nhầm tấm gương và còn đang lên kế hoạch? Hoàn tác một lần rồi đi tiếp.
+- Còn hai ba chỉnh sửa nhỏ tính từ một thế cờ chạy được? Lùi về đó thay vì bắt đầu lại từ số không.
+- Mất đếm số lần tự mình xoay, hoặc chính lộ trình sai? Đặt lại và dựng từ một điểm đã biết — và chấp nhận rằng trong rush, đồng hồ cũng bắt đầu lại.
 
-## Một thói quen thư thái
-
-Trước khi bấm đặt lại, tự hỏi một lần liệu một lần Hoàn tác có đủ không. Trước khi mất một phút sửa con đường cũ, tự hỏi liệu Đặt lại có giúp bạn sớm giải lại được không. Cả hai đều miễn phí; cái khéo là chọn cái rẻ hơn.
+Cả hai đều miễn phí; chẳng có phần thưởng nào cho việc không bao giờ bấm chúng. Toàn bộ kỹ năng nằm ở việc nhận ra thời điểm của bạn gọi cái nào.

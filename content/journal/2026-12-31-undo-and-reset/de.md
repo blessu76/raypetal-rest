@@ -1,30 +1,28 @@
 ---
-title: Rückgängig oder zurücksetzen: zwei Werkzeuge, zwei Momente
-desc: Beide nehmen einen Fehler zurück, tun aber Unterschiedliches. Zu wissen, welches du greifst, spart viel Zeit.
+title: Rückgängig oder Neustart: zwei Werkzeuge, zwei Momente
+desc: Das eine nimmt eine einzelne Spiegel-Drehung zurück; das andere holt den ganzen Garten an den Anfang. Zu wissen, welches passt, spart dir viel Zeit.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Rückgängig geht einen Schritt zurück
+## Rückgängig nimmt einen Spiegel zurück
 
-Rückgängig nimmt deinen letzten Zug zurück: eine Spiegel Drehung, einen Schuss. Drehst du einen weiteren Spiegel, wandert Rückgängig Zug für Zug durch die Historie. Weder Rückgängig noch die Züge, die es entfernt, kosten von sich aus Punkte oder Zeit — mach also ruhig Gebrauch davon, solange du noch schwankst.
+Rückgängig nimmt deine letzte Spiegel-Drehung zurück, eine nach der anderen, bis zur letzten Blüte, die du gemacht hast. Drehst du einen weiteren Spiegel, geht der Verlauf einen Schritt weiter zurück. Was es nicht kann, ist ein Schuss zurücknehmen: Schießen ist endgültig, und ein verfehlter Schuss bleibt geschossen. Rückgängig ist also für die Drehungen, über die du noch entscheidest, nicht für einen schon abgefeuerten Schuss.
 
-## Zurücksetzen geht bis zum Anfang
+## Eine Blüte löscht die Tafel
 
-Zurücksetzen ist das größere Werkzeug: Es bringt den Garten in seine Ausgangsstellung zurück und löscht die ganze Rückgängig-Historie auf einmal. Nutze es, wenn sich das Brett zu einem Knäuel aus halben Drehungen verknotet hat und du die ursprüngliche Anordnung nicht mehr erkennst. Ein sauberes Brett liest sich meist schneller als ein Durcheinander, das du eine Minute lang geschoben hast.
+Wenn eine Blume blüht, wird der Verlauf von Rückgängig mit ihr gelöscht. Die Blüte ist ein neuer Ausgangspunkt, und die Züge, die dorthin führten, sind endgültig weg — nichts bleibt, wohin du zurückgehen könntest. Deshalb ist es nach jeder Blüte am saubersten, das Feld wie frisch übergeben zu behandeln, statt immer wieder nach Rückgängig zu greifen.
 
-## Wann welches gewinnt
+## Neustart holt den Garten heim
 
-- Gerade den falschen Spiegel gedreht? Einmal rückgängig und weiter.
-- Es fehlen nur zwei, drei kleine Korrekturen an einer funktionierenden Anordnung? Geh bis dorthin zurück, statt neu zu beginnen.
-- Die Zahl der Drehungen verloren? Setz zurück und bau von einem bekannten Start neu auf.
+Neustart ist das größere Werkzeug: Es setzt den Garten in seine Ausgangsanordnung zurück und löscht den Verlauf von Rückgängig in einem Zug. Jede Blume, die du entzündet hast, wartet wieder, also beginnt ein Neustart mitten in einem Rush diesen Rush von vorn. Nutze es, wenn das Feld zu einem Dickicht aus halben Drehungen geworden ist und die ursprüngliche Anordnung schwer zu sehen ist; ein sauberes Feld liest sich oft schneller als ein Durcheinander, an dem du herumgeschoben hast.
 
-## Die Grenze zwischen beiden
+## Zwischen beiden wählen
 
-Rückgängig ist für den letzten Zug; Zurücksetzen ist für die ganze Partie. Im Gartenmodus kannst du auf beide ohne Kosten bauen. Im Bloom rush läuft nur die eine Uhr, die Uhrzeit, also gilt dieselbe Regel, nur schneller: nimm einen misslungenen Dreh zurück, solange er billig ist, setz das ganze Brett zurück, wenn die Route insgesamt falsch war.
+- Falschen Spiegel gedreht und noch am Planen? Einmal Rückgängig und weiter.
+- Zwei, drei kleine Korrekturen an einem funktionierenden Aufbau? Geh dorthin zurück, statt neu anzufangen.
+- Die eigenen Drehungen aus den Augen verloren oder der Weg selbst ist falsch? Neustart und von einem bekannten Start neu aufbauen — und akzeptiere, dass im Rush auch die Uhr neu beginnt.
 
-## Eine ruhige Gewohnheit
-
-Frag dich vor dem Zurücksetzen einmal, ob ein Rückgängig reichen würde. Frag dich, bevor du eine Minute in die Reparatur einer alten Route steckst, ob Zurücksetzen dich früher wieder lösen ließe. Beide sind gratis; die Kunst ist, das billigere zu wählen.
+Beide sind gratis; es gibt keinen Preis dafür, sie nie zu drücken. Die ganze Kunst ist zu bemerken, welches dein Moment verlangt.

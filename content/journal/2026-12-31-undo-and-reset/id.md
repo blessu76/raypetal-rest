@@ -1,30 +1,28 @@
 ---
-title: Urungkan atau atur ulang: dua alat, dua momen
-desc: Keduanya membatalkan kesalahan, tetapi untuk hal yang berbeda. Tahu mana yang dipakai menghemat banyak waktu.
+title: Batalkan atau mulai ulang: dua alat, dua momen
+desc: Yang satu menarik kembali satu putaran cermin; yang lain membawa seluruh taman ke awal. Tahu mana yang cocok untuk momennya membuatmu jauh lebih sedikit kehilangan waktu.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Urungkan mundur satu langkah
+## Batalkan menarik kembali satu cermin
 
-Urungkan menarik kembali langkah terakhirmu: satu putaran cermin, satu tembakan. Putar cermin lain dan Urungkan menelusuri riwayat mundur satu langkah demi satu. Baik Urungkan maupun langkah yang ditariknya tidak memakan poin atau waktu dengan sendirinya, jadi pakailah dengan leluasa selama kamu masih ragu.
+Batalkan membatalkan putaran cermin terakhirmu, satu per satu, mundur sampai mekarnya bunga terakhir yang kamu buat. Putar cermin lain dan riwayatnya mundur satu langkah lagi. Yang tidak bisa dilakukannya adalah membatalkan tembakan: menembak itu final, dan tembakan yang meleset tetap tercatat ditembakkan. Jadi Batalkan untuk putaran yang masih kamu timbang, bukan untuk tembakan yang sudah melayang.
 
-## Atur ulang kembali sampai awal
+## Mekarnya bunga menghapus riwayat
 
-Atur ulang adalah alat yang lebih besar: ia mengembalikan taman ke susunan awalnya dan menghapus seluruh riwayat urungkan sekaligus. Pakailah ketika papan sudah terbelit setengah putaran dan kamu tak lagi melihat susunan aslinya. Papan yang bersih biasanya lebih cepat dibaca daripada kekacauan yang kamu dorong selama satu menit.
+Ketika bunga mekar, riwayat Batalkan ikut terhapus. Mekarnya bunga adalah titik awal baru, dan langkah-langkah yang membawamu ke sana hilang selamanya — tak ada yang tersisa untuk dimundurkan. Karena itu, setelah tiap mekarnya bunga, paling bersih memperlakukan papan seperti baru diserahkan kepadamu, bukan terus menjangkaunya untuk Batalkan.
 
-## Kapan masing-masing menang
+## Mulai ulang membawa taman pulang
 
-- Baru saja memutar cermin yang salah? Urungkan sekali lalu lanjut.
-- Kurang dua atau tiga penyesuaian kecil dari susunan yang berhasil? Mundur sampai titik itu ketimbang mulai dari nol.
-- Lupa sudah berapa putaran? Atur ulang dan bangun kembali dari awal yang kamu ketahui.
+Mulai ulang adalah alat yang lebih besar: ia mengembalikan taman ke susunan awalnya dan menghapus riwayat Batalkan sekaligus. Bunga apa pun yang sudah kamu nyalakan kembali menunggu, jadi mulai ulang di tengah rush membuat rush itu berjalan dari awal lagi. Pakai saat papan sudah jadi belukar putaran setengah dan susunan aslinya sulit dilihat; papan yang bersih sering lebih cepat dibaca daripada kekacauan yang terus kamu geser-geser.
 
-## Garis antara keduanya
+## Memilih di antara keduanya
 
-Urungkan untuk langkah terakhir; Atur ulang untuk seluruh permainan. Di mode Taman kamu bisa mengandalkan keduanya tanpa biaya. Di Bloom rush, satu-satunya jam yang berjalan adalah jam waktu, jadi aturan yang sama berlaku, hanya lebih cepat: urungkan putaran yang keliru selagi masih murah, atur ulang seluruh papan ketika rutenya memang salah dari awal.
+- Memutar cermin yang salah dan masih merancang? Batalkan sekali lalu lanjut.
+- Tinggal dua atau tiga perbaikan kecil dari susunan yang berhasil? Mundur sampai ke sana daripada mulai dari nol.
+- Kehilangan hitungan putaranmu sendiri, atau rutenya sendiri salah? Mulai ulang dan bangun dari titik yang diketahui — dan terima bahwa dalam rush jamnya pun mulai lagi.
 
-## Sebuah kebiasaan yang tenang
-
-Sebelum menekan atur ulang, tanyakan sekali apakah satu Urungkan sudah cukup. Sebelum menghabiskan satu menit memperbaiki rute lama, tanyakan apakah Atur ulang akan membuatmu lebih cepat menyelesaikan lagi. Keduanya gratis; kemahirannya ada pada memilih yang lebih murah.
+Keduanya gratis dipakai; tak ada hadiah karena tak pernah menekannya. Seluruh keahliannya adalah menyadari mana yang diminta momenmu.

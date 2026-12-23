@@ -1,28 +1,28 @@
 ---
 title: Pensar en filas y columnas
-desc: El tablero es una cuadrícula ordenada y la luz la respeta. Leer el campo por filas y columnas convierte un enredo de espejos en unos pocos pasos claros.
+desc: Una nota desde detrás del tablero: el jardín es una cuadrícula y la luz la obedece. Leer el campo por líneas convierte un enredo de espejos en unos pocos pasos claros.
 date: 2027-01-01
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## El campo es una cuadrícula
 
-Cada jardín está dispuesto como una cuadrícula de casillas: espejos, rocas, flores y luz se posan en los cruces de filas y columnas. La luz avanza de una fila o una columna a la vez, y luego gira. Nada viaja en diagonal. Si puedes nombrar la fila y la columna de un espejo, ya sabes hasta dónde puede llegar su rayo.
+Cuando dispusimos Raypetal partimos de un hecho sencillo: cada jardín es una cuadrícula de celdas y todo se apoya en ella: el sol, los espejos, las rocas, las flores. La luz avanza por una fila o una columna a la vez, y luego gira; nunca viaja en diagonal. Si puedes nombrar la fila y la columna en que está un espejo, ya sabes las líneas que su luz puede alcanzar.
+
+## El sol dispara hacia un solo lado
+
+El sol no inunda el tablero: envía una única flecha a lo largo de una línea, su propia fila o su propia columna, según hacia dónde mire. Esa primera línea es fija. Recórrela desde el sol hasta que toque el primer espejo; ahí empieza a torcerse tu rayo, y cada cambio que hagas ocurre desde ahí.
 
 ## Lee una línea a la vez
 
-Antes de tocar nada, recorre el campo como líneas. Sigue la fila del sol hasta el borde; sigue su columna hasta el borde. Donde ambas se encuentran con un espejo, el rayo se dobla. En vez de buscar "el sitio correcto", pregúntate en qué fila y en qué columna está la flor, y retrocede por esas dos líneas hacia el sol.
+En vez de buscar «el sitio correcto», nombra las líneas. Halla la fila y la columna de la flor a la que le toca, y luego retrocede por esas dos líneas hacia el sol hasta topar con el espejo que debes girar. Un rayo solo puede estar en una fila o una columna, así que toda la ruta es una lista corta de líneas que alinear, no un rastreo por todo el tablero.
 
-## Lo vertical también es avanzar
+## Cuenta entre las líneas
 
-La luz sube y baja por el tablero igual que lo cruza. En los jardines más altos el rayo suele tener que recorrer una columna hacia arriba para alcanzar una flor cercana a lo alto, así que mira arriba y abajo, no solo a los lados. Un espejo en una columna lejana puede ser justo lo que espera una flor dos filas más arriba.
-
-## Contar entre las líneas
-
-Las distancias en una cuadrícula se pueden contar: la flor está tres casillas a la derecha del espejo, dos casillas abajo de la roca. Cuando dos soluciones parezcan igual de buenas, cuenta las casillas. La ruta con menos giros y tramos más rectos suele ser la que llega a la próxima flor con margen de sobra.
+Las distancias en una cuadrícula se pueden contar: la flor está tres celdas más allá del espejo, dos celdas por debajo de la roca. Cuando dos disposiciones parecen igual de buenas, cuenta las celdas entre la luz y su objetivo. La ruta con tramos más rectos y menos giros suele ser la que llega a la flor que espera con margen de sobra.
 
 ## Deja que la cuadrícula te calme
 
-Las filas y columnas te dan un mapa pequeño y fijo aunque el tablero parezca ajetreado. Haz una pausa, nombra la fila y la columna de la flor, y la próxima jugada suele aparecer sola. En una cuadrícula, todo problema es un paseo corto a lo largo de una línea, y un paseo que puedes ver hasta el final antes de darlo.
+Las filas y las columnas te dan un mapa pequeño y fijo aunque el tablero parezca ajetreado, y esa es la idea serena sobre la que se construye el juego. Haz una pausa, nombra la fila y la columna de la flor, y el siguiente movimiento suele aparecer solo. En una cuadrícula, cada puzle es un paseo corto a lo largo de una línea, un paseo que puedes ver hasta el final antes de darlo.

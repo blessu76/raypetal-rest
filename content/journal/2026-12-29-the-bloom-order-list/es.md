@@ -1,24 +1,24 @@
 ---
-title: El orden de floración y por qué solo una flor escucha
-desc: El panel de la derecha decide qué flor puede encenderse. Leerlo convierte un enredo en una lista.
+title: El orden de floración es una lista, no un laberinto
+desc: Solo una flor puede recibir luz a la vez. La lista bajo el tablero dice cuál, y leerla como una lista convierte un enredo en pasos cortos.
 date: 2026-12-29
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## Una flor a la vez
 
-En cualquier momento, exactamente una flor del tablero puede recibir luz: la siguiente en el orden de floración. La lista se muestra a la derecha del tablero, en el orden en que la luz debe alcanzarlas. Cualquier otra flor es, para el haz, solo un muro hasta que llegue su turno.
+En cada momento solo una flor del tablero puede recibir luz: la siguiente en el orden de floración. Ese orden se muestra como una lista debajo del tablero, en la secuencia en que la luz debe alcanzarlas. Las demás flores, hasta que llegue su turno, actúan para la luz como un bloqueo fijo: tócala demasiado pronto y la luz se detiene ahí en vez de hacerla florecer.
 
-## Una flor tocada demasiado pronto bloquea la luz
+## Toca una flor posterior y no pasa nada
 
-Si el haz alcanza una flor que está más abajo en la lista, no florece nada. En cambio, esa flor detiene la luz, igual que haría una roca. Es la causa más común de que falle una ruta prometedora: el haz iba hacia una flor posterior mientras la anterior seguía esperando. Enciende las flores en el orden de la lista y cada una tomará su turno.
+La forma más común de que falle una ruta prometedora: el haz va hacia una flor cercana al principio de la lista mientras otra anterior sigue esperando. Nada florece; la luz muere en la flor que aún no tocaba. La solución nunca es apuntar con más fuerza, sino repasar el orden. Enciende las flores en la secuencia que da la lista y cada una toma su turno sin protestar.
 
-## El orden cambia el plan, no el tablero
+## Léela como una lista
 
-No puedes reordenar la lista, pero casi nunca lo necesitas. Lo que el orden te dice de verdad es dónde tiene que estar la luz en cada paso. Lee las dos primeras flores, resuelve solo la primera, dispara y deja que la floración mueva la fuente de luz por ti. Luego lee las dos siguientes, y así. El tablero nunca cambia; solo se mueve la fuente.
+No tienes que tener el jardín entero en la cabeza. Lee las dos primeras flores de la lista, resuelve solo la primera y dispara. Cuando florezca, táchala y lee las dos siguientes. El tablero no cambia y la lista no cambia; solo cambia el paso en que estás. Siete flores se vuelven siete tareas cortas y separadas en vez de una larga conjetura.
 
-## Una última comprobación antes de disparar
+## La última mirada antes de disparar
 
-Antes de disparar, mira la lista y la línea de puntos a la vez. Los puntos deben terminar en la flor que encabeza la lista, no en otra más bonita más abajo. Si terminan en una flor posterior, el haz se detendrá allí en vano: gira un espejo anterior hasta que los puntos caigan sobre la flor que espera.
+Antes de lanzar, mira la lista y la línea de puntos juntas. Los puntos deben terminar en la flor de arriba de la lista —la que tiene el turno—, no en una más bonita más abajo. Si terminan en una flor posterior, la luz se detendrá allí en vano, así que gira un espejo anterior hasta que los puntos caigan en la flor que espera.

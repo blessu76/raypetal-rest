@@ -1,28 +1,28 @@
 ---
 title: Penser en lignes et en colonnes
-desc: Le plateau est une grille bien réglée, et la lumière la respecte. Lire le terrain par lignes et colonnes transforme un enchevêtrement de miroirs en quelques pas courts et clairs.
+desc: Une note de derrière le plateau : le jardin est une grille, et la lumière lui obéit. Lire le terrain par lignes transforme un enchevêtrement de miroirs en quelques étapes claires.
 date: 2027-01-01
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## Le terrain est une grille
 
-Chaque jardin est disposé comme une grille de cases : miroirs, rochers, fleurs et lumière se tiennent aux croisements des lignes et des colonnes. La lumière avance d’une ligne ou d’une colonne à la fois, puis tourne. Rien ne voyage en diagonale. Si vous savez nommer la ligne et la colonne d’un miroir, vous savez déjà jusqu’où son rayon peut porter.
+Quand nous avons disposé Raypetal, nous sommes partis d'un fait simple : chaque jardin est une grille de cases, et tout repose dessus — le soleil, les miroirs, les pierres, les fleurs. La lumière avance le long d'une ligne ou d'une colonne à la fois, puis tourne ; rien ne se déplace jamais en diagonale. Si tu peux nommer la ligne et la colonne où se trouve un miroir, tu connais déjà les lignes que sa lumière peut atteindre.
 
-## Lisez une ligne à la fois
+## Le soleil tire d'un seul côté
 
-Avant de toucher à quoi que ce soit, parcourez le terrain comme des lignes. Suivez la ligne du soleil jusqu’au bord ; suivez sa colonne jusqu’au bord. Là où les deux rencontrent un miroir, le rayon se plie. Au lieu de chercher « le bon endroit », demandez-vous sur quelle ligne et dans quelle colonne se trouve la fleur, puis remontez le long de ces deux lignes vers le soleil.
+Le soleil n'inonde pas le plateau : il envoie une seule flèche le long d'une ligne, sa propre ligne ou sa propre colonne, selon la direction qu'il regarde. Cette première ligne est fixe. Suis-la depuis le soleil jusqu'au premier miroir ; c'est là que ton faisceau commence à se plier, et chaque changement que tu fais part de là.
 
-## Le vertical est aussi un déplacement
+## Lis une ligne à la fois
 
-La lumière monte et descend sur le plateau autant qu’elle le traverse. Dans les jardins élevés, le rayon doit souvent grimper le long d’une colonne pour atteindre une fleur près du haut, alors regardez en haut et en bas, pas seulement à gauche et à droite. Un miroir sur une colonne éloignée peut être exactement ce qu’attend une fleur deux lignes plus haut.
+Plutôt que de chercher « le bon endroit », nomme les lignes. Trouve la ligne et la colonne de la fleur dont c'est le tour, puis remonte le long de ces deux lignes vers le soleil jusqu'à rencontrer le miroir à faire tourner. Un faisceau ne peut se trouver que sur une ligne ou une colonne : tout le trajet est donc une courte liste de lignes à aligner, pas une recherche sur tout le plateau.
 
-## Compter entre les lignes
+## Compte entre les lignes
 
-Les distances sur une grille se comptent : la fleur est à trois cases à droite du miroir, deux cases sous le rocher. Quand deux solutions semblent aussi bonnes, comptez les cases. La route avec le moins de virages et les segments les plus droits est en général celle qui atteint la fleur suivante avec de la marge.
+Sur une grille, les distances se comptent : la fleur est à trois cases du miroir, deux cases sous la pierre. Quand deux dispositions semblent également bonnes, compte les cases entre la lumière et sa cible. Le trajet aux segments plus droits et aux virages plus rares est souvent celui qui atteint la fleur qui attend avec de la marge.
 
-## Laissez la grille vous apaiser
+## Laisse la grille t'apaiser
 
-Les lignes et les colonnes vous donnent une carte petite et fixe même quand le plateau semble chargé. Faites une pause, nommez la ligne et la colonne de la fleur, et le prochain coup apparaît souvent de lui-même. Sur une grille, chaque problème est une courte promenade le long d’une ligne — et une promenade que vous pouvez voir jusqu’au bout avant de la faire.
+Les lignes et les colonnes te donnent une carte petite et fixe même quand le plateau paraît chargé, et c'est l'idée tranquille sur laquelle le jeu est bâti. Fais une pause, nomme la ligne et la colonne de la fleur, et le coup suivant a tendance à apparaître de lui-même. Sur une grille, chaque énigme est une courte promenade le long d'une ligne — une promenade que tu peux voir jusqu'au bout avant de la faire.

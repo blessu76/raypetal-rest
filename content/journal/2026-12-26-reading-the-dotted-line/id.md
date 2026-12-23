@@ -1,24 +1,24 @@
 ---
 title: Membaca garis putus-putus sebelum menembak
-desc: Jalur putus-putus adalah latihan gratis: ia menunjukkan seluruh rute dan tempat berakhirnya. Begini cara memakainya.
+desc: Jalur putus-putus adalah latihan gratis. Satu adegan menunjukkan cara membaca tempat berakhirnya dan satu warna yang berarti saatnya menembak.
 date: 2026-12-26
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Titik-titik itu adalah latihan si beam
+## Latihan yang bisa kamu tonton
 
-Begitu kamu memutar cermin, garis putus-putus membentang dari sumber cahaya saat ini melintasi papan. Itu bukan hiasan: itulah persisnya jalur si beam kalau kamu menembak sekarang, sampai ke ujungnya. Tembak hanya ketika titik-titik itu mencapai bunga yang menjadi urutan berikutnya dalam urutan mekar.
+Putar cermin mana pun dan garis putus-putus tergambar ulang dari sumber cahaya saat ini melintasi papan. Itu bukan hiasan: itulah seluruh rute yang akan dilalui cahaya kalau kamu menembak tepat saat itu, tergambar sampai tempat ia berhenti. Membacanya tidak memakan langkah, jadi anggap titik-titik itu adegan yang bisa kamu tonton sebanyak yang kamu mau.
 
-## Di mana berakhir, dan kenapa
+## Ujungnya memberitahu apa yang harus diperbaiki
 
-Kalau garis putus-putus berhenti sebelum bunga, lihat ujungnya. Salib kecil menandai titik terakhir yang dicapai, dan game menuliskan alasannya di bawah papan. Berakhir di tepi papan berarti ada cermin yang salah diputar; berakhir di batu berarti ada sesuatu yang tidak bergerak menghalangi jalur.
+Ada dua hal yang menandai ujung titik-titik itu. Salib kecil berada di petak terakhir yang dicapai, dan pesan singkat muncul di bawah papan. Baca keduanya sebelum menyentuh cermin: salib menunjukkan tempat cahaya berhenti, pesan menunjukkan alasannya. Berakhir di tepi papan menunjuk cermin yang salah diputar; berakhir di batu menunjuk penghalang tetap, bukan kesalahan yang bisa kamu geser.
 
-## Putar, amati, putar lagi
+## Tembak saat titik-titik menebal
 
-Memutar cermin lalu mengamati tidak ada ruginya. Pasang satu, lihat titik-titik tergambar ulang, lalu pasang berikutnya. Karena setiap mekar menjadi sumber cahaya baru, rute yang kamu latih untuk bunga pertama belum tentu rute yang kamu butuhkan untuk bunga kedua: baca ulang titik-titik setelah tiap mekar, jangan percaya garis lama.
+Ketika rute sudah lengkap, titik-titik berubah: menebal menjadi garis terputus yang lebih panjang dengan warna si bunga, dan tombol tembak besar berubah kuning. Warna itulah tanda untuk melepas: rute utuh tanpa putus dan bunga yang menunggu di ujungnya. Kalau titik-titik masih tipis dan kelabu, rutenya belum selesai, sedekat apa pun kelihatannya.
 
-## Ketika titik-titik menjadi garis
+## Baca sekilas, lalu tembak
 
-Garis itu kehilangan celahnya ketika jalur sudah lengkap: titik-titik menjadi sambungan menerus ke bunga berikutnya dan tombol tembak besar berubah kuning. Perubahan warna itulah sinyal dari game: jalur bersih tanpa putus, dan sasaran yang menunggu cahaya. Tembak saat itu.
+Kamu tak perlu menghitung petak. Putar cermin, lihat titik-titik tergambar ulang, dan biarkan ujungnya beserta pesannya memberitahu apa yang harus diperbaiki; ulangi sampai titik-titik menebal dan tombolnya menguning. Membaca garis putus-putus seperti ini membuat setiap tembakan jadi langkah pendek yang pasti, bukan dugaan.

@@ -1,28 +1,28 @@
 ---
 title: Pensar em linhas e colunas
-desc: O tabuleiro é uma grade organizada e a luz a respeita. Ler o campo por linhas e colunas transforma um emaranhado de espelhos em alguns passos curtos e claros.
+desc: Uma nota de trás do tabuleiro: o jardim é uma grade, e a luz obedece a ela. Ler o campo por linhas transforma um emaranhado de espelhos em alguns passos claros.
 date: 2027-01-01
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
 ## O campo é uma grade
 
-Cada jardim é disposto como uma grade quadriculada: espelhos, pedras, flores e a luz ficam nos cruzamentos de linhas e colunas. A luz avança por uma linha ou uma coluna de cada vez, e então vira. Nada anda na diagonal. Se você consegue nomear a linha e a coluna de um espelho, já sabe até onde o raio dele pode chegar.
+Quando montamos Raypetal, partimos de um fato simples: cada jardim é uma grade de células, e tudo fica sobre ela — o sol, os espelhos, as pedras, as flores. A luz anda por uma linha ou uma coluna de cada vez, e então vira; nunca segue na diagonal. Se você consegue nomear a linha e a coluna em que está um espelho, já sabe as linhas que sua luz pode alcançar.
+
+## O sol dispara para um só lado
+
+O sol não inunda o tabuleiro: envia uma única flecha ao longo de uma linha, a própria linha ou a própria coluna, conforme a direção para onde olha. Essa primeira linha é fixa. Siga-a a partir do sol até encontrar o primeiro espelho; é ali que o seu feixe começa a dobrar, e toda mudança que você faz acontece a partir dali.
 
 ## Leia uma linha de cada vez
 
-Antes de tocar em qualquer coisa, percorra o campo como linhas. Siga a linha do sol até a borda; siga a coluna dele até a borda. Onde as duas encontram um espelho, o raio dobra. Em vez de caçar "o lugar certo", pergunte em que linha e em que coluna está a flor, e volte por essas duas linhas na direção do sol.
+Em vez de procurar «o lugar certo», nomeie as linhas. Ache a linha e a coluna da flor da vez, e depois volte por essas duas linhas na direção do sol até topar com o espelho que precisa girar. Um feixe só pode estar numa linha ou numa coluna, então todo o percurso é uma lista curta de linhas a alinhar, não uma busca pelo tabuleiro inteiro.
 
-## O vertical também é avanço
+## Conte entre as linhas
 
-A luz sobe e desce pelo tabuleiro tanto quanto o atravessa. Nos jardins mais altos o raio costuma precisar subir por uma coluna para alcançar uma flor perto do topo, então olhe para cima e para baixo, não só para os lados. Um espelho numa coluna distante pode ser exatamente o que uma flor duas linhas acima espera.
-
-## Contar entre as linhas
-
-As distâncias numa grade podem ser contadas: a flor está três casas à direita do espelho, duas casas abaixo da pedra. Quando duas soluções parecerem igualmente boas, conte as casas. A rota com menos curvas e trechos mais retos costuma ser a que chega à próxima flor com folga.
+As distâncias numa grade podem ser contadas: a flor está três células além do espelho, duas células abaixo da pedra. Quando dois arranjos parecem igualmente bons, conte as células entre a luz e o alvo. O caminho com trechos mais retos e menos curvas costuma ser o que chega à flor à espera com folga.
 
 ## Deixe a grade acalmar você
 
-Linhas e colunas dão a você um mapa pequeno e fixo mesmo quando o tabuleiro parece cheio. Faça uma pausa, diga a linha e a coluna da flor, e a próxima jogada costuma surgir sozinha. Numa grade, todo problema é um passeio curto ao longo de uma linha — e um passeio que você pode ver até o fim antes de fazê-lo.
+As linhas e colunas dão um mapa pequeno e fixo mesmo quando o tabuleiro parece cheio, e essa é a ideia serena sobre a qual o jogo é construído. Faça uma pausa, nomeie a linha e a coluna da flor, e o próximo movimento costuma surgir sozinho. Numa grade, todo quebra-cabeça é uma caminhada curta ao longo de uma linha — uma caminhada que você consegue ver até o fim antes de dar o passo.

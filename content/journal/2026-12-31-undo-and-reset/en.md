@@ -1,30 +1,28 @@
 ---
 title: Undo or reset: two tools, two moments
-desc: Both take a mistake back, but they do different jobs. Knowing which to reach for saves a lot of time.
+desc: One steps you back a single mirror turn; the other takes the whole garden home. Know which one fits the moment and you lose far less time.
 date: 2026-12-31
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Undo steps back once
+## Undo steps back one mirror
 
-Undo takes back your most recent turn — one mirror rotation, one launch. Turn another mirror and Undo walks the history back one move at a time. Neither Undo nor the turns it reverses cost points or time on their own, so undo freely while you are still deciding.
+Undo takes back your latest mirror turn, one at a time, back to the last bloom you made. Turn another mirror and it walks the history back again. What it cannot do is take back a launch: firing is final, and a launch that misses stays fired. So Undo is for the turns you are still deciding on, not for a shot already in the air.
 
-## Reset goes all the way home
+## A bloom wipes the slate
 
-Reset is the bigger tool: it returns the garden to its opening arrangement and clears the whole undo history in one go. Use it when the board has become a tangle of half-turns and you can no longer see the original layout. A clean board is often faster to read than a mess you have been nudging for a minute.
+When a flower blooms, the undo history is cleared along with it. The bloom is a new starting point, and the moves that led to it are gone for good — there is nothing left to step back into. That is why, after each bloom, it is cleanest to treat the board as freshly handed to you rather than to keep reaching for Undo.
 
-## When each one wins
+## Reset takes the garden home
 
-- Just turned the wrong mirror? Undo once and keep going.
+Reset is the bigger tool: it returns the garden to its opening arrangement and clears the undo history in one go. Any flower you have pinned goes back to waiting, so a reset in the middle of a rush starts that rush over from the beginning. Use it when the board has become a thicket of half-turns and the original layout is hard to see; a clean board is often faster to read than a mess you have been nudging.
+
+## Choosing between them
+
+- Turned the wrong mirror, still planning? Undo once and carry on.
 - Two or three small fixes from a working setup? Undo back through them rather than starting over.
-- Lost track of how many turns you have made? Reset and rebuild from a known start.
+- Lost track of your own turns, or the route itself is wrong? Reset and rebuild from a known start — and accept that in a rush the clock begins again.
 
-## The line between them
-
-Undo is for the last move; Reset is for the whole session. In Garden mode you can lean on either with no cost. In Bloom rush the clock is the only thing running, so the same rule applies but faster: undo one wrong turn when it is cheap, reset the whole board when the route itself was wrong.
-
-## A calm habit
-
-Before you reset, ask whether one Undo would do. Before you spend a minute repairing an old route, ask whether Reset would have you solving again sooner. Both are free; the skill is picking the cheaper one.
+Both are free to use; there is no prize for never pressing them. The whole skill is noticing which of the two your moment calls for.

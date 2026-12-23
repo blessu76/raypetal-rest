@@ -1,24 +1,24 @@
 ---
-title: Ce qui se passe à l’instant où une fleur s’ouvre
-desc: Une floraison garde vos miroirs, déplace la source de lumière et ouvre une fenêtre de quelques secondes. Voici le relais en détail.
+title: Quand une fleur s’ouvre, la lumière déménage
+desc: L’erreur que presque tout nouveau joueur commet est de préparer la deuxième fleur avec le trajet de la première. Voici l’instant qui te l’apprend.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## La lumière change de mains
+## L’erreur
 
-Quand le rayon atteint une fleur, la floraison ne réinitialise pas le plateau. Vos miroirs restent exactement où ils sont, et la fleur que vous venez d’allumer devient la nouvelle source de lumière. La lumière part désormais de cette fleur et non du soleil : le point de départ de chaque rayon suivant s’est déplacé.
+Vous allumez la première fleur, vous êtes content, et vous préparez la deuxième exactement comme la première : mêmes miroirs, mêmes angles. Alors le rayon dépasse la deuxième fleur et meurt contre un rocher. Votre deuxième préparation n’était pas paresseuse ; elle résolvait simplement le mauvais tableau. Le tableau a changé à l’instant où la première fleur s’est ouverte.
 
-## La fleur a sa propre flèche
+## Ce qu’une floraison change vraiment
 
-Une fleur éclose porte une petite flèche qui indique par où sa lumière sort. Cette direction est fixe : on ne fait pas tourner une fleur comme on tourne un miroir. Pour viser la lumière qui sort d’une fleur, on tourne les miroirs plus loin sur son trajet, pas la fleur.
+Une floraison laisse vos miroirs en place et fait une seule chose : la fleur que vous avez allumée devient la nouvelle source de lumière. La lumière part désormais de cette fleur, dans la direction de la petite flèche dessinée sur elle, et non plus du soleil. Cette direction est fixe : vous tournez des miroirs pour viser une fleur ouverte, jamais la fleur.
 
-## Votre ancien plan ne vaut plus
+## La prise de conscience
 
-Comme la source a bougé, le trajet répété pour la première fleur n’est presque jamais celui de la deuxième. L’aperçu pointillé se redessine depuis la nouvelle source dès que la floraison tombe : relisez-le avant de tirer à nouveau. Placer d’abord les miroirs lointains, puis lire les points vers la fleur suivante, est souvent plus rapide que de corriger les plus proches.
+Dès que la lumière part d’un nouvel endroit, tout trajet calculé depuis l’ancien départ est périmé. La ligne pointillée est déjà redessinée depuis la nouvelle source, donc la solution est une habitude, pas plus d’astuce : après chaque floraison, regardez à nouveau d’où part la lumière et relisez la ligne pointillée avant de toucher un autre miroir. Traitez chaque floraison comme le début d’un petit puzzle neuf, non comme la suite du précédent.
 
-## Une courte fenêtre s’ouvre
+## Pourquoi cela cesse d’être étrange
 
-En Bloom rush, chaque floraison lance un nouveau compte à rebours : neuf secondes pour atteindre la fleur suivante avant que la chaîne ne se brise. En mode Jardin, il n’y a aucune horloge : vous pouvez placer un miroir par floraison et étudier la ligne pointillée aussi longtemps que vous voulez. Même relais, mêmes flèches ; seule la marge pour respirer change.
+Planifiez une fleur à la fois. Allumez celle qui suit dans l’ordre de floraison, oubliez ensuite le trajet qui vous y a mené et lisez le plateau comme s’il était neuf. Faites-le deux fois et la surprise disparaît : une floraison n’est pas une récompense qu’on récolte, c’est un nouveau départ depuis lequel on joue.

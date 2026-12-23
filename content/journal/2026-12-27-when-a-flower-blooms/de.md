@@ -1,24 +1,24 @@
 ---
-title: Was in dem Moment passiert, in dem eine Blume blüht
-desc: Eine Blüte lässt deine Spiegel stehen, verschiebt die Lichtquelle und öffnet ein Fenster von Sekunden. Hier der Staffellauf im Detail.
+title: Wenn eine Blume blüht, zieht das Licht um
+desc: Der Fehler, den fast jeder neue Spieler macht, ist, die zweite Blume mit dem Weg der ersten zu planen. Hier ist der Moment, der es dir besser beibringt.
 date: 2026-12-27
 time: 06:00
-copy_review: iris
-copy_review_date: 2026-12-24
+copy_review:
+copy_review_date:
 ---
 
-## Das Licht wechselt die Hand
+## Der Fehler
 
-Wenn der Strahl eine Blume erreicht, setzt die Blüte das Feld nicht zurück. Deine Spiegel bleiben genau, wo sie sind, und die Blume, die du gerade entzündet hast, wird zur neuen Lichtquelle. Das Licht geht nun von dieser Blume aus statt von der Sonne, also hat sich der Startpunkt jedes weiteren Strahls verschoben.
+Du entzündest die erste Blume, freust dich und baust die zweite genauso auf wie die erste: dieselben Spiegel, dieselben Winkel. Dann zieht der Strahl an der zweiten Blume vorbei und erlischt an einem Stein. Dein zweiter Aufbau war nicht faul; er löste nur das falsche Bild. Das Bild änderte sich in dem Moment, in dem die erste Blume blühte.
 
-## Die Blume hat ihren eigenen Pfeil
+## Was eine Blüte wirklich ändert
 
-Eine erblühte Blume trägt einen kleinen Pfeil, der zeigt, wohin ihr Licht austritt. Diese Richtung ist fest — eine Blume lässt sich nicht drehen wie ein Spiegel. Um das Licht aus einer Blume zu lenken, drehst du die Spiegel weiter hinten auf ihrem Weg, nicht die Blume.
+Eine Blüte lässt deine Spiegel, wo sie sind, und tut eines: Die Blume, die du entzündet hast, wird zur neuen Lichtquelle. Das Licht verlässt nun diese Blume, in Richtung des kleinen Pfeils, der auf ihr gezeichnet ist, statt der Sonne. Diese Richtung ist fest — du drehst Spiegel, um eine Blüte anzuvisieren, niemals die Blume.
 
-## Dein alter Plan ist jetzt der falsche
+## Die Erkenntnis
 
-Weil die Quelle sich bewegt hat, ist der Weg, den du für die erste Blume geprobt hast, meist nicht der Weg für die zweite. Die gepunktete Vorschau zeichnet sich im Moment der Blüte von der neuen Quelle neu, also lies sie erneut, bevor du wieder schießt. Erst die fernen Spiegel zu setzen und dann die Punkte zur nächsten Blume zu lesen, ist oft schneller, als die nahen zu korrigieren.
+Sobald das Licht an einem neuen Ort startet, ist jeder Weg, den du vom alten Start aus berechnet hast, veraltet. Die gepunktete Linie ist bereits von der neuen Quelle neu gezeichnet, also ist die Lösung eine Gewohnheit, nicht mehr Schlauheit: Sieh nach jeder Blüte wieder nach, woher das Licht kommt, und lies die gepunktete Linie neu, bevor du einen weiteren Spiegel anfasst. Behandle jede Blüte als Beginn eines frischen, kleinen Rätsels statt als Fortsetzung des letzten.
 
-## Ein kurzes Fenster öffnet sich
+## Warum es nicht mehr fremd wirkt
 
-Im Bloom rush startet jede Blüte einen neuen Countdown: neun Sekunden, um die nächste Blume zu erreichen, bevor die Kette reißt. Im Garten-Modus gibt es gar keine Uhr, also kannst du pro Blüte einen Spiegel setzen und die gepunktete Linie so lange studieren, wie du magst. Derselbe Staffellauf, dieselben Pfeile; nur die Luft zum Atmen unterscheidet sich.
+Plane eine Blume nach der anderen. Entzünde die Blume, die in der Blühreihenfolge als Nächste dran ist, vergiss dann den Weg, der dich dorthin brachte, und lies das Feld, als wäre es neu. Mach das zweimal, und die Überraschung ist weg: Eine Blüte ist kein Preis, den du einsammelst, sie ist ein neuer Anfang, von dem aus du spielst.
