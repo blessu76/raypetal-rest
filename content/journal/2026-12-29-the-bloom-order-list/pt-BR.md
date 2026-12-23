@@ -17,7 +17,7 @@ O jeito mais comum de uma rota promissora falhar: o feixe segue para uma flor ma
 
 ## Leia como uma lista
 
-Você não precisa guardar o jardim inteiro na cabeça. Leia as duas primeiras flores da lista, resolva só a primeira e dispare. Quando ela florescer, risque-a e leia as duas seguintes. O tabuleiro não muda e a lista não muda; só muda o passo em que você está. Sete flores viram sete tarefas curtas e separadas, em vez de um longo palpite.
+Você não precisa guardar o jardim inteiro na cabeça. Leia as duas primeiras flores da lista, resolva só a primeira e dispare. Quando ela florescer, risque-a e leia as duas seguintes. O tabuleiro não muda e a lista não muda; só muda o passo em que você está. Três ou quatro flores viram três ou quatro tarefas curtas e separadas, em vez de um longo palpite.
 
 ## A última olhada antes de disparar
 
