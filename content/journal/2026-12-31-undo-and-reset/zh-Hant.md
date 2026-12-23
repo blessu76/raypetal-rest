@@ -3,8 +3,8 @@ title: 復原還是重來：兩個工具，兩個時機
 desc: 一個幫你退回一次鏡子轉動，另一個把整座花園帶回原點。認得哪個適合當下，你省下的時間會多得多。
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 復原退回一次鏡子轉動

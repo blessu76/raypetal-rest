@@ -3,8 +3,8 @@ title: El orden de floración es una lista, no un laberinto
 desc: Solo una flor puede recibir luz a la vez. La lista junto al tablero (en un teléfono, debajo) dice cuál, y leerla como una lista de verificación convierte un enredo en pasos cortos.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Una flor a la vez

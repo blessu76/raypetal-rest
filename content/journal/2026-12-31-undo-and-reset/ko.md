@@ -3,8 +3,8 @@ title: 되돌리기와 다시: 두 도구, 두 순간
 desc: 하나는 거울 회전 한 번을 물리고, 다른 하나는 정원 전체를 처음으로 되돌립니다. 순간에 맞는 쪽을 알면 잃는 시간이 훨씬 줄어듭니다.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 되돌리기는 거울 한 번을 물립니다

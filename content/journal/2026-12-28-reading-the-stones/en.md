@@ -3,8 +3,8 @@ title: Reading the stones before you touch a mirror
 desc: A rock on the board is not an obstacle to solve around later — it is a fixed fact to read first. One scene shows how the ending of the dotted line names it.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Some things never move

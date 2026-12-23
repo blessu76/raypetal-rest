@@ -3,8 +3,8 @@ title: 開花順序是一張清單，不是迷宮
 desc: 一次只有一朵花能接受光。盤面旁邊（手機上是在盤面下方）的清單會指出是哪一朵——把它當清單讀，糾結的盤面就變成簡短的步驟。
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 一次一朵花

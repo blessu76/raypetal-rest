@@ -3,8 +3,8 @@ title: Quando uma flor floresce, a luz muda de casa
 desc: O erro que quase todo jogador novo comete é planejar a segunda flor com a rota da primeira. Aqui está o momento que ensina a fazer melhor.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## O erro

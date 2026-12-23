@@ -3,8 +3,8 @@ title: Wenn eine Blume blüht, zieht das Licht um
 desc: Der Fehler, den fast jeder neue Spieler macht, ist, die zweite Blume mit dem Weg der ersten zu planen. Hier ist der Moment, der es dir besser beibringt.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Der Fehler

@@ -3,8 +3,8 @@ title: 花が咲くと、光は引っ越す
 desc: 始めたばかりの人がほぼ必ずする失敗は、最初の花の経路で二つ目の花を計画すること。それを教えてくれる瞬間を見ます。
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 失敗

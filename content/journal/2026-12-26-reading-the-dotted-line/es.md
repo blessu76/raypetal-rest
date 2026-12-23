@@ -3,8 +3,8 @@ title: Leer la línea de puntos antes de disparar
 desc: El camino de puntos es un ensayo gratis. Una escena muestra cómo leer dónde termina y el único color que indica que toca disparar.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Un ensayo que puedes mirar

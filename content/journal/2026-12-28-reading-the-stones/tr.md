@@ -3,8 +3,8 @@ title: Bir aynaya dokunmadan önce taşları okumak
 desc: Tahtadaki bir taş, sonradan etrafından dolanılacak bir engel değil, önce okunacak sabit bir gerçektir. Tek bir sahne, noktalı çizginin sonunun onu nasıl işaret ettiğini gösterir.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Bazı şeyler asla kıpırdamaz

@@ -3,8 +3,8 @@ title: Irama sebuah Bloom rush
 desc: Sebuah rush bukan taman yang lebih cepat, melainkan cara bergerak yang lain. Inilah irama yang perlu kamu masuki: apa yang dikerjakan cepat, apa yang lambat.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Sebuah jam, bukan papan yang lain

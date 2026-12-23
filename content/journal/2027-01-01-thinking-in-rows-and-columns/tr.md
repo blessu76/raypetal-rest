@@ -3,8 +3,8 @@ title: Satırlar ve sütunlarla düşünmek
 desc: Tahtanın arkasından bir not: bahçe bir ızgara ve ışık ona uyar. Alanı çizgi çizgi okumak, düğümlenmiş aynaları birkaç net adıma çevirir.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Alan bir ızgaradır

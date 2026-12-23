@@ -3,8 +3,8 @@ title: Undo or reset: two tools, two moments
 desc: One steps you back a single mirror turn; the other takes the whole garden home. Know which one fits the moment and you lose far less time.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Undo steps back one mirror

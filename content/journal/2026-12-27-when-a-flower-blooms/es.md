@@ -3,8 +3,8 @@ title: Cuando una flor florece, la luz se muda
 desc: El error que casi todo jugador nuevo comete es planear la segunda flor con la ruta de la primera. Aquí está el momento que te enseña a hacerlo mejor.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## El error

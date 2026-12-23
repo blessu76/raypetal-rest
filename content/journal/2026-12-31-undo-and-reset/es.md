@@ -3,8 +3,8 @@ title: Deshacer o reiniciar: dos herramientas, dos momentos
 desc: Una te devuelve un solo giro de espejo; la otra lleva todo el jardín al inicio. Saber cuál encaja en cada momento te hace perder mucho menos tiempo.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Deshacer retrocede un espejo

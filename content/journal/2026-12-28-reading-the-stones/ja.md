@@ -3,8 +3,8 @@ title: 鏡に触る前に岩を読む
 desc: 盤上の岩は後で避ける障害物ではなく、先に読む固定的な事実です。点線の終わりがその岩をどう示すかを、ひとつの場面で見ます。
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 決して動かないもの

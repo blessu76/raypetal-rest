@@ -3,8 +3,8 @@ title: Ler as pedras antes de tocar num espelho
 desc: Uma pedra no tabuleiro não é um obstáculo para contornar depois, mas um fato fixo a ler primeiro. Uma cena mostra como o fim da linha pontilhada a denuncia.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Há coisas que nunca se movem

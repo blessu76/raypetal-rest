@@ -3,8 +3,8 @@ title: Pensar en filas y columnas
 desc: Una nota desde detrás del tablero: el jardín es una cuadrícula y la luz la obedece. Leer el campo por líneas convierte un enredo de espejos en unos pocos pasos claros.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## El campo es una cuadrícula

@@ -3,8 +3,8 @@ title: 쏘기 전에 점선 읽기
 desc: 점선은 공짜 예행연습입니다. 한 장면으로, 점선이 어디서 끝나는지와 쏠 때를 알려 주는 색 하나를 읽는 법을 봅니다.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 지켜볼 수 있는 예행연습

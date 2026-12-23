@@ -3,8 +3,8 @@ title: Hoàn tác hay đặt lại: hai công cụ, hai thời điểm
 desc: Một cái lùi lại đúng một lần xoay gương; cái kia đưa cả khu vườn về đầu. Biết cái nào hợp với thời điểm giúp bạn mất ít thời gian hơn nhiều.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Hoàn tác lùi một tấm gương

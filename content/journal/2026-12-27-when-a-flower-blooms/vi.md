@@ -3,8 +3,8 @@ title: Khi một bông hoa nở, ánh sáng chuyển nhà
 desc: Lỗi mà gần như người chơi mới nào cũng mắc là lên kế hoạch cho bông thứ hai bằng lộ trình của bông thứ nhất. Đây là khoảnh khắc dạy bạn làm tốt hơn.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Lỗi ấy

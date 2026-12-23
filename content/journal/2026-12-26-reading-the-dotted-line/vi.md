@@ -3,8 +3,8 @@ title: Đọc đường chấm trước khi bắn
 desc: Đường chấm là một lần diễn tập miễn phí. Một cảnh cho thấy cách đọc nơi nó dừng lại và màu sắc duy nhất báo đã đến lúc bắn.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Một buổi diễn tập để ngắm nhìn

@@ -3,8 +3,8 @@ title: 꽃이 피면 빛이 집을 옮깁니다
 desc: 새로 시작하는 사람이 거의 다 하는 실수 하나는 첫 꽃의 경로로 둘째 꽃을 계획하는 것입니다. 그걸 깨닫게 되는 순간을 봅니다.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 실수

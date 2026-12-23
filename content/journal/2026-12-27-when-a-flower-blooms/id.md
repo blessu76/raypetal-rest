@@ -3,8 +3,8 @@ title: Saat bunga mekar, cahaya pindah rumah
 desc: Kesalahan yang hampir dilakukan setiap pemain baru adalah merancang bunga kedua dengan rute bunga pertama. Inilah momen yang mengajarkan cara yang lebih baik.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Kesalahannya

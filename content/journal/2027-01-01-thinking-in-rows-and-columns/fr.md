@@ -3,8 +3,8 @@ title: Penser en lignes et en colonnes
 desc: Une note de derrière le plateau : le jardin est une grille, et la lumière lui obéit. Lire le terrain par lignes transforme un enchevêtrement de miroirs en quelques étapes claires.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Le terrain est une grille

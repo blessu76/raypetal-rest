@@ -3,8 +3,8 @@ title: Leer las rocas antes de tocar un espejo
 desc: Una roca en el tablero no es un obstáculo que rodear más tarde, sino un hecho fijo que leer primero. Una escena muestra cómo el final de la línea de puntos la delata.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Hay cosas que nunca se mueven

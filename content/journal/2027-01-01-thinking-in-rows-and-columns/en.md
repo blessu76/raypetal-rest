@@ -3,8 +3,8 @@ title: Thinking in rows and columns
 desc: A note from behind the board: the garden is a grid, and the light obeys it. Reading the field by line turns a tangle of mirrors into a few clear steps.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## The field is a grid

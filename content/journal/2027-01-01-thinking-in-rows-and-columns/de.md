@@ -3,8 +3,8 @@ title: In Zeilen und Spalten denken
 desc: Eine Notiz von hinter dem Brett: Der Garten ist ein Raster, und das Licht folgt ihm. Wer das Feld nach Linien liest, macht aus einem Gewirr von Spiegeln ein paar klare Schritte.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Das Feld ist ein Raster

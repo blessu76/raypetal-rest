@@ -3,8 +3,8 @@ title: 用行與列思考
 desc: 一封從盤面後方寄來的筆記。花園是一格格子，而光遵守這個格子。用線條來讀，糾纏的鏡子就變成幾個清楚的步驟。
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 盤面就是格子

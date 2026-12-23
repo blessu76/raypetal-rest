@@ -3,8 +3,8 @@ title: The rhythm of a Bloom rush
 desc: A rush is not a faster garden — it is a different way of moving. Here is the rhythm to settle into: what to do fast, what to do slowly.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## A clock, not a different board

@@ -3,8 +3,8 @@ title: Die gepunktete Linie lesen, bevor du schießt
 desc: Die gepunktete Bahn ist eine kostenlose Probe. Eine Szene zeigt, wie du liest, wo sie endet — und die eine Farbe, die heißt: jetzt schießen.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Eine Probe, der du zusehen kannst

@@ -3,8 +3,8 @@ title: Ler a linha pontilhada antes de disparar
 desc: O caminho pontilhado é um ensaio de graça. Uma cena mostra como ler onde ele termina e a única cor que indica que é hora de disparar.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Um ensaio que dá para assistir

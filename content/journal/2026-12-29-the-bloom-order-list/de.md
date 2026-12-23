@@ -3,8 +3,8 @@ title: Die Blühreihenfolge ist eine Liste, kein Labyrinth
 desc: Genau eine Blume kann zugleich Licht aufnehmen. Die Liste neben dem Feld (auf dem Handy darunter) sagt, welche — und als Checkliste gelesen macht sie aus einem Knäuel kurze Schritte.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Eine Blume nach der anderen

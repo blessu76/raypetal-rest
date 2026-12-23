@@ -3,8 +3,8 @@ title: 發射前先讀虛線
 desc: 虛線是免費的預演。用一個場景示範怎麼讀它停在哪裡，以及那個代表可以發射的顏色。
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 一場可以觀看的預演

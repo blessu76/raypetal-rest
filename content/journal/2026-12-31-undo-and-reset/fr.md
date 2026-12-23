@@ -3,8 +3,8 @@ title: Annuler ou réinitialiser : deux outils, deux moments
 desc: L’un vous ramène d’un seul tour de miroir ; l’autre ramène tout le jardin au départ. Savoir lequel convient à l’instant vous fait perdre bien moins de temps.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Annuler recule d’un miroir

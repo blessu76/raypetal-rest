@@ -3,8 +3,8 @@ title: 開花ラッシュのリズム
 desc: ラッシュは速い庭ではなく、違う動き方です。身につけたいリズム——速くする所と、ゆっくりする所を見ます。
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 別の盤ではなく、時計

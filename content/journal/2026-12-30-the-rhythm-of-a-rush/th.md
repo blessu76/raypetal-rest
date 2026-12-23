@@ -3,8 +3,8 @@ title: จังหวะของ Bloom rush
 desc: rush ไม่ใช่สวนที่เร็วกว่า แต่เป็นวิธีเคลื่อนไหวอีกแบบ นี่คือจังหวะที่ควรเข้าที่ อะไรทำเร็ว อะไรทำช้า
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## นาฬิกา ไม่ใช่กระดานอีกแบบ

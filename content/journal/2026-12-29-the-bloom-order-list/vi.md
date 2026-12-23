@@ -3,8 +3,8 @@ title: Thứ tự nở là một danh sách, không phải mê cung
 desc: Mỗi lúc chỉ một bông hoa nhận được ánh sáng. Danh sách bên cạnh bàn (trên điện thoại là dưới bàn) cho biết là bông nào — và đọc nó như một danh sách kiểm tra biến mớ rối thành những bước ngắn.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Từng bông một

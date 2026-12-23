@@ -3,8 +3,8 @@ title: Açma sırası bir labirent değil, bir listedir
 desc: Aynı anda yalnızca bir çiçek ışık alabilir. Tahtanın yanındaki liste (telefonda tahtanın altındaki) hangisi olduğunu söyler — onu bir kontrol listesi gibi okumak, düğümü kısa adımlara çevirir.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Bir seferde tek çiçek

@@ -3,8 +3,8 @@ title: The bloom order is a checklist, not a maze
 desc: Exactly one flower can take light at a time. The list beside the board (below it on a phone) says which — and reading it as a checklist turns a tangle into short steps.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## One flower at a time

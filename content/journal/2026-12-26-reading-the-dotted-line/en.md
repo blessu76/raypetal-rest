@@ -3,8 +3,8 @@ title: Reading the dotted line before you fire
 desc: The dotted path is a free rehearsal. One scene shows how to read where it ends — and the one colour that means it is time to fire.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## A rehearsal you can watch

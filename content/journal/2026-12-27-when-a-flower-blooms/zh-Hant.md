@@ -3,8 +3,8 @@ title: 花一開，光就搬家
 desc: 幾乎每個新手都會犯的錯，是用第一朵花的路線去規劃第二朵花。這裡看那個讓你學乖的瞬間。
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 那個錯誤

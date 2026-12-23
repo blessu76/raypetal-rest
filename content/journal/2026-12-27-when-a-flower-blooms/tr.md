@@ -3,8 +3,8 @@ title: Bir çiçek açınca ışık ev değiştirir
 desc: Neredeyse her yeni oyuncunun yaptığı hata, ikinci çiçeği birincinin güzergâhıyla planlamaktır. İşte sana daha iyisini öğreten an.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Hata

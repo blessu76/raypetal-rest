@@ -3,8 +3,8 @@ title: 行と列で考える
 desc: 盤の裏から送るメモです。庭は格子であり、光はその格子に従います。線で読めば、絡まった鏡がいくつかの明快な手順になります。
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 盤は格子です

@@ -3,8 +3,8 @@ title: 開花衝刺的節奏
 desc: 衝刺不是更快的花園，而是另一種移動方式。這裡是你該安頓下來的節奏：什麼要快，什麼要慢。
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 是一個時鐘，不是另一塊盤面

@@ -3,8 +3,8 @@ title: 개화 순서는 미로가 아니라 점검표입니다
 desc: 한 번에 꽃 하나만 빛을 받을 수 있습니다. 판 옆(폰에서는 판 아래) 목록이 그 꽃을 알려 줍니다. 점검표처럼 읽으면 얽힌 판이 짧은 걸음들로 바뀝니다.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 한 번에 한 꽃

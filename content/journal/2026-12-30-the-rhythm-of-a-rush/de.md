@@ -3,8 +3,8 @@ title: Der Rhythmus eines Bloom rush
 desc: Ein Rush ist kein schnellerer Garten, sondern eine andere Art, sich zu bewegen. Hier ist der Rhythmus, in den du dich einfindest: was schnell geht, was langsam.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Eine Uhr, kein anderes Feld

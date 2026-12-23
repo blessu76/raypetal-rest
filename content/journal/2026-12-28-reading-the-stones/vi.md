@@ -3,8 +3,8 @@ title: Đọc những tảng đá trước khi chạm vào gương
 desc: Một tảng đá trên bàn không phải chướng ngại để lách qua sau này, mà là sự thật cố định cần đọc trước. Một cảnh cho thấy điểm cuối của đường chấm chỉ ra nó thế nào.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Có những thứ không bao giờ nhúc nhích

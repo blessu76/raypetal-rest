@@ -3,8 +3,8 @@ title: 放つ前に点線を読む
 desc: 点線は無料の予行演習です。ひとつの場面で、どこで終わるかの読み方と、放つ合図になる色をひとつ紹介します。
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 見ていられる予行演習

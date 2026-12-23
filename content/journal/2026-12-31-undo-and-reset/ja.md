@@ -3,8 +3,8 @@ title: 戻すか、やり直すか——二つの道具、二つの瞬間
 desc: 片方は鏡の回転を一手だけ戻し、もう片方は庭ごと最初へ連れ戻します。その瞬間に合うほうを知れば、失う時間はずっと減ります。
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 戻すは鏡を一手戻す

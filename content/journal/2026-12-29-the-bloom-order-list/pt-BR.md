@@ -3,8 +3,8 @@ title: A ordem de florescimento é uma lista, não um labirinto
 desc: Só uma flor pode receber luz por vez. A lista ao lado do tabuleiro (embaixo dele no celular) diz qual — e lê-la como um checklist transforma um emaranhado em passos curtos.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Uma flor por vez

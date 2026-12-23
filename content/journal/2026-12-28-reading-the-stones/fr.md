@@ -3,8 +3,8 @@ title: Lire les rochers avant de toucher un miroir
 desc: Un rocher sur le plateau n’est pas un obstacle à contourner plus tard, mais un fait fixe à lire d’abord. Une scène montre comment la fin de la ligne pointillée le désigne.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Certaines choses ne bougent jamais

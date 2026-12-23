@@ -3,8 +3,8 @@ title: Die Steine lesen, bevor du einen Spiegel anfasst
 desc: Ein Stein auf dem Feld ist kein Hindernis, das du später umgehst, sondern eine feste Tatsache, die du zuerst liest. Eine Szene zeigt, wie das Ende der gepunkteten Linie ihn benennt.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Manches bewegt sich nie

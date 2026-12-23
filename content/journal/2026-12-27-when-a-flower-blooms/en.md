@@ -3,8 +3,8 @@ title: When a flower blooms, the light moves house
 desc: The one mistake almost every new player makes is planning the second flower with the first flower's route. Here is the moment that teaches you better.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## The mistake

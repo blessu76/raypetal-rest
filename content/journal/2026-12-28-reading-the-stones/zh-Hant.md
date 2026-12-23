@@ -3,8 +3,8 @@ title: 碰鏡子之前先讀石頭
 desc: 盤面上的石頭不是之後才繞開的障礙，而是該先讀的固定事實。用一個場景看虛線的終點怎麼點出它。
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 有些東西永遠不動

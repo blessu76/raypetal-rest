@@ -3,8 +3,8 @@ title: Ateş etmeden önce noktalı çizgiyi okumak
 desc: Noktalı yol bedava bir prova. Tek bir sahne, nerede bittiğini okumayı ve ateş zamanını söyleyen tek rengi gösterir.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## İzleyebileceğin bir prova

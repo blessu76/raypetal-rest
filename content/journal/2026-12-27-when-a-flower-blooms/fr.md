@@ -3,8 +3,8 @@ title: Quand une fleur s’ouvre, la lumière déménage
 desc: L’erreur que presque tout nouveau joueur commet est de préparer la deuxième fleur avec le trajet de la première. Voici l’instant qui vous l’apprend.
 date: 2026-12-27
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## L’erreur

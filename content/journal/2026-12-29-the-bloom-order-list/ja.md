@@ -3,8 +3,8 @@ title: 開花順は迷路ではなくチェックリスト
 desc: 一度に光を受けられる花はただ一つ。盤の横(スマホでは盤の下)のリストがそれを教えます。チェックリストとして読めば、もつれた盤が短い手順になります。
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 一度に一輪

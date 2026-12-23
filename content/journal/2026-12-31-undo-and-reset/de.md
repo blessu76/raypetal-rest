@@ -3,8 +3,8 @@ title: Rückgängig oder Neustart: zwei Werkzeuge, zwei Momente
 desc: Das eine nimmt eine einzelne Spiegeldrehung zurück; das andere holt den ganzen Garten an den Anfang. Zu wissen, welches passt, spart dir viel Zeit.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Rückgängig nimmt einen Spiegel zurück

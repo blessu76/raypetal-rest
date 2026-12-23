@@ -3,8 +3,8 @@ title: 행과 열로 생각하기
 desc: 판 뒤에서 보내는 메모입니다. 정원은 격자이고 빛은 그 격자를 따릅니다. 줄로 읽으면 얽힌 거울이 몇 개의 분명한 걸음이 됩니다.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 판은 격자입니다

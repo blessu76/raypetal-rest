@@ -3,8 +3,8 @@ title: Membaca garis putus-putus sebelum menembak
 desc: Jalur putus-putus adalah latihan gratis. Satu adegan menunjukkan cara membaca tempat berakhirnya dan satu warna yang berarti saatnya menembak.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Latihan yang bisa kamu tonton

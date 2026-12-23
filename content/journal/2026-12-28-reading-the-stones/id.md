@@ -3,8 +3,8 @@ title: Membaca batu sebelum menyentuh cermin
 desc: Batu di papan bukan penghalang yang dihindari nanti, melainkan fakta tetap yang dibaca lebih dulu. Satu adegan menunjukkan bagaimana ujung garis putus-putus menunjuknya.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Ada yang tak pernah bergerak

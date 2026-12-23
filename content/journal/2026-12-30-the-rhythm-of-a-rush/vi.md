@@ -3,8 +3,8 @@ title: Nhịp điệu của một Bloom rush
 desc: Rush không phải khu vườn nhanh hơn, mà là một cách di chuyển khác. Đây là nhịp bạn nên vào: việc gì làm nhanh, việc gì làm chậm.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Một chiếc đồng hồ, không phải bàn khác

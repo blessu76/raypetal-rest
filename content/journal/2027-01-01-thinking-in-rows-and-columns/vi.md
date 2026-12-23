@@ -3,8 +3,8 @@ title: Nghĩ theo hàng và cột
 desc: Một ghi chú từ phía sau bàn cờ: khu vườn là một lưới ô, và ánh sáng tuân theo nó. Đọc sân theo từng đường biến mớ gương rối thành vài bước rõ ràng.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Sân là một lưới ô

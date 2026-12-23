@@ -3,8 +3,8 @@ title: Urutan mekar adalah daftar centang, bukan labirin
 desc: Hanya satu bunga yang bisa menerima cahaya pada satu waktu. Daftar di samping papan (di ponsel, di bawahnya) menunjukkan yang mana — dan membacanya sebagai daftar centang mengubah kekusutan jadi langkah pendek.
 date: 2026-12-29
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Satu bunga pada satu waktu

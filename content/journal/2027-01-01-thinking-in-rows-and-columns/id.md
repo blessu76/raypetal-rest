@@ -3,8 +3,8 @@ title: Berpikir dalam baris dan kolom
 desc: Catatan dari balik papan: taman ini sebuah kisi, dan cahaya menaatinya. Membaca medan per garis mengubah kusutnya cermin menjadi beberapa langkah yang jernih.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Medannya sebuah kisi

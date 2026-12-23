@@ -3,8 +3,8 @@ title: 거울을 만지기 전에 돌을 읽기
 desc: 판 위의 돌은 나중에 피해 갈 장애물이 아니라 먼저 읽어야 할 고정된 사실입니다. 한 장면으로, 점선의 끝이 그 돌을 어떻게 알려 주는지 봅니다.
 date: 2026-12-28
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 절대 움직이지 않는 것들

@@ -3,8 +3,8 @@ title: Geri al ya da sıfırla: iki araç, iki an
 desc: Biri tek bir ayna dönüşünü geri alır; diğeri tüm bahçeyi başa götürür. Hangisinin o ana uyduğunu bilmek çok daha az zaman kaybettirir.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Geri al tek aynayı geri alır

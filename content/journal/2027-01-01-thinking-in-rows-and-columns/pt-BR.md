@@ -3,8 +3,8 @@ title: Pensar em linhas e colunas
 desc: Uma nota de trás do tabuleiro: o jardim é uma grade, e a luz obedece a ela. Ler o campo por linhas transforma um emaranhado de espelhos em alguns passos claros.
 date: 2027-01-01
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## O campo é uma grade

@@ -3,8 +3,8 @@ title: Lire la ligne pointillée avant de tirer
 desc: Le tracé pointillé est une répétition gratuite. Une scène montre comment lire où il s’arrête et la seule couleur qui dit qu’il est temps de tirer.
 date: 2026-12-26
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Une répétition qu’on peut regarder

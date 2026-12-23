@@ -3,8 +3,8 @@ title: O ritmo de um Bloom rush
 desc: Um rush não é um jardim mais rápido, mas outra forma de se mover. Este é o ritmo em que se acomodar: o que fazer rápido e o que fazer devagar.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Um relógio, não outro tabuleiro

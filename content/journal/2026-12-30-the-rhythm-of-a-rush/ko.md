@@ -3,8 +3,8 @@ title: 개화 러시의 리듬
 desc: 러시는 더 빠른 정원이 아니라 다른 방식으로 움직이는 것입니다. 자리를 잡아야 할 리듬, 빠르게 할 것과 느리게 할 것을 봅니다.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## 다른 판이 아니라 시계

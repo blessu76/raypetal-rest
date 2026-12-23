@@ -3,8 +3,8 @@ title: Batalkan atau mulai ulang: dua alat, dua momen
 desc: Yang satu menarik kembali satu putaran cermin; yang lain membawa seluruh taman ke awal. Tahu mana yang cocok untuk momennya membuatmu jauh lebih sedikit kehilangan waktu.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Batalkan menarik kembali satu cermin

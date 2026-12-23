@@ -3,8 +3,8 @@ title: Bir Bloom rush'ın ritmi
 desc: Bir rush daha hızlı bir bahçe değil, başka bir hareket biçimidir. Girilecek ritim şu: neyi hızlı, neyi yavaş yapmalı.
 date: 2026-12-30
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Başka bir tahta değil, bir saat

@@ -3,8 +3,8 @@ title: Desfazer ou reiniciar: duas ferramentas, dois momentos
 desc: Uma te devolve um único giro de espelho; a outra leva o jardim inteiro de volta ao início. Saber qual serve em cada momento faz você perder bem menos tempo.
 date: 2026-12-31
 time: 06:00
-copy_review:
-copy_review_date:
+copy_review: iris
+copy_review_date: 2026-12-24
 ---
 
 ## Desfazer recua um espelho
