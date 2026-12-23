@@ -13,7 +13,7 @@ Gire qualquer espelho e uma linha pontilhada se redesenha da fonte de luz atual 
 
 ## O fim diz o que corrigir
 
-O fim dos pontos aparece de um de dois jeitos. Se a luz para numa pedra, numa flor que ainda não chegou a vez ou num ciclo entre espelhos, uma cruzinha marca o lugar; se ela sai do tabuleiro, os pontos simplesmente passam pela borda sem marca nenhuma. A cruz diz onde a luz parou: um fim contra uma pedra aponta para um obstáculo fixo, não para um erro que dê para afastar. O motivo só é escrito depois de um disparo errado, numa mensagem curta embaixo do tabuleiro; um fim na borda aponta para um espelho virado errado.
+O fim dos pontos aparece de um de dois jeitos. Se a luz para numa pedra, numa flor cuja vez ainda não chegou ou num ciclo entre espelhos, uma cruzinha marca o lugar; se ela sai do tabuleiro, os pontos simplesmente passam pela borda sem marca nenhuma. A cruz diz onde a luz parou: um fim contra uma pedra aponta para um obstáculo fixo, não para um erro que dê para afastar. O motivo só é escrito depois de um disparo errado, numa mensagem curta embaixo do tabuleiro; um fim na borda aponta para um espelho virado errado.
 
 ## Dispare quando os pontos engrossarem
 

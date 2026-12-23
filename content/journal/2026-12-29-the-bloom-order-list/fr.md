@@ -1,6 +1,6 @@
 ---
 title: L’ordre de floraison est une liste, pas un labyrinthe
-desc: Une seule fleur peut recevoir la lumière à la fois. La liste à côté du plateau (sous celui-ci sur un téléphone) dit laquelle — et la lire comme une liste transforme un enchevêtrement en étapes courtes.
+desc: Une seule fleur peut recevoir la lumière à la fois. La liste à côté du plateau (sous celui-ci sur un téléphone) dit laquelle — et la lire comme une liste de contrôle transforme un enchevêtrement en étapes courtes.
 date: 2026-12-29
 time: 06:00
 copy_review:

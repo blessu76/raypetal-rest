@@ -13,7 +13,7 @@ Herhangi bir aynayı çevir, bulunduğun ışık kaynağından tahta boyunca nok
 
 ## Sonu, neyi düzelteceğini söyler
 
-Noktaların sonu iki biçimden biriyle belirir. Işık bir kayada, sırası henüz gelmemiş bir çiçekte ya da aynalar arasında bir döngüde durursa küçük bir artı o yeri işaretler; tahtadan çıkarsa noktalar herhangi bir işaret olmadan kenarın ötesine uzar gider. Artı ışığın nerede durduğunu söyler: bir kayada bitmek, itip uzaklaştıramayacağın sabit bir engeli gösterir. Nedenini ancak ışığı ıskaladıktan sonra öğrenirsin: o zaman tahtanın altında kısa bir bilgi onu yazar; tahtanın kenarında bitmek, yanlış çevrilmiş bir aynayı gösterir.
+Noktaların sonu iki biçimden biriyle belirir. Işık bir kayada, sırası henüz gelmemiş bir çiçekte ya da aynalar arasında bir döngüde durursa küçük bir çarpı o yeri işaretler; tahtadan çıkarsa noktalar herhangi bir işaret olmadan kenarın ötesine uzar gider. Çarpı ışığın nerede durduğunu söyler: bir kayada bitmek, itip uzaklaştıramayacağın sabit bir engeli gösterir. Nedenini ancak ışığı ıskaladıktan sonra öğrenirsin: o zaman tahtanın altında kısa bir bilgi onu yazar; tahtanın kenarında bitmek, yanlış çevrilmiş bir aynayı gösterir.
 
 ## Noktalar kalınlaşınca ateş et
 

@@ -25,4 +25,4 @@ Mulai ulang adalah alat yang lebih besar: ia mengembalikan taman ke susunan awal
 - Tinggal dua atau tiga perbaikan kecil dari susunan yang berhasil? Mundur sampai ke sana daripada mulai dari nol.
 - Kehilangan hitungan putaranmu sendiri, atau rutenya sendiri salah? Mulai ulang dan bangun dari titik yang diketahui — dan terima bahwa dalam rush jamnya pun mulai lagi.
 
-Batalkan gratis dipakai; mulai ulang menghapus bunga yang sudah kamu nyalakan — dan di tengah rush, run itu sendiri. Seluruh keahliannya adalah menyadari mana yang diminta momenmu.
+Batalkan gratis dipakai; mulai ulang menghapus bunga yang sudah kamu nyalakan — dan di tengah rush, putaran rush itu sendiri. Seluruh keahliannya adalah menyadari mana yang diminta momenmu.

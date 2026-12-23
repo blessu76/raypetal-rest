@@ -1,6 +1,6 @@
 ---
 title: El orden de floración es una lista, no un laberinto
-desc: Solo una flor puede recibir luz a la vez. La lista junto al tablero (en un teléfono, debajo) dice cuál, y leerla como una lista convierte un enredo en pasos cortos.
+desc: Solo una flor puede recibir luz a la vez. La lista junto al tablero (en un teléfono, debajo) dice cuál, y leerla como una lista de verificación convierte un enredo en pasos cortos.
 date: 2026-12-29
 time: 06:00
 copy_review:
@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Una flor a la vez
 
-En cada momento solo una flor del tablero puede recibir luz: la siguiente en el orden de floración. Ese orden se muestra como una lista junto al tablero (en un teléfono, debajo), en la secuencia en que la luz debe alcanzarlas. Las demás flores, hasta que llegue su turno, actúan para la luz como un bloqueo fijo: tócala demasiado pronto y la luz se detiene ahí en vez de hacerla florecer.
+En cada momento solo una flor del tablero puede recibir luz: la siguiente en el orden de floración. Ese orden se muestra como una lista junto al tablero (en un teléfono, debajo), en la secuencia en que la luz debe alcanzarlas. Las demás flores, hasta que llegue su turno, actúan para la luz como un bloqueo fijo: toca una demasiado pronto y la luz se detiene ahí en vez de hacerla florecer.
 
 ## Toca una flor posterior y no pasa nada
 

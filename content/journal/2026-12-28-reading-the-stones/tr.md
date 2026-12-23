@@ -13,11 +13,11 @@ Bir Raypetal tahtasında yalnızca iki şeyi değiştirebilirsin: bir aynanın b
 
 ## Taş bir sondur, gecikme değil
 
-Noktalı çizgi bir taşa çarptığında aralarından sıvışmaz ve beklemez: orada durur ve küçük bir artı yeri işaretler. Hiçbir hamle bir taşı kaldırmaz, hiçbir açı bir ışını içinden geçirmez. Güzergâhın bir taşta ölürse tek cevap başka bir güzergâhtır: ışık taşla karşılaşmadan önce dönsün diye daha erken bir aynayı çevir.
+Noktalı çizgi bir taşa çarptığında aralarından sıvışmaz ve beklemez: orada durur ve küçük bir çarpı yeri işaretler. Hiçbir hamle bir taşı kaldırmaz, hiçbir açı bir ışını içinden geçirmez. Güzergâhın bir taşta ölürse tek cevap başka bir güzergâhtır: ışık taşla karşılaşmadan önce dönsün diye daha erken bir aynayı çevir.
 
 ## Hata bir iki ayna geride
 
-Bir taşta biten güzergâh, neredeyse hiçbir zaman az önce yaptığın hamle *yüzünden* bitmez. Noktalı çizgiyi artıdan geriye doğru izle ve onu hangi dönüşün taşa yolladığını sor. Genelde taşın yanındaki değil, bir iki ayna öncekidir. Sondan geriye okumak, soruna en yakın görünen aynayı dürtmekten çoğu zaman daha hızlıdır.
+Bir taşta biten güzergâh, neredeyse hiçbir zaman az önce yaptığın hamle *yüzünden* bitmez. Noktalı çizgiyi çarpıdan geriye doğru izle ve onu hangi dönüşün taşa yolladığını sor. Genelde taşın yanındaki değil, bir iki ayna öncekidir. Sondan geriye okumak, soruna en yakın görünen aynayı dürtmekten çoğu zaman daha hızlıdır.
 
 ## Önce çerçeveyi çiz
 
