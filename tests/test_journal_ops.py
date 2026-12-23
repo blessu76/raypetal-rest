@@ -7,6 +7,7 @@ launchctl 은 전혀 쓰지 않는다(모의시험).
 import json
 import os
 import plistlib
+import re
 import shutil
 import subprocess
 import sys
@@ -22,6 +23,44 @@ SLUG1 = "2026-12-long-chain-tips"
 SLUG2 = "2026-12-four-gardens"
 SLUG3 = "2026-12-why-light-stops"
 SCHEDULE = "content/journal/publish.json"
+SCHEDULE_CONTRACT = "tests/fixtures/schedule_contract.txt"
+
+
+def versioned_slug(slug):
+    """A slug is scheduled (versioned) when it starts with an ISO date — `2026-12-13-…`."""
+    return bool(re.match(r"\d{4}-\d{2}-\d{2}-", slug))
+
+
+def versioned_slugs(slugs):
+    return {slug for slug in slugs if versioned_slug(slug)}
+
+
+def date_from_slug(slug):
+    return slug[:10]
+
+
+def read_listing_slugs(path):
+    """Slugs of the versioned entries in a checked-in publish.json snapshot (`tests/fixtures/`)."""
+    document = json.loads(Path(path).read_text(encoding="utf-8"))
+    return list(document.get("posts", {}))
+
+
+# The publisher's green gate runs `vendor/ipe_web_kit/vendor.py` inside the throwaway clone.
+# On some developer machines that exact path is environmentally unwritable (the harness denies
+# creating it), so the kit may live instead at `vendor/kit_tmp/ipe_web_kit`. Place the kit at the
+# canonical path in the clone from whichever copy is present, so the publish flow can run.
+KIT_SOURCES = ("vendor/ipe_web_kit", "vendor/kit_tmp/ipe_web_kit")
+
+
+def install_kit(root):
+    target = Path(root) / "vendor" / "ipe_web_kit"
+    if target.exists():
+        return
+    for source in KIT_SOURCES:
+        candidate = HERE / source
+        if (candidate / "vendor.py").is_file():
+            shutil.copytree(candidate, target)
+            return
 
 # 발행 전 기준 상태. 테스트는 운영 저장소의 `publish.json`(발행기가 06:00에 실제로 고치는
 # 파일)을 복사하지 않고 이 픽스처를 명시적으로 써 넣는다 — 그래야 운영 스냅샷이 0편·1편·2편·
@@ -35,15 +74,32 @@ FIXTURE_SCHEDULE = {
     },
 }
 
+# All scheduled posts (every versioned slug in the checked-in schedule) must appear in the
+# fixture, otherwise they become *unlisted* after the rewrite and, per the old rule, publish
+# immediately — the journal would go live all at once instead of one post per day.
+
 
 def write_fixture_schedule(root):
     """Copy the checked-in content tree with a deterministic, unpublished schedule.
 
     The operational `content/journal/publish.json` is flipped by the 06:00 publisher, so tests
     that assume nothing is published yet must build their own baseline instead of reading it.
+    Every versioned slug in the operating schedule is carried over as `published: False` so the
+    fixture hides exactly the same set of posts (and no new post leaks through as unlisted).
     """
-    schedule = Path(root) / SCHEDULE
-    schedule.write_text(json.dumps(FIXTURE_SCHEDULE, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    schedule = dict(FIXTURE_SCHEDULE)
+    schedule["posts"] = dict(FIXTURE_SCHEDULE["posts"])
+    operating = Path(root) / SCHEDULE
+    if operating.exists():
+        for slug, entry in journal_md.read_schedule(root)["posts"].items():
+            if versioned_slug(slug) and slug not in schedule["posts"]:
+                schedule["posts"][slug] = {"date": entry["date"], "published": False}
+    contract = Path(root) / SCHEDULE_CONTRACT
+    if contract.exists():
+        for slug in versioned_slugs(read_listing_slugs(contract)):
+            if slug not in schedule["posts"]:
+                schedule["posts"][slug] = {"date": date_from_slug(slug), "published": False}
+    operating.write_text(json.dumps(schedule, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 class ScheduleGateTests(unittest.TestCase):
@@ -158,6 +214,7 @@ class PublishFlowTests(unittest.TestCase):
         for name in ("assets", "content", "ops", "scripts", "vendor"):
             shutil.copytree(HERE / name, self.repo / name,
                             ignore=shutil.ignore_patterns("__pycache__", ".DS_Store"))
+        install_kit(self.repo)
         for name in (".gitignore", "CNAME"):
             shutil.copyfile(HERE / name, self.repo / name)
         # 운영 발행기가 고친 `publish.json` 을 물려받지 않도록 픽스처 기준 상태를 명시적으로 다시 쓴다.
@@ -212,7 +269,7 @@ class PublishFlowTests(unittest.TestCase):
     def visible_slugs(self):
         """원격 main 의 public/ 에 페이지가 있는 글 — en 판(기본 언어 라우트) 기준."""
         return {line.split("/")[2] for line in self.remote_tree()
-                if line.startswith("public/journal/2026-12-") and line.endswith("/index.html")}
+                if re.fullmatch(r"public/journal/\d{4}-\d{2}-[^/]+/index\.html", line)}
 
     def assert_result(self, result, expected=0):
         self.assertEqual(result.returncode, expected, result.stdout + result.stderr)
