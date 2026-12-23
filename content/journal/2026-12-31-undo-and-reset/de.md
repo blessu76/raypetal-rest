@@ -1,6 +1,6 @@
 ---
 title: Rückgängig oder Neustart: zwei Werkzeuge, zwei Momente
-desc: Das eine nimmt eine einzelne Spiegel-Drehung zurück; das andere holt den ganzen Garten an den Anfang. Zu wissen, welches passt, spart dir viel Zeit.
+desc: Das eine nimmt eine einzelne Spiegeldrehung zurück; das andere holt den ganzen Garten an den Anfang. Zu wissen, welches passt, spart dir viel Zeit.
 date: 2026-12-31
 time: 06:00
 copy_review:
@@ -9,7 +9,7 @@ copy_review_date:
 
 ## Rückgängig nimmt einen Spiegel zurück
 
-Rückgängig nimmt deine letzte Spiegel-Drehung zurück, eine nach der anderen, bis zur letzten Blüte, die du gemacht hast. Drückst du Rückgängig noch einmal, geht der Verlauf einen Schritt weiter zurück. Was es nicht kann, ist ein Schuss zurücknehmen: Schießen ist endgültig, und ein verfehlter Schuss bleibt geschossen. Rückgängig ist also für die Drehungen, über die du noch entscheidest, nicht für einen schon abgefeuerten Schuss.
+Rückgängig nimmt deine letzte Spiegeldrehung zurück, eine nach der anderen, bis zur letzten Blüte, die du gemacht hast. Drückst du Rückgängig noch einmal, geht der Verlauf einen Schritt weiter zurück. Was es nicht kann, ist ein Schuss zurücknehmen: Schießen ist endgültig, und ein verfehlter Schuss bleibt geschossen. Rückgängig ist also für die Drehungen, über die du noch entscheidest, nicht für einen schon abgefeuerten Schuss.
 
 ## Eine Blüte löscht die Tafel
 
