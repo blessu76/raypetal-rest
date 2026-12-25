@@ -21,8 +21,16 @@ Raypetal 은 빛을 거울로 돌려 꽃에 잇는 퍼즐 게임(ipe studio · �
 **`check.sh`·`build_site.py` 어느 쪽이든 먼저 이 킷이 설치돼 있어야 한다** — 없으면
 `vendor/ipe_web_kit/vendor.py` 를 못 찾아 바로 실패한다.
 
+킷 설치는 **킷 소스 레포에서** 돈다(`ipe_web_kit` 은 설치된 패키지가 아니라, 그 레포 안에서
+`python3 -m ipe_web_kit.vendor` 가 자기 자신을 모듈로 찾는 방식) — 이 레포에서 그대로 치면
+`No module named 'ipe_web_kit'` 로 실패한다. `<킷 소스 레포>` 와 `<이 레포>` 를 실제 경로로 바꾼다.
+
 ```sh
-python3 -m ipe_web_kit.vendor install . --tag v0.10.0   # vendor/ipe_web_kit 설치(태그는 lock 참고)
+# 1) 킷 소스 레포에서 — 이 레포의 vendor/ipe_web_kit/ 로 태그 복사(태그는 lock 참고)
+cd <킷 소스 레포>
+python3 -m ipe_web_kit.vendor install <이 레포> --tag v0.10.0
+
+# 2) 이 레포에서
 python3 scripts/build_site.py                           # public/ 생성(쓰기)
 python3 scripts/build_site.py --check                   # public/ 가 소스와 일치하는지(쓰기 없음)
 scripts/check.sh                                        # 아래 세 단계

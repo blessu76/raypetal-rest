@@ -10,7 +10,10 @@ Raypetal 소개·저널 웹사이트(https://raypetal.ipe.rest). 정적 생성�
 레포 루트에서 실행한다(모두 이 레포 안 경로).
 
 ```sh
-python3 -m ipe_web_kit.vendor install . --tag v0.10.0   # vendor/ipe_web_kit 설치(태그는 lock 참고)
+# 1) 킷 설치 — 킷 소스 레포에서 돈다(이 레포에서 치면 No module named 'ipe_web_kit')
+cd <킷 소스 레포> && python3 -m ipe_web_kit.vendor install <이 레포> --tag v0.10.0   # 태그는 lock 참고
+
+# 2) 이 레포 루트에서
 python3 scripts/build_site.py                           # public/ 생성(쓰기)
 python3 scripts/build_site.py --check                   # public/ 드리프트 검사(쓰기 없음)
 python3 -m unittest discover -s tests                    # tests/ 단위 시험
@@ -81,7 +84,7 @@ scripts/check.sh                                         # 아래 세 단계 —
 
 고친 뒤 아래를 **직접 돌려** 확인하고, 결과를 그대로 보고한다.
 
-1. 킷 설치: `python3 -m ipe_web_kit.vendor install . --tag v0.10.0`(한 번).
+1. 킷 설치: 킷 소스 레포에서 `python3 -m ipe_web_kit.vendor install <이 레포> --tag v0.10.0`(한 번).
 2. `scripts/check.sh` 가 `GREEN` 을 찍고 종료 코드 0. 세 단계(킷 지문 · 단위 시험 ·
    `public/` 드리프트)를 모두 통과해야 한다.
 3. 소스를 고쳤으면 `public/` 이 그 변경을 반영(다시 만들고 함께 커밋).
