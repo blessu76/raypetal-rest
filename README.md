@@ -8,7 +8,7 @@ Raypetal 은 빛을 거울로 돌려 꽃에 잇는 퍼즐 게임(ipe studio · �
 `public/` 은 절대 직접 고치지 않는다(다음 빌드에 덮어써진다).
 
 - 도메인: `raypetal.ipe.rest` (`CNAME` 한 줄)
-- 앱: `rest.ipe.raypetal` (foundry F-043)
+- 앱: `rest.ipe.raypetal` (foundry F-044)
 - 언어 12개: en · ko · ja · zh-Hant · es · pt-BR · fr · de · id · th · vi · tr
   (은퇴 언어 zh-Hans · ru · ar · hi 는 리다이렉트 전용 페이지)
 - 기획·설계 정본: `/Users/davy.kim/Developer/_ipe/foundry/F-044_lightgarden/web/`
@@ -71,8 +71,9 @@ scripts/check.sh                                        # 아래 세 단계
   지났고 아직 공개되지 않은 글 중 가장 이른 한 편만 골라 상태를 갱신하고, 스냅샷에서
   빌드·`check.sh`를 돌려 통과한 커밋만 `main` 에 올린다(RAYPETAL_PUSH=1).
   실패하면 상태·원격 모두 그대로라 다음 틱에 다시 시도한다(중복·성공 도장 없음).
-- launchd 템플릿은 06:00 단일 틱(`ops/rest.ipe.raypetal-publish.plist` — 설치하지 않고
-  커밋만). 운영 클론은 `$HOME/.ipe/raypetal-publish/repo`(main, 항상 깨끗하게).
+- launchd 템플릿은 06:00 단일 틱(`ops/rest.ipe.raypetal-publish.plist`)이며, 제작 맥에
+  `rest.ipe.raypetal-publish` 로 설치·등록돼 예약 글을 발행한다. 운영 클론은
+  `$HOME/.ipe/raypetal-publish/repo`(main, 항상 깨끗하게).
 - 모의 실행: `python3 ops/journal_publish.py --dry-run` · RAYPETAL_PUSH 없이 실행하면
   원격 push 없이 로컬 main 에 fast-forward 만 한다.
 - 시험: `tests/test_journal_ops.py` — 임시 클론·모의 원격으로 게이트·하루 한 편·실패
