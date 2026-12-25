@@ -1,5 +1,7 @@
 # Raypetal — 빛을 잇는 꽃잎 · official website
 
+## 개요
+
 Raypetal 은 빛을 거울로 돌려 꽃에 잇는 퍼즐 게임(ipe studio · 앱 `rest.ipe.raypetal`)이고,
 이 레포는 그 게임의 소개·플레이·저널·약관·개인정보 웹사이트다. https://raypetal.ipe.rest
 
@@ -11,9 +13,26 @@ Raypetal 은 빛을 거울로 돌려 꽃에 잇는 퍼즐 게임(ipe studio · �
 - 앱: `rest.ipe.raypetal` (foundry F-044)
 - 언어 12개: en · ko · ja · zh-Hant · es · pt-BR · fr · de · id · th · vi · tr
   (은퇴 언어 zh-Hans · ru · ar · hi 는 리다이렉트 전용 페이지)
-- 기획·설계 정본: `/Users/davy.kim/Developer/_ipe/foundry/F-044_lightgarden/web/`
+- 기획·설계 정본: ipe-studio 문서 레포의 `foundry/F-044_lightgarden/web/`
 
-## 폴더 구조
+## 빠른 시작
+
+킷은 커밋하지 않고 태그로 설치한다(비공개 · `vendor/ipe_web_kit`, `.gitignore`).
+**`check.sh`·`build_site.py` 어느 쪽이든 먼저 이 킷이 설치돼 있어야 한다** — 없으면
+`vendor/ipe_web_kit/vendor.py` 를 못 찾아 바로 실패한다.
+
+```sh
+python3 -m ipe_web_kit.vendor install . --tag v0.10.0   # vendor/ipe_web_kit 설치(태그는 lock 참고)
+python3 scripts/build_site.py                           # public/ 생성(쓰기)
+python3 scripts/build_site.py --check                   # public/ 가 소스와 일치하는지(쓰기 없음)
+scripts/check.sh                                        # 아래 세 단계
+```
+
+`vendor/ipe_web_kit.lock` 이 설치해야 할 태그(`v0.10.0`)와 매니페스트 지문을 고정한다.
+
+## 구조
+
+레포 루트 기준 경로(모두 이 레포 안에 있다):
 
 - `content/copy.json` — 12개 언어 화면 문구(한 파일에 12개 언어 키)
 - `content/journal/<slug>/<lang>.md` — 저널 글 한 편이 12개 언어판(`en.md` … `tr.md`).
@@ -30,31 +49,44 @@ Raypetal 은 빛을 거울로 돌려 꽃에 잇는 퍼즐 게임(ipe studio · �
 - `public/` — 생성된 사이트(커밋). `public/CNAME` · `.nojekyll` 도 생성물이다
 - `.github/workflows/pages.yml` — GitHub Pages 배포 워크플로(아래)
 
-## 빌드 · 검사
+## 아키텍처
 
-킷은 커밋하지 않고 태그로 설치한다(비공개 · `vendor/ipe_web_kit`, `.gitignore`).
-**`check.sh`·`build_site.py` 어느 쪽이든 먼저 이 킷이 설치돼 있어야 한다** — 없으면
-`vendor/ipe_web_kit/vendor.py` 를 못 찾아 바로 실패한다.
+- **소스 → 생성물 단방향.** `scripts/build_site.py` 가 `content/` · `assets/` 를 읽어
+  `public/` 아래 정적 HTML·자산을 통째로 다시 만든다. 손으로 고치는 원본은 소스뿐이고
+  `public/` 은 언제나 소스의 함수다. `--check` 는 소스에서 다시 만들어 본 결과와 커밋된
+  `public/` 을 byte 단위로 대조해 드리프트가 있으면 종료 코드 1 로 알린다.
+- **라이브러리 의존 없음.** Python 표준 라이브러리만으로 렌더한다. 페이지 골격·SEO·아이콘·
+  매니페스트는 `build_site.py` 의 `render_home` · `render_play` · `render_journal` /
+  `render_post_page` · `render_legal` 과 공통 `<head>` 를 만드는 `shell` 이 맡는다.
+- **다국어.** 화면 문구는 `content/copy.json` 의 12개 언어 키가 정본이고, 저널은 글마다
+  12개 언어판이 따로 있다. 은퇴 언어(`build_site.py` 의 `LEGACY` · `REDIRECT_OVERRIDES`)는
+  번역 대상이 아니라 리다이렉트 전용 페이지로 생성된다.
+- **캐시버스팅.** `asset_url()` / `og_image_url()` 이 자산마다 파일 바이트의 sha256 앞 10자로
+  `?v=` 를 붙인다(예: `/assets/raypetal.css?v=ab12cd34ef`). 자산을 고치면 해시가 바뀌어
+  자동으로 새 URL 이 되므로 손으로 버전을 올리지 않는다.
+
+## 테스트
 
 ```sh
-python3 -m ipe_web_kit.vendor install . --tag v0.10.0   # vendor/ipe_web_kit 설치(태그는 lock 참고)
-python3 scripts/build_site.py                           # public/ 생성(쓰기)
-python3 scripts/build_site.py --check                   # public/ 가 소스와 일치하는지(쓰기 없음)
-scripts/check.sh                                        # 아래 세 단계
+python3 -m unittest discover -s tests   # tests/ 단위 시험
+scripts/check.sh                        # 아래 세 단계
 ```
 
 `scripts/check.sh` 는 세 단계다 — 설치된 킷이 `vendor/ipe_web_kit.lock` 의 매니페스트
 지문과 일치하는지(`vendor/ipe_web_kit/vendor.py verify .`) · `tests/` 단위 시험
 (`python3 -m unittest discover -s tests`) · `build_site.py --check` 로 `public/` 드리프트.
 모두 통과하면 `GREEN` 을 찍고 종료 코드 0, 하나라도 틀리면 0이 아니다.
-`vendor/ipe_web_kit.lock` 이 설치해야 할 태그(`v0.10.0`)와 매니페스트 지문을 고정한다.
+`tests/test_site.py` 는 페이지·법률 문구를, `tests/test_journal_ops.py` 는 임시 클론·모의
+원격으로 발행 게이트·하루 한 편·실패 무결성·모의 push 를 검증한다(실제 네트워크·launchctl 없음).
 
-## GitHub Pages 배포가 도는 조건
+## 배포 (GitHub Pages)
 
-`.github/workflows/pages.yml` 은 `main` 에 **`content/journal/publish.json` 이 바뀌는 push**
-가 들어올 때만(그리고 수동 `workflow_dispatch` 때) 돈다. 빌드를 하지 않고 체크아웃한
-`public/` 를 그대로 아티팩트로 올려 배포한다 — 그래서 원본을 고친 커밋은 `public/` 도
-함께 커밋해 두어야 사이트에 반영된다. 그 밖의 경로만 바뀐 push 에서는 배포가 돌지 않는다.
+- `.github/workflows/pages.yml` 은 `main` 에 **`content/journal/publish.json` 이 바뀌는 push**
+  가 들어올 때만(그리고 수동 `workflow_dispatch` 때) 돈다. 빌드를 하지 않고 체크아웃한
+  `public/` 를 그대로 아티팩트로 올려 배포한다 — 그래서 원본을 고친 커밋은 `public/` 도
+  함께 커밋해 두어야 사이트에 반영된다. 그 밖의 경로만 바뀐 push 에서는 배포가 돌지 않는다.
+- 원본을 고쳤으면 `python3 scripts/build_site.py` 로 `public/` 을 다시 만들어 **함께 커밋**한다.
+  `public/` 이 소스와 어긋나면 `--check` 가 실패하니 생성물 갱신을 잊지 않는다.
 
 ## 저널 예약 발행 (06:00 KST 하루 한 편)
 
@@ -76,5 +108,12 @@ scripts/check.sh                                        # 아래 세 단계
   `$HOME/.ipe/raypetal-publish/repo`(main, 항상 깨끗하게).
 - 모의 실행: `python3 ops/journal_publish.py --dry-run` · RAYPETAL_PUSH 없이 실행하면
   원격 push 없이 로컬 main 에 fast-forward 만 한다.
-- 시험: `tests/test_journal_ops.py` — 임시 클론·모의 원격으로 게이트·하루 한 편·실패
-  무결성·모의 push 를 검증한다(실제 네트워크·launchctl 없음).
+
+## AI 작업 안내
+
+이 레포에서 AI 에이전트(Codex · Claude)가 코드를 고칠 때의 작업 규칙은
+[`AGENTS.md`](AGENTS.md) 와 Claude 전용 추가 규칙 [`CLAUDE.md`](CLAUDE.md) 에 있다.
+- 공통 규칙·금지·커밋 전 `scripts/check.sh` 관문: [`AGENTS.md`](AGENTS.md)
+- 킷 수정 위치·`check.sh` 를 쓸 수 없는 환경·여러 워크트리 동시 작업: [`CLAUDE.md`](CLAUDE.md)
+
+두 문서를 먼저 읽고, 소스를 고치면 `public/` 도 함께 커밋한다.
