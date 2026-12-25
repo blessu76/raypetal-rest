@@ -21,8 +21,14 @@ import journal_md  # noqa: E402
 
 DOMAIN = (ROOT / "CNAME").read_text(encoding="utf-8").strip()
 BASE = "https://" + DOMAIN
-COMPANY_PRIVACY = "https://ipe.rest/privacy/"
-COMPANY_TERMS = "https://ipe.rest/legal/"
+COMPANY_LEGAL = "https://ipe.rest/{lang}/legal/{doc}/"
+
+
+def company_legal(lang, doc):
+    """The company-wide legal page for `doc` (privacy|terms) in `lang`.
+    Korean lives under /ko/, every other language under /en/. A page's own document
+    links to its own kind, and the paired document links to the other kind."""
+    return COMPANY_LEGAL.format(lang="ko" if lang == "ko" else "en", doc=doc)
 CONTACT = "ipe.haven@gmail.com"
 APP_STORE = ""
 APP_VERSION = AppVersion.parse("1.0.0+1")
@@ -156,12 +162,14 @@ def render_legal(lang, section, copy):
     """Legal pages live in this site; the full wording is the company-wide one linked here."""
     heading = copy["privacy"] if section == "privacy/" else copy["terms"]
     body = copy["privacyText"] if section == "privacy/" else copy["termsText"]
+    doc = "privacy" if section == "privacy/" else "terms"
+    other = "terms" if doc == "privacy" else "privacy"
     return f"""<section class="page wrap">
   <h1>{esc(heading)}</h1>
   <p class="intro">{esc(body)}</p>
   <section class="page-section">
     <p>{esc(copy["legalLead"])}</p>
-    <p><a href="{COMPANY_PRIVACY}">{esc(copy["privacy"])}</a> · <a href="{COMPANY_TERMS}">{esc(copy["terms"])}</a></p>
+    <p><a href="{company_legal(lang, doc)}">{esc(copy["privacy" if doc == "privacy" else "terms"])}</a> · <a href="{company_legal(lang, other)}">{esc(copy["terms" if doc == "privacy" else "privacy"])}</a></p>
   </section>
   <a class="back" href="{route(lang)}">{esc(copy["home"])}</a>
 </section>"""

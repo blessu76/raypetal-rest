@@ -207,14 +207,27 @@ class SiteTests(unittest.TestCase):
                 self.assertNotIn(foreign_app_id, path.read_text(encoding="utf-8", errors="ignore"))
 
     def test_local_legal_pages(self):
+        # Each page links the company-wide wording for its own document kind and the paired kind.
+        # Korean readers get the /ko/ pages, every other language the /en/ ones (ipe.rest/legal/ is 404).
         for lang in site.languages.SUPPORTED:
-            for section, heading in (("privacy/", "privacy"), ("terms/", "terms")):
+            branch = "ko" if lang == "ko" else "en"
+            for section, doc, other in (("privacy/", "privacy", "terms"), ("terms/", "terms", "privacy")):
                 with self.subTest(lang=lang, section=section):
                     page = Page(site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html")
                     self.assertEqual(len(page.find("html", lang=lang)), 1)
                     self.assertTrue(page.find("h1"))
-                    self.assertEqual(len(page.find("a", href=site.COMPANY_PRIVACY)), 1)
-                    self.assertEqual(len(page.find("a", href=site.COMPANY_TERMS)), 1)
+                    self.assertEqual(len(page.find("a", href=f"https://ipe.rest/{branch}/legal/{doc}/")), 1)
+                    self.assertEqual(len(page.find("a", href=f"https://ipe.rest/{branch}/legal/{other}/")), 1)
+
+    def test_no_dead_company_legal_link(self):
+        # https://ipe.rest/legal/ is a 404: no page may link it bare, nor the retired
+        # https://ipe.rest/privacy/ path. Wording is out of scope here — hrefs only.
+        dead = ("https://ipe.rest/legal/", "https://ipe.rest/privacy/")
+        for path in site.PUBLIC.rglob("*.html"):
+            text = path.read_text(encoding="utf-8")
+            for url in dead:
+                with self.subTest(path=path.relative_to(site.PUBLIC).as_posix(), url=url):
+                    self.assertNotIn(f'href="{url}"', text)
 
     def test_privacy_body_matches_app_storage(self):
         # The privacy body must describe the real app behavior: device-only storage on iOS and
