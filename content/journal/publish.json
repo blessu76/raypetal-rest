@@ -1,5 +1,5 @@
 {
-  "last_published_date": "2026-12-26",
+  "last_published_date": "2026-12-27",
   "posts": {
     "2026-12-long-chain-tips": {
       "date": "2026-12-13",
@@ -23,7 +23,8 @@
     },
     "2026-12-27-when-a-flower-blooms": {
       "date": "2026-12-27",
-      "published": false
+      "published": true,
+      "published_on": "2026-12-27"
     },
     "2026-12-28-reading-the-stones": {
       "date": "2026-12-28",
