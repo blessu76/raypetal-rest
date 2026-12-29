@@ -1,5 +1,5 @@
 {
-  "last_published_date": "2026-12-29",
+  "last_published_date": "2026-12-30",
   "posts": {
     "2026-12-long-chain-tips": {
       "date": "2026-12-13",
@@ -38,7 +38,8 @@
     },
     "2026-12-30-the-rhythm-of-a-rush": {
       "date": "2026-12-30",
-      "published": false
+      "published": true,
+      "published_on": "2026-12-30"
     },
     "2026-12-31-undo-and-reset": {
       "date": "2026-12-31",
