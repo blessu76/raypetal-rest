@@ -1,5 +1,5 @@
 {
-  "last_published_date": "2026-12-30",
+  "last_published_date": "2026-12-31",
   "posts": {
     "2026-12-long-chain-tips": {
       "date": "2026-12-13",
@@ -43,7 +43,8 @@
     },
     "2026-12-31-undo-and-reset": {
       "date": "2026-12-31",
-      "published": false
+      "published": true,
+      "published_on": "2026-12-31"
     },
     "2027-01-01-thinking-in-rows-and-columns": {
       "date": "2027-01-01",
