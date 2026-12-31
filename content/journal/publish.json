@@ -1,5 +1,5 @@
 {
-  "last_published_date": "2026-12-31",
+  "last_published_date": "2027-01-01",
   "posts": {
     "2026-12-long-chain-tips": {
       "date": "2026-12-13",
@@ -48,7 +48,8 @@
     },
     "2027-01-01-thinking-in-rows-and-columns": {
       "date": "2027-01-01",
-      "published": false
+      "published": true,
+      "published_on": "2027-01-01"
     },
     "2027-01-02-first-look-before-the-turn": {
       "date": "2027-01-02",
